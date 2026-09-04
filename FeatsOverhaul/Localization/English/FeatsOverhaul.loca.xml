@@ -116,12 +116,12 @@
 	<content contentuid="h9db51d2f71184067b0a9c7796fac250d5gf3" version="1">Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1].</content>
 	<content contentuid="hae6203bd470748ed9cff7380b366c356c82g" version="1">Heavily Armoured: Constitution</content>
 	<content contentuid="ha9babdb475db43438d289f4b2a925bfbdd8c" version="1">Increase your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; by [1].</content>
-	<content contentuid="h003a623ag6cc9ga492g0607g69dca86e0305" version="1">Heavy Armour Master</content>
-	<content contentuid="h81116cd1g4f6ag2d77g899aga2914706f5f9" version="3">Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; by 1.&lt;br&gt;&lt;br&gt;Incoming damage also decreases by an amount equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;, up to a maximum of 5, while you're wearing Heavy Armour.</content>
 
 	<!-- Heavy Armour Master -->
+	<content contentuid="h003a623ag6cc9ga492g0607g69dca86e0305" version="1">Heavy Armour Master</content>
+	<content contentuid="h81116cd1g4f6ag2d77g899aga2914706f5f9" version="3">Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; by 1.&lt;br&gt;&lt;br&gt;While wearing Heavy Armour, all incoming damage is reduced by 2. This damage reduction increases to 3 at level 8.</content>
 	<content contentuid="h0f1a3597g8d4cg0da9g9326g924f0bb4f8fe" version="1">Heavy Armour Master</content>
-	<content contentuid="h7a32f698g2bb9g411cg4033gb8df4e903cdb" version="2">While wearing Heavy Armour, reduce all incoming damage from all attacks by an amount equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;, up to a maximum of [1]. Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; score is increased by [2].</content>
+	<content contentuid="h7a32f698g2bb9g411cg4033gb8df4e903cdb" version="2">While wearing Heavy Armour, reduce all incoming damage from all attacks by [1], increasing to [2] at level [3]. Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; score is increased by [4].</content>
 	<content contentuid="h61359d4f1c9640b9a528258701ee1418968f" version="1">Heavy Armour Master: Strength</content>
 	<content contentuid="h70dba6eec0954cfc8a7e0ca4122744ff2e4e" version="1">Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1].</content>
 	<content contentuid="hfe87f587f9e7447b8a6de59f007b0de461df" version="1">Heavy Armour Master: Constitution</content>

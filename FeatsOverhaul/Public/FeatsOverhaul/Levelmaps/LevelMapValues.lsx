@@ -17,9 +17,7 @@
 							<node id="LevelMapSeries">
 								<attribute id="FallbackValue" type="LSString" value="2"/>
 								<attribute id="Level1" type="LSString" value="2"/>
-								<attribute id="Level5" type="LSString" value="3"/>
-								<attribute id="Level9" type="LSString" value="4"/>
-								<attribute id="Level13" type="LSString" value="5"/>
+								<attribute id="Level8" type="LSString" value="3"/>
 								<attribute id="Name" type="FixedString" value="CHT_HeavyArmourMaster"/>
 								<attribute id="UUID" type="guid" value="490f3a8b-e5a0-4c64-9fc4-df5938390fa4"/>
 							</node>
