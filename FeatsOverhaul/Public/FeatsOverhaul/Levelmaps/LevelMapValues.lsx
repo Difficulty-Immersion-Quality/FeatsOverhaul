@@ -41,7 +41,7 @@
 								<attribute id="Name" type="FixedString" value="CHT_GWM_SS_Damage"/>
 								<attribute id="UUID" type="guid" value="e1d7d7f4-538a-4a85-a919-b52f84206fa7"/>
 							</node>
-							<node id="LevelMapSeries">
+							<!-- <node id="LevelMapSeries">
 								<attribute id="FallbackValue" type="LSString" value="1"/>
 								<attribute id="Level1" type="LSString" value="1"/>
 								<attribute id="Level5" type="LSString" value="2"/>
@@ -50,7 +50,7 @@
 								<attribute id="Level17" type="LSString" value="5"/>
 								<attribute id="Name" type="FixedString" value="CHT_TB"/>
 								<attribute id="UUID" type="guid" value="5c069587-fa25-401b-993b-ef83f4e0fa9e"/>
-							</node>
+							</node> -->
 					</children>
 				</node>
 		</region>

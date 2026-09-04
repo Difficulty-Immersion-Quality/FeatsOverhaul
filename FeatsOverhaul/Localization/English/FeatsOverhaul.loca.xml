@@ -312,9 +312,9 @@
 	
 	<!-- Tavern Brawler -->
 	<content contentuid="h64e0f652g39f1g908egcd47gaccc4fa24a4a" version="1">Tavern Brawler</content>
-	<content contentuid="h7e62c496g08a9gbc97g3347g8ac1d7943185" version="3">When you make an unarmed attack, use an improvised weapon, or throw something, you add a bonus equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; minus 1 to the damage and &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt;.</content>
+	<content contentuid="h7e62c496g08a9gbc97g3347g8ac1d7943185" version="3">When you make an unarmed attack, use an improvised weapon, or throw something, you add a bonus equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; to the damage and &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt;.</content>
 	<content contentuid="h40099672g99d5ge597g2b9bgac0b47b23dd0" version="1">Tavern Brawler</content>
-	<content contentuid="haed3f9b3g3c23g82f5g5d71gb78ca8f34001" version="1">When you make an unarmed attack, use an improvised weapon, or throw something, you add a bonus equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; minus [1] to the damage and &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt;.</content>
+	<content contentuid="haed3f9b3g3c23g82f5g5d71gb78ca8f34001" version="1">When you make an unarmed attack, use an improvised weapon, or throw something, you add a bonus equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; to the damage and &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt;.</content>
 	
 	<!-- Tough -->
 	<content contentuid="hc0a56c08gbc9fgc88bg6c9fgc6f5d075d0f5" version="1">Tough</content>
