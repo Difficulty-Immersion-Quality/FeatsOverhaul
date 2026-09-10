@@ -1,0 +1,7 @@
+// ==================================== Tavern Brawler ====================================
+
+// Remove DamageBonus exceptions for Wild Shape or Slayer statuses. Extra damage will apply properly if using DWSO or Goon's Slayer Overhaul. Credits to Goon for the fix
+new entry "TavernBrawler"
+type "PassiveData"
+using "TavernBrawler"
+data "Boosts" " IF(IsUnarmedAttack()):RollBonus(Attack,LevelMapValue(StandardProficiencyBonusScale));IF(IsMeleeUnarmedAttack()):CharacterUnarmedDamage(LevelMapValue(StandardProficiencyBonusScale));IF(SpellTypeIs(SpellType.Throw)):EntityThrowDamage(LevelMapValue(StandardProficiencyBonusScale))"
