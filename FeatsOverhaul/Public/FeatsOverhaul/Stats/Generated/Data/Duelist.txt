@@ -50,7 +50,7 @@ data "DescriptionParams" "1"
 data "Icon" "PassiveFeature_FightingStyle_Duelling"
 data "PriorityOrder" "2"
 data "Properties" "Highlighted"
-data "BoostContext" "OnCreate;OnEquip"
+data "BoostContext" "OnCreate;OnEquip;OnCombatStarted;OnTurn;OnAttack;OnCast;OnMovedDistance"
 data "BoostConditions" "HasWeaponProperty(WeaponProperties.Finesse, GetActiveWeapon(context.Observer)) and not HasWeaponProperty(WeaponProperties.Versatile, GetActiveWeapon(context.Observer)) and IsProficientWith(context.Observer, GetActiveWeapon(context.Observer)) and IsOffHandSlotEmpty()"
 data "Boosts" "RollBonus(MeleeWeaponAttack, ProficiencyBonus);IF(IsMeleeWeaponAttack()):ReduceCriticalAttackThreshold(1)"
 
