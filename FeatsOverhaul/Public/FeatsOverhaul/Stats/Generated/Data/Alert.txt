@@ -1,10 +1,20 @@
 // =================================== Alert ===================================
-// Make initiative bonus scale with proficiency bonus
+// Make initiative bonus scale with proficiency bonus, and grants Proficiency in Perception
 
 new entry "Alert"
 type "PassiveData"
-data "DisplayName" "he6b8ffb1g75b8g919agc9fcg65e68e24230e"
-data "Description" "h8f39c72dg4381g019fgd3begd6bdcadf31c2"
+// // Alert
+// data "DisplayName" "hcccd66efg761eg427cg9121g37cf43267b0f;2"
+// // Alert
+data "DisplayName" "he6b8ffb1g75b8g919agc9fcg65e68e24230e;1"
+// // You gain a +[1] bonus to Initiative and can't be &lt;LSTag Type="Status" Tooltip="SURPRISED"&gt;Surprised&lt;/LSTag&gt;.
+// data "Description" "h4bccaad4gb27bg4547gb506g16f35e47b130;5"
+// // You gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in &lt;LSTag Tooltip="Perception"&gt;Perception&lt;/LSTag&gt; and a bonus to Initiative equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;. You cannot be &lt;LSTag Type="Status" Tooltip="SURPRISED"&gt;Surprised&lt;/LSTag&gt;.
+data "Description" "h8f39c72dg4381g019fgd3begd6bdcadf31c2;1"
+// data "DescriptionParams" "5"
+// data "Icon" "PassiveFeature_Generic_Threat"
 data "Icon" "PassiveFeature_Generic_Threat"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "Initiative(5);StatusImmunity(SURPRISED)"
 data "Boosts" "Initiative(2);IF(CharacterLevelGreaterThan(4)):Initiative(1);IF(CharacterLevelGreaterThan(8)):Initiative(1);IF(CharacterLevelGreaterThan(12)):Initiative(1);IF(CharacterLevelGreaterThan(16)):Initiative(1);StatusImmunity(SURPRISED);ProficiencyBonus(Skill,Perception)"

@@ -3,18 +3,29 @@
 
 new entry "ModeratelyArmored"
 type "PassiveData"
+// // Moderately Armoured
+// data "DisplayName" "hc7ec371fg6a1cg4468g920ag28f3059635f3;2"
+// // Moderately Armoured
 data "DisplayName" "h150cb7dc07fb4b409c9d1956385e1c442143;1"
+// // You have &lt;LSTag Tooltip="ArmourProficiency"&gt;Armour Proficiency&lt;/LSTag&gt; with Medium Armour and shields.
+// data "Description" "h20014732g0400g4e54ga7c4g76fc99c787db;3"
+// // You have &lt;LSTag Tooltip="ArmourProficiency"&gt;Armour Proficiency&lt;/LSTag&gt; with Medium Armour and shields. Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; score is increased by 1 and you gain a +[1] bonus to &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; with the chosen &lt;LSTag Tooltip="Abilities"&gt;ability&lt;/LSTag&gt;.
 data "Description" "h06b53ccbd2904ff1bf2cf7a4cdfd4c60566e;1"
 data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_ModeratelyArmored"
 data "Icon" "PassiveFeature_ModeratelyArmored"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "Proficiency(MediumArmor);Proficiency(Shields)"
 data "Boosts" "Proficiency(MediumArmor);Proficiency(Shields)"
 
 // =================================== Ability score improvements through passives ===================================
 
 new entry "ModeratelyArmored_Strength"
 type "PassiveData"
+// // Moderately Armoured: Strength
 data "DisplayName" "hc04ddde6gcf4bg499dga9a5gd7fe6f713135;1"
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1].
 data "Description" "hf51dd462gb417g4b3bg9abegb841dfb988a7;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -23,7 +34,9 @@ data "Boosts" "Ability(Strength, 1);RollBonus(SavingThrow,1,Strength)"
 
 new entry "ModeratelyArmored_Dexterity"
 type "PassiveData"
+// // Moderately Armoured: Dexterity
 data "DisplayName" "he3f16e43g6666g44eeg89e8ge2790e9930ad;1"
+// // Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by [1].
 data "Description" "h1c4db49egc213g4be2g843dga5c4a9b3389c;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"

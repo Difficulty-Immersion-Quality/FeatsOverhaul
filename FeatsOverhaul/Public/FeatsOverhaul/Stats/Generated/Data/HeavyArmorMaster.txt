@@ -1,22 +1,35 @@
 // =================================== Heavy Armour Master ===================================
 // Now gives damage reduction for all incoming damage, and scales with proficiency bonus
+// TODO: Half proficiency bonus might be more balanced. DR is chonky.
 
 new entry "HeavyArmorMaster"
 type "PassiveData"
+// // Heavy Armour Master
+// data "DisplayName" "h3a9599eegc835g485egb629g31eeadfee623;1"
+// // Heavy Armour Master
 data "DisplayName" "h0f1a3597g8d4cg0da9g9326g924f0bb4f8fe;1"
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; score by [1] (up to a maximum of [2]), and reduce incoming damage from non-magical attacks by [3].
+// data "Description" "h062e72a8gb2bdg4575g9071g11acf604a776;4"
+// // While wearing Heavy Armour, reduce all incoming damage from all attacks by [1], increasing to [2] at level [3]. Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; score is increased by [4].
 data "Description" "h7a32f698g2bb9g411cg4033gb8df4e903cdb;2"
+// data "DescriptionParams" "1;20;3"
 data "DescriptionParams" "2;3;8;1"
+// data "Icon" "PassiveFeature_HeavyArmorMaster"
 data "Icon" "PassiveFeature_HeavyArmorMaster"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
 data "BoostContext" "OnEquip;OnCreate"
 data "BoostConditions" "HasHeavyArmor(context.Source)"
+// data "Boosts" "Ability(Strength, 1, 20); IF(HasHeavyArmor() and not HasDamageEffectFlag(DamageFlags.Magical)):DamageReduction(Slashing, Flat, 3); IF(HasHeavyArmor() and not HasDamageEffectFlag(DamageFlags.Magical)):DamageReduction(Bludgeoning, Flat, 3); IF(HasHeavyArmor() and not HasDamageEffectFlag(DamageFlags.Magical)):DamageReduction(Piercing, Flat, 3)"
 data "Boosts" "DamageReduction(All, Flat, LevelMapValue(CHT_HeavyArmourMaster))"
 
 // =================================== Ability score improvements through passives ===================================
 
 new entry "HeavyArmorMaster_Strength"
 type "PassiveData"
+// // Heavy Armour Master: Strength
 data "DisplayName" "h61359d4f1c9640b9a528258701ee1418968f;1"
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1].
 data "Description" "h70dba6eec0954cfc8a7e0ca4122744ff2e4e;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -25,7 +38,9 @@ data "Boosts" "Ability(Strength, 1)"
 
 new entry "HeavyArmorMaster_Constitution"
 type "PassiveData"
+// // Heavy Armour Master: Constitution
 data "DisplayName" "hfe87f587f9e7447b8a6de59f007b0de461df;1"
+// // Increase your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; by [1].
 data "Description" "hcac108df8d824dfc989a288c00a6f17e4c42;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"

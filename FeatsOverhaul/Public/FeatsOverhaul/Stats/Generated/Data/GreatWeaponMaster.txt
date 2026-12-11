@@ -4,7 +4,7 @@
 // type "PassiveData"
 // // Great Weapon Master: Bonus Attack
 // data "DisplayName" "h5a8b6c2eg1732g46f1g835cg56abab167ce8;2"
-// // When you land a <LSTag Tooltip="CriticalHit">Critical Hit</LSTag> or kill a target with a <LSTag Tooltip="MeleeWeaponAttack">melee weapon attack</LSTag>, you can make another melee weapon attack as a <LSTag Type="ActionResource" Tooltip="BonusActionPoint">bonus action</LSTag> that turn.
+// // When you land a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; or kill a target with a &lt;LSTag Tooltip="MeleeWeaponAttack"&gt;melee weapon attack&lt;/LSTag&gt;, you can make another melee weapon attack as a &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt; that turn.
 // data "Description" "h6fe12650gb5c8g41b6gad38gffed5180ee79;2"
 // data "Icon" "PassiveFeature_GreatWeaponMaster_BonusAttack"
 // data "PriorityOrder" "1"
@@ -26,15 +26,39 @@
 // data "UseCosts" "BonusActionPoint:1"
 // data "SpellFlags" "IsMelee;IsHarmful;Temporary"
 
+// new entry "GREAT_WEAPON_MASTER_BONUS_ATTACK"
+// type "StatusData"
+// data "StatusType" "BOOST"
+// // Great Weapon Master: Bonus Attack
+// data "DisplayName" "h8cc654e4gf251g4a6agbd40ged05219f81b5;2"
+// // Can make a melee attack as a bonus action.
+// data "Description" "h327244a1g1e6dg4206gb62fg65030c0a5cdc;2"
+// data "Icon" "PassiveAction_GreatWeaponMaster_AllIn"
+// data "StackId" "GREAT_WEAPON_MASTER_DAMAGE"
+// data "StackPriority" "0"
+// data "Boosts" "UnlockSpell(Target_GreatWeaponMaster_BonusAttack)"
+// data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog"
+// data "StatusGroups" "SG_RemoveOnRespec"
+
 // =================================== Great Weapon Master: All In ===================================
 // Damage bonus and attack roll penalty now scale with proficiency bonus
 
 new entry "GreatWeaponMaster_BonusDamage"
 type "PassiveData"
+// // Great Weapon Master: All In
+// data "DisplayName" "h1a37da67gccceg4c2fg8216g2c945f1fcb27;2"
+// // Great Weapon Master: All In
 data "DisplayName" "h307c2db0ge721g3c9cg4b6fga18f158a62c4;1"
+// // When attacking with a melee weapon you are &lt;LSTag Tooltip="Proficiency"&gt;Proficient&lt;/LSTag&gt; with and are wielding in both hands, &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt; take a -5 penalty, but their damage increases by 10.
+// data "Description" "ha0f91c86g48abg4437gbbe5g44c432313579;3"
+// // When attacking with a melee weapon you are &lt;LSTag Tooltip="Proficiency"&gt;Proficient&lt;/LSTag&gt; with and are wielding in both hands, you can deal additional damage equal to double your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; minus [1], at the cost of an &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt; penalty equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;.
 data "Description" "haa04cbe4g96bbg47d3g848bg793733ebf495;2"
 data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_GreatWeaponMaster_BonusDamage"
 data "Icon" "PassiveFeature_GreatWeaponMaster_BonusDamage"
+// data "PriorityOrder" "1"
 data "PriorityOrder" "1"
+// data "Properties" "IsToggled;ToggledDefaultAddToHotbar;ToggledDefaultOn;Highlighted"
 data "Properties" "IsToggled;ToggledDefaultAddToHotbar;ToggledDefaultOn;Highlighted"
+// data "Boosts" "IF(GreatWeaponMaster(context.Source)):RollBonus(MeleeWeaponAttack, -5);IF(GreatWeaponMaster(context.Source)):CharacterWeaponDamage(10)"
 data "Boosts" "IF(GreatWeaponMaster(context.Source) and IsMeleeWeaponAttack() and HasPassive('GreatWeaponMaster_BonusDamage',context.Source)):RollBonus(MeleeWeaponAttack, LevelMapValue(CHT_GWM_SS_AttackPenalty));IF(GreatWeaponMaster(context.Source)):CharacterWeaponDamage(LevelMapValue(CHT_GWM_SS_Damage))"

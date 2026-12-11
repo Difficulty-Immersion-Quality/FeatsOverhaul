@@ -3,7 +3,9 @@
 
 new entry "CrossbowExpert_Proficiency"
 type "PassiveData"
+// // Bow Expert: Proficiency
 data "DisplayName" "h0fc5dad2g48b0ge272gba06gf0eba243c113;1"
+// // You have gained &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; with all ranged weapons and your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; score has increased by [1].
 data "Description" "hdf9b2568g4822g7844gb402g6dcddedf3e71;3"
 data "DescriptionParams" "1"
 data "Icon" "PassiveFeature_CrossbowExpert_BonusShot"
@@ -15,11 +17,21 @@ data "Boosts" "Proficiency(HandCrossbows);Proficiency(LightCrossbows);Proficienc
 
 new entry "CrossbowExpert_PointBlank"
 type "PassiveData"
+// // Crossbow Expert: Point-Blank
+// data "DisplayName" "heeab5f82ge167g4718g97f9gf62b57fac83d;2"
+// // Bow Expert: Point-Blank
 data "DisplayName" "hcb7e445fg83c8g9612g06bagae1967394c39;1"
+// // When you make crossbow attacks within melee range, the &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt; do not have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt;.
+// data "Description" "hef9f4812gf1bfg4028gb116g28744e6cbfad;4"
+// // When you make bow attacks within melee range, the &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt; do not have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt;.
 data "Description" "h1cd080f5gbef9g3945gc187g68b5f3c9d3f2;1"
+// data "DescriptionParams" "Distance(1.5)"
 data "DescriptionParams" "Distance(1.5)"
+// data "Icon" "PassiveFeature_CrossbowExpert_PointBlank"
 data "Icon" "PassiveFeature_CrossbowExpert_PointBlank"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "IgnorePointBlankDisadvantage(Loading)"
 data "Boosts" "IgnorePointBlankDisadvantage(Ammunition)"
 
 // =================================== Bow Expert: Wounding ===================================
@@ -27,30 +39,88 @@ data "Boosts" "IgnorePointBlankDisadvantage(Ammunition)"
 
 new entry "CrossbowExpert_Wounding"
 type "PassiveData"
+// // Crossbow Expert: Wounding
+// data "DisplayName" "hb6ddf7e2g6c86g4555gbb4egf9799880ba3a;3"
+// // Bow Expert: Wounding
 data "DisplayName" "h48bfcf7eg2988gf03bgefd6g6293758c31fa;2"
+// // Your &lt;LSTag Type="Spell" Tooltip="Projectile_PiercingShot"&gt;Piercing Shot&lt;/LSTag&gt; inflicts &lt;LSTag Type="Status" Tooltip="GAPING_WOUND"&gt;Gaping Wounds&lt;/LSTag&gt; for twice as long.
+// data "Description" "he0d4d269gc706g4e6agac15g88de20720cc3;2"
+// // &lt;LSTag Type="Spell" Tooltip="Projectile_PiercingShot"&gt;Piercing Shot&lt;/LSTag&gt; and &lt;LSTag Type="Spell" Tooltip="Projectile_HamstringShot"&gt;Hamstring Shot&lt;/LSTag&gt; are harder for targets to resist and inflict their conditions for twice as long.
 data "Description" "h605c8779gc582gadffg6e7fg720a537b76bf;4"
+// data "Icon" "PassiveFeature_CrossbowExpert_WoundingAim"
 data "Icon" "PassiveFeature_CrossbowExpert_WoundingAim"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "UnlockSpellVariant(SpellId('Projectile_PiercingShot'), ModifyTooltipDescription())"
 data "Boosts" "UnlockSpellVariant(SpellId('Projectile_PiercingShot'), ModifyTooltipDescription());UnlockSpellVariant(SpellId('Projectile_HamstringShot'), ModifyTooltipDescription())"
+
+// =================================== Bow Expert: Wounding - Weapon Actions
 
 new entry "Projectile_HamstringShot"
 type "SpellData"
+// data "SpellType" "Projectile"
 data "SpellType" "Projectile"
 using "Projectile_HamstringShot"
+// using "Projectile_AdvancedProjectileWeaponAction"
+// data "Cooldown" "OncePerShortRest"
+// data "SpellSuccess" "IF(Character() and not SavingThrow(Ability.Constitution, ManeuverSaveDC()+2)):ApplyStatus(HAMSTRING,100,2);DealDamage(MainRangedWeapon, MainRangedWeaponDamageType);ExecuteWeaponFunctors(MainHand);"
 data "SpellSuccess" "IF(Character() and not HasPassive('CrossbowExpert_Wounding',context.Source) and not SavingThrow(Ability.Constitution, ManeuverSaveDC()+2)):ApplyStatus(HAMSTRING,100,2);IF(Character() and HasPassive('CrossbowExpert_Wounding',context.Source) and not SavingThrow(Ability.Constitution, ManeuverSaveDC()+4)):ApplyStatus(HAMSTRING,100,4);DealDamage(MainRangedWeapon, MainRangedWeaponDamageType);ExecuteWeaponFunctors(MainHand)"
+// data "SpellFail" "IF(HasStatus('YSRSLIDFWWADNIWHWIHLY')):SpawnExtraProjectiles(Projectile_HamstringShot);ApplyStatus(YSRSLIDFWWADNIWHWIHLY_YWNK,100,1)"
+// data "ExtraProjectileTargetConditions" "Enemy();"
+// data "ProjectileCount" "1"
+// data "Trajectories" "cd8dcbec-359a-4593-aca9-6164b3d4995d,20cb2b39-10eb-fe29-472d-cb81f9bb3922"
+// data "Icon" "Action_HamstringShot"
+// // Hamstring Shot
+// data "DisplayName" "h5a095ffeg06f5g46b1ga6a3g5ac12be845fa;2"
+// // Shoot an enemy in the thigh and possibly reduce their &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt; by [1].
+// data "Description" "hd979150dg28e9g497agb36cg23f3b522fb1b;5"
+// data "DescriptionParams" "50%"
+// data "TooltipAttackSave" "RangedWeaponAttack;Constitution"
+// data "TooltipStatusApply" "ApplyStatus(HAMSTRING,100,2)"
+// data "CastSound" "Action_Cast_HamstringShot"
+// data "SpellAnimation" "73afb4e5-8cfe-4479-95cf-16889597fee3,,;9583ecee-cf6c-4735-86db-7ebf1df15eae,,;de006e3f-70fb-4eb7-a98d-d845d15b20e8,,;50696db7-d931-4734-915d-32d038ba99a5,,;6ec808e1-e128-44ef-9361-a713bf86de8f,,;,,;f920a0a6-f257-4ce4-8d17-2dcaa7bb7bbb,,;,,;,,"
+// data "DualWieldingSpellAnimation" "73afb4e5-8cfe-4479-95cf-16889597fee3,,;9583ecee-cf6c-4735-86db-7ebf1df15eae,,;de006e3f-70fb-4eb7-a98d-d845d15b20e8,,;50696db7-d931-4734-915d-32d038ba99a5,,;6ec808e1-e128-44ef-9361-a713bf86de8f,,;,,;f920a0a6-f257-4ce4-8d17-2dcaa7bb7bbb,,;,,;,,"
+// data "PrepareEffect" "cb7f062b-0a9f-423a-945c-64de24a9301b"
+// data "CastEffect" "44076e08-5ecc-41d1-93f2-90d9663774cb"
 
 new entry "Projectile_PiercingShot"
 type "SpellData"
+// data "SpellType" "Projectile"
 data "SpellType" "Projectile"
 using "Projectile_PiercingShot"
-data "SpellSuccess" "IF(Character() and not HasPassive('CrossbowExpert_Wounding',context.Source) and not SavingThrow(Ability.Constitution, ManeuverSaveDC()+2)):ApplyStatus(GAPING_WOUND,100,2);IF(Character() and HasPassive('CrossbowExpert_Wounding',context.Source) and not SavingThrow(Ability.Constitution, ManeuverSaveDC()+4)):ApplyStatus(GAPING_WOUND,100,4);DealDamage(MainRangedWeapon, MainRangedWeaponDamageType);ExecuteWeaponFunctors(MainHand);"
+// using "Projectile_AdvancedProjectileWeaponAction"
+// data "Cooldown" "OncePerShortRest"
+// data "SpellSuccess" "IF(Character() and not HasPassive('CrossbowExpert_Wounding',context.Source) and not SavingThrow(Ability.Constitution, ManeuverSaveDC()+2)):ApplyStatus(GAPING_WOUND,100,2);IF(Character() and HasPassive('CrossbowExpert_Wounding',context.Source) and not SavingThrow(Ability.Constitution, ManeuverSaveDC()+2)):ApplyStatus(GAPING_WOUND,100,4);DealDamage(MainRangedWeapon, MainRangedWeaponDamageType);ExecuteWeaponFunctors(MainHand);"
+data "SpellSuccess" "IF(Character() and not HasPassive('CrossbowExpert_Wounding',context.Source) and not SavingThrow(Ability.Constitution, ManeuverSaveDC()+2)):ApplyStatus(GAPING_WOUND,100,2);IF(Character() and HasPassive('CrossbowExpert_Wounding',context.Source) and not SavingThrow(Ability.Constitution, ManeuverSaveDC()+4)):ApplyStatus(GAPING_WOUND,100,4);DealDamage(MainRangedWeapon, MainRangedWeaponDamageType);ExecuteWeaponFunctors(MainHand)"
+// data "SpellFail" "IF(HasStatus('YSRSLIDFWWADNIWHWIHLY')):SpawnExtraProjectiles(Projectile_PiercingShot);ApplyStatus(YSRSLIDFWWADNIWHWIHLY_YWNK,100,1)"
+// data "ExtraProjectileTargetConditions" "Enemy();"
+// data "Trajectories" "4a7e163c-176b-4d6e-af2b-22a1d95f6556,c1be5f20-beee-9526-9ff3-6c06446ad8af,c52a0e2a-1555-3c6c-e004-509e37db88a3"
+// data "Icon" "Action_PiercingShot"
+// // Piercing Shot
+// data "DisplayName" "h0bdd92afge500g4484g820dgbb47db366fc3;2"
+// // Deal regular damage and possibly inflict &lt;LSTag Type="Status" Tooltip="GAPING_WOUND"&gt;Gaping Wounds&lt;/LSTag&gt;, which cause extra damage on attacks.
+// data "Description" "h65d96dbcg7697g4779g87c5g32708261711a;4"
+// // Undead and Constructs can't receive Gaping Wounds.
+// data "ExtraDescription" "h0bd4445eg1031g48d6g8895gb96f1e51a210;1"
+// data "TooltipAttackSave" "RangedWeaponAttack;Constitution"
+// data "TooltipStatusApply" "ApplyStatus(GAPING_WOUND,100,2)"
+// data "CastSound" "Action_Cast_PiercingShot"
+// data "SpellAnimation" "73afb4e5-8cfe-4479-95cf-16889597fee3,,;9583ecee-cf6c-4735-86db-7ebf1df15eae,,;de006e3f-70fb-4eb7-a98d-d845d15b20e8,,;50696db7-d931-4734-915d-32d038ba99a5,,;6ec808e1-e128-44ef-9361-a713bf86de8f,,;,,;f920a0a6-f257-4ce4-8d17-2dcaa7bb7bbb,,;,,;,,"
+// data "DualWieldingSpellAnimation" "73afb4e5-8cfe-4479-95cf-16889597fee3,,;9583ecee-cf6c-4735-86db-7ebf1df15eae,,;de006e3f-70fb-4eb7-a98d-d845d15b20e8,,;50696db7-d931-4734-915d-32d038ba99a5,,;6ec808e1-e128-44ef-9361-a713bf86de8f,,;,,;f920a0a6-f257-4ce4-8d17-2dcaa7bb7bbb,,;,,;,,"
+// data "PrepareEffect" "cb7f062b-0a9f-423a-945c-64de24a9301b"
+// data "CastEffect" "732c29ee-1083-44b1-8974-4e8973a1b51c"
+// data "HitEffect" "967745e4-54b9-4a9a-926b-3f1e6f545eaa"
 
 // =================================== Hidden passive ===================================
 // Separate hidden passive for +1 Dexterity because it doesn't show it on the feat selection screen otherwise for some reason
 
 new entry "BowExpert_Dexterity"
 type "PassiveData"
-// Bow Expert
-data "DisplayName" "h00904b9fg3924gd523g5186gc2ac05c309b2;2"
+// // Bow Expert
+data "DisplayName" "h00904b9fg3924gd523g5186gc2ac05c309b2;1"
+// // Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by [1].
+data "Description" "h1c4db49egc213g4be2g843dga5c4a9b3389c;1"
+data "DescriptionParams" "1"
+data "Icon" "GenericIcon_Intent_Buff"
+data "Properties" "IsHidden"
 data "Boosts" "Ability(Dexterity,1)"
-

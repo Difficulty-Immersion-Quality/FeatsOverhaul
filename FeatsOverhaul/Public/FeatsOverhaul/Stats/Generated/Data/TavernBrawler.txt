@@ -3,8 +3,24 @@
 
 new entry "TavernBrawler"
 type "PassiveData"
+// // Tavern Brawler
+// data "DisplayName" "hcf652a63g4177g4d3fg9233g7258998f8d75;2"
+// // Tavern Brawler
 data "DisplayName" "h40099672g99d5ge597g2b9bgac0b47b23dd0;1"
+// // When you make an unarmed attack, use an improvised weapon, or throw something, your Strength &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt; is added to the damage and &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt; an additional time.
+// data "Description" "he0a1651bgd70eg4847g8a5eg9b219d1751a1;1"
+// // When you make an unarmed attack, use an improvised weapon, or throw something, you add a bonus equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; to the damage and &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt;.
 data "Description" "haed3f9b3g3c23g82f5g5d71gb78ca8f34001;1"
+// data "Icon" "PassiveFeature_TavernBrawler"
 data "Icon" "PassiveFeature_TavernBrawler"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
-data "Boosts" " IF(IsUnarmedAttack()):RollBonus(Attack,LevelMapValue(StandardProficiencyBonusScale));IF(IsMeleeUnarmedAttack()):CharacterUnarmedDamage(LevelMapValue(StandardProficiencyBonusScale));IF((IsRangedUnarmedAttack() or SpellId('Throw_ImprovisedWeapon') or SpellId('Throw_ImprovisedWeaponBerserker')) and not HasStatus('SG_Polymorph_BeastShape',context.Source)):DamageBonus(LevelMapValue(StandardProficiencyBonusScale));IF((IsUnarmedAttack() and HasStatus('SG_Polymorph_BeastShape',context.Source) or HasStatus('SLAYER_PLAYER',context.Source) or HasStatus('SLAYER_PLAYER_10',context.Source)) and not (Tagged('MYRMIDON_AIR',context.Source) or Tagged('MYRMIDON_FIRE',context.Source) or Tagged('MYRMIDON_WATER',context.Source))):DamageBonus(LevelMapValue(StandardProficiencyBonusScale))"
+// data "Boosts" " IF(IsMeleeUnarmedAttack()):RollBonus(Attack, StrengthModifier);IF(IsMeleeUnarmedAttack()):CharacterUnarmedDamage(StrengthModifier);IF(IsRangedUnarmedAttack()):RollBonus(Attack, StrengthModifier);IF(HasStatus('SG_Polymorph_BeastShape',context.Source) and not (Tagged('MYRMIDON_AIR',context.Source) or Tagged('MYRMIDON_FIRE',context.Source) or Tagged('MYRMIDON_WATER',context.Source))):DamageBonus(StrengthModifier)"
+// data "Boosts" "IF(IsMeleeUnarmedAttack()):RollBonus(Attack, StrengthModifier);IF(IsMeleeUnarmedAttack()):CharacterUnarmedDamage(StrengthModifier);IF(IsRangedUnarmedAttack()):RollBonus(Attack, StrengthModifier);IF(IsRangedUnarmedAttack()):DamageBonus(StrengthModifier);IF(HasStatus('SG_Polymorph_BeastShape',context.Source) and not (Tagged('MYRMIDON_AIR',context.Source) or Tagged('MYRMIDON_FIRE',context.Source) or Tagged('MYRMIDON_WATER',context.Source))):DamageBonus(StrengthModifier);"
+data "Boosts" "IF(IsUnarmedAttack()):RollBonus(Attack,LevelMapValue(StandardProficiencyBonusScale));IF(IsMeleeUnarmedAttack()):CharacterUnarmedDamage(LevelMapValue(StandardProficiencyBonusScale));IF((IsRangedUnarmedAttack() or SpellId('Throw_ImprovisedWeapon') or SpellId('Throw_ImprovisedWeaponBerserker')) and not HasStatus('SG_Polymorph_BeastShape',context.Source)):DamageBonus(LevelMapValue(StandardProficiencyBonusScale));IF((IsUnarmedAttack() and HasStatus('SG_Polymorph_BeastShape',context.Source) or HasStatus('SLAYER_PLAYER',context.Source) or HasStatus('SLAYER_PLAYER_10',context.Source)) and not (Tagged('MYRMIDON_AIR',context.Source) or Tagged('MYRMIDON_FIRE',context.Source) or Tagged('MYRMIDON_WATER',context.Source))):DamageBonus(LevelMapValue(StandardProficiencyBonusScale))"
+// data "StatsFunctorContext" "OnAttack"
+// data "StatsFunctorContext" ""
+// data "Conditions" "(IsRangedUnarmedAttack() or SpellId('Throw_ImprovisedWeapon') or SpellId('Throw_ImprovisedWeaponBerserker')) and HasDamageEffectFlag(DamageFlags.Hit)"
+// data "Conditions" ""
+// data "StatsFunctors" "DealDamage(StrengthModifier);"
+// data "StatsFunctors" ""

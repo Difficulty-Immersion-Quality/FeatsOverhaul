@@ -3,10 +3,19 @@
 
 new entry "Charger"
 type "PassiveData"
-data "DisplayName" "hcbdf6d17geaceg427cg82f8g7f215a4ae894;2"
-data "Description" "h4be0a2bcg66afg492fgb7fag79e1a07857f9;5"
+// // Charger
+// data "DisplayName" "h7d908629g6476g4c6dgae38g5f949c1d78e2;2"
+// // Charger
+data "DisplayName" "hcbdf6d17geaceg427cg82f8g7f215a4ae894;1"
+// // Let your speed intensify your onslaught. You can &lt;LSTag Type="Spell" Tooltip="Rush_Charger_Push"&gt;Shove&lt;/LSTag&gt; or deal additional &lt;LSTag Type="Spell" Tooltip="Rush_Charger_Attack&gt;Weapon Damage&lt;/LSTag&gt; when you attack.
+// data "Description" "hc91e8d9bgd9feg440eg91f0gb65a81a93737;5"
+// // Let your speed intensify your onslaught. You can charge forward to &lt;LSTag Type="Spell" Tooltip="Rush_Charger_Push"&gt;Shove&lt;/LSTag&gt; a target or deal additional &lt;LSTag Type="Spell" Tooltip="Rush_Charger_Attack"&gt;Weapon Damage&lt;/LSTag&gt; to it. You can only use Charger: Weapon Attack once per turn.
+data "Description" "h4be0a2bcg66afg492fgb7fag79e1a07857f9;1"
+// data "Icon" "Action_Charger_Attack"
 data "Icon" "Action_Charger_Attack"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted;ForceShowInCC"
+// data "Boosts" "UnlockSpell(Rush_Charger_Attack);UnlockSpell(Rush_Charger_Push);"
 data "Boosts" "UnlockSpell(Rush_Charger_Attack);UnlockSpell(Rush_Charger_Push)"
 
 // =================================== Charger: Weapon Attack ===================================
@@ -14,24 +23,83 @@ data "Boosts" "UnlockSpell(Rush_Charger_Attack);UnlockSpell(Rush_Charger_Push)"
 
 new entry "Rush_Charger_Attack"
 type "SpellData"
+// data "SpellType" "Rush"
 data "SpellType" "Rush"
 using "Rush_Charger_Attack"
+// using "Rush_SpringAttack"
+// data "Cooldown" ""
 data "Cooldown" "OncePerTurn"
+// data "SpellSuccess" "DealDamage((max(5,MainMeleeWeapon+5)), MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand)"
 data "SpellSuccess" "DealDamage(MainMeleeWeapon+(2*ProficiencyBonus), MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand)"
+// data "SpellFail" "ApplyStatus(SAVED_AGAINST_HOSTILE_SPELL, 100, 0)"
+// data "TargetConditions" "(Character() and not Dead()) or Item() and DistanceToTargetGreaterThan(3.0)"
+// data "Icon" "Action_Charger_Attack"
+// // Charger: Weapon Attack
+// data "DisplayName" "he8bda060g1455g4c7eg9820gecc4b0bd85f3;2"
+// // Charger: Weapon Attack
 data "DisplayName" "h5d7ac6e9ge966g315aga570g68fecc0612f5;1"
+// // Deal more damage: charge forward and slam your weapon into the first enemy in your way.
+// data "Description" "h9b32b3b6g1e06g449cg85ddg0e2ffb29b009;3"
+// // Charge forward and slam your weapon into the first enemy in your way. You add double your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; to the damage done.
 data "Description" "h684501ecg1279ga2b7g768cg0576b5993ea0;3"
+// data "TooltipDamageList" "DealDamage(MainMeleeWeapon+5, MainMeleeWeaponDamageType)"
 data "TooltipDamageList" "DealDamage(MainMeleeWeapon+(2*ProficiencyBonus), MainMeleeWeaponDamageType)"
+// data "TooltipAttackSave" "MeleeWeaponAttack"
+// data "TooltipStatusApply" ""
+// data "UseCosts" "ActionPoint:1;BonusActionPoint:1"
 data "UseCosts" "ActionPoint:1"
+// data "SpellFlags" "IsHarmful"
+// data "VerbalIntent" "Damage"
+// data "CastEffect" "9303b65a-805e-44d2-bf18-2edc3c9b2ae7"
+// data "TargetEffect" ""
+// data "HitEffect" ""
 
 // =================================== Charger: Shove ===================================
 // Remove action cost
 
 new entry "Rush_Charger_Push"
 type "SpellData"
+// data "SpellType" "Rush"
 data "SpellType" "Rush"
 using "Rush_Charger_Push"
+// using "Rush_SpringAttack"
+// data "Cooldown" ""
 data "Cooldown" "None"
+// data "SpellProperties" "RemoveStatus(SLEEP);RemoveStatus(SLEEPING);RemoveStatus(SG_Sleeping);"
+// data "TargetRadius" "9"
+// data "HitRadius" "1.5"
+// data "MovementSpeed" "40000"
+// data "SpellRoll" "Dead() or SkillCheck(Skill.Athletics,math.max(context.Target.GetPassiveSkill(Skill.Athletics),context.Target.GetPassiveSkill(Skill.Acrobatics)), IsSneakingOrInvisible())"
+// data "SpellSuccess" "IF(not Ally()):Force(ShoveDistance,OriginToEntity,Aggressive);IF(Ally()):Force(ShoveDistance,OriginToEntity,Friendly)"
+// data "SpellFail" "ApplyStatus(SAVED_AGAINST_HOSTILE_SPELL, 100, 0)"
+// data "TargetConditions" "(Character() and not Dead()) or Item() and DistanceToTargetGreaterThan(3.0) and CanShoveWeight() and IsMovable() and not Grounded()"
+// data "Icon" "Action_Charger_Attack"
+// // Charger: Shove
+// data "DisplayName" "hf0760c7dg872fg4c36g9e12gf1c0a3a76cae;2"
+// // Charger: Shove
 data "DisplayName" "h72833d90gba62g6cd6gd9aag580829633c2e;1"
+// // Charge forward and Shove the first enemy in your way. Your chances depend on your Athletics, and are higher if you're hidden or invisible.
+// data "Description" "h28b98607g6f65g43afga529g776d2fe1415f;3"
+// // Charge forward and Shove the first enemy in your way. Your chances depend on your &lt;LSTag Tooltip="Athletics"&gt;Athletics&lt;/LSTag&gt;, and are higher if you're &lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;hidden&lt;/LSTag&gt; or &lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;invisible&lt;/LSTag&gt;.
 data "Description" "hf242a988g31f5g0a81gff56g562571ce88e7;1"
+// // The shove distance depends on your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; and the target's weight.
+// data "ExtraDescription" "heb5d134egcadbg444agbb7fgb9cc2d9dab6d;3"
+// // The shove distance depends on your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; and the target's weight.
 data "ExtraDescription" "he16adc27gfc27g8de6g18edgef75687b2985;1"
+// data "TooltipDamageList" ""
+// data "TooltipAttackSave" ""
+// data "TooltipStatusApply" ""
+// data "PreviewCursor" "Melee"
+// data "CastTextEvent" "Cast"
+// data "CycleConditions" "CanShoveWeight() and not Grounded()"
+// data "UseCosts" "ActionPoint:1;BonusActionPoint:1"
 data "UseCosts" "BonusActionPoint:1"
+// data "SpellFlags" "IsHarmful;AddFallDamageOnLand"
+// data "VerbalIntent" "Damage"
+// data "PrepareEffect" "155b9bca-ac9c-4d39-9444-a1cf698e1d0e"
+// data "CastEffect" "ca9a14f4-9c13-4ea3-ba01-66212648fb62"
+// data "TargetEffect" ""
+// data "HitEffect" "ee7db620-5d9e-4c73-958d-e941975b0380"
+// data "StopAtFirstContact" "0"
+// data "HitExtension" "1"
+// data "OnlyHit1Target" "1"

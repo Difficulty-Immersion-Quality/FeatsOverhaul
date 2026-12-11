@@ -3,18 +3,29 @@
 
 new entry "LightlyArmored"
 type "PassiveData"
+// // Lightly Armoured
+// data "DisplayName" "h866b6355g682cg4415g8048gd8097dde30a6;2"
+// // Lightly Armoured
 data "DisplayName" "h7d111bb2c396488ba644afd9b4e62060ge39;1"
+// // You have &lt;LSTag Tooltip="ArmourProficiency"&gt;Armour Proficiency&lt;/LSTag&gt; with Light Armour.
+// data "Description" "h93762a30g66b3g4832gbf74ga7ba9930ea8c;3"
+// // You have &lt;LSTag Tooltip="ArmourProficiency"&gt;Armour Proficiency&lt;/LSTag&gt; with Light Armour. Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; score is increased by 1 and you gain a +[1] bonus to &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; with the chosen &lt;LSTag Tooltip="Abilities"&gt;ability&lt;/LSTag&gt;.
 data "Description" "h20e3546c6b0144fd8f1fb7eb4981e1f52b09;1"
 data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_LightlyArmored"
 data "Icon" "PassiveFeature_LightlyArmored"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "Proficiency(LightArmor)"
 data "Boosts" "Proficiency(LightArmor)"
 
 // =================================== Ability score improvements through passives + giving +1 saving throw bonus for selected ability ===================================
 
 new entry "LightlyArmored_Strength"
 type "PassiveData"
+// // Lightly Armoured: Strength
 data "DisplayName" "hc961c61eged64g4cdegac78gead899f4c561;1"
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1].
 data "Description" "hf51dd462gb417g4b3bg9abegb841dfb988a7;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -23,7 +34,9 @@ data "Boosts" "Ability(Strength, 1);RollBonus(SavingThrow,1,Strength)"
 
 new entry "LightlyArmored_Dexterity"
 type "PassiveData"
+// // Lightly Armoured: Dexterity
 data "DisplayName" "hd4931d2fgadcbg47edga3e7ga9ebde78159f;1"
+// // Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by [1].
 data "Description" "h1c4db49egc213g4be2g843dga5c4a9b3389c;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"

@@ -3,53 +3,116 @@
 
 new entry "ElementalAdept_Fire"
 type "PassiveData"
+// // Elemental Adept: Fire
+// data "DisplayName" "h89f07832g9299g4e2cgba03g83185f5a2cce;2"
+// // Elemental Adept: Fire
 data "DisplayName" "heb669d80gf75ag9f6fgfa38g0f4d23a3a0c6;1"
-data "Description" "h96c43911g2f2fg9acdg0811g5ee4d2bddf2f;3"
-data "DescriptionParams" "1"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Fire damage. In addition, when you deal Fire damage with a spell, you cannot roll a [1].
+// data "Description" "ha9d09cfbgfa6bg4bc9gadd5g7414ff5a7f4e;4"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Fire damage. When you deal Fire damage, deal [1] extra damage. Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; score is increased by 1.
+// data "Description" "h96c43911g2f2fg9acdg0811g5ee4d2bddf2f;3"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to[2]. When you deal[2], deal an additional [1]. Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; score is increased by 1.
+data "Description" "h96c43911g2f2fg9acdg0811g5ee4d2bddf2f;5"
+// data "DescriptionParams" "1"
+data "DescriptionParams" "DealDamage(1,Fire);DealDamage(,Fire)"
+// data "Icon" "PassiveFeature_ElementalAdept_Fire"
 data "Icon" "PassiveFeature_ElementalAdept_Fire"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "IF(MainDamageTypeIs(DamageType.Fire)):MinimumRollResult(Damage,2);IgnoreResistance(Fire,Resistant)"
 data "Boosts" "IgnoreResistance(Fire,Resistant);IF(HasDamageDoneForType(DamageType.Fire)):DamageBonus(1, Fire)"
 
 new entry "ElementalAdept_Acid"
 type "PassiveData"
+// // Elemental Adept: Acid
+// data "DisplayName" "h0292b491g1b8eg4cbega0c2gfe9edc42e2f1;2"
+// // Elemental Adept: Acid
 data "DisplayName" "h116afc68gf08cgc015gbb9bgb474469c59d0;1"
-data "Description" "hc148706fg9415gce1dgd09bg025395a0c430;3"
-data "DescriptionParams" "1"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Acid damage. In addition, when you deal Acid damage with a spell, you cannot roll a [1].
+// data "Description" "h12221a15ge3ffg49aega9b5g84c0bbfbf5a4;4"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Acid damage. When you deal Acid damage, deal [1] extra damage. Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; score is increased by 1.
+// data "Description" "hc148706fg9415gce1dgd09bg025395a0c430;3"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to[2]. When you deal[2], deal an additional [1]. Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; score is increased by 1.
+data "Description" "hc148706fg9415gce1dgd09bg025395a0c430;5"
+// data "DescriptionParams" "1"
+data "DescriptionParams" "DealDamage(1,Acid);DealDamage(,Acid)"
+// data "Icon" "PassiveFeature_ElementalAdept_Acid"
 data "Icon" "PassiveFeature_ElementalAdept_Acid"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "IF(MainDamageTypeIs(DamageType.Acid)):MinimumRollResult(Damage,2);IgnoreResistance(Acid,Resistant)"
 data "Boosts" "IgnoreResistance(Acid,Resistant);IF(HasDamageDoneForType(DamageType.Acid)):DamageBonus(1, Acid)"
 
 new entry "ElementalAdept_Cold"
 type "PassiveData"
+// // Elemental Adept: Cold
+// data "DisplayName" "h20b488e1g81ceg4fd6g927ag1a625e0945b5;2"
+// // Elemental Adept: Cold
 data "DisplayName" "h422fd444gd0b3g39e2g4d5bg60602df4c65f;1"
-data "Description" "hb608f80ag8bbcge928gfcb0g0d4d51258ad4;3"
-data "DescriptionParams" "1"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Cold damage. In addition, when you deal Cold damage with a spell, you cannot roll a [1].
+// data "Description" "hba896093ga12cg4148g8e89g49dead380f47;4"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Cold damage. When you deal Cold damage, deal [1] extra damage. Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; score is increased by 1.
+// data "Description" "hb608f80ag8bbcge928gfcb0g0d4d51258ad4;3"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to[2]. When you deal[2], deal an additional [1]. Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; score is increased by 1.
+data "Description" "hb608f80ag8bbcge928gfcb0g0d4d51258ad4;5"
+// data "DescriptionParams" "1"
+data "DescriptionParams" "DealDamage(1,Cold);DealDamage(,Cold)"
+// data "Icon" "PassiveFeature_ElementalAdept_Cold"
 data "Icon" "PassiveFeature_ElementalAdept_Cold"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "IF(MainDamageTypeIs(DamageType.Cold)):MinimumRollResult(Damage,2);IgnoreResistance(Cold,Resistant)"
 data "Boosts" "IgnoreResistance(Cold,Resistant);IF(HasDamageDoneForType(DamageType.Cold)):DamageBonus(1, Cold)"
 
 new entry "ElementalAdept_Lightning"
 type "PassiveData"
+// // Elemental Adept: Lightning
+// data "DisplayName" "h5b0a47b7gc69cg40a1gb380gc9bce33447e4;2"
+// // Elemental Adept: Lightning
 data "DisplayName" "hcb5896bfg6e99g71dfga82fg1cb4dcc6c337;1"
-data "Description" "h3023e386gd394g0057g153ag03220e734905;3"
-data "DescriptionParams" "1"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Lightning damage. In addition, when you deal Lightning damage with a spell, you cannot roll a [1].
+// data "Description" "h4718e953g18a9g4a1bg92f7gf4e1ae024b45;4"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Lightning damage. When you deal Lightning damage, deal [1] extra damage. Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; score is increased by 1.
+// data "Description" "h3023e386gd394g0057g153ag03220e734905;3"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to[2]. When you deal[2], deal an additional [1]. Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; score is increased by 1.
+data "Description" "h3023e386gd394g0057g153ag03220e734905;5"
+// data "DescriptionParams" "1"
+data "DescriptionParams" "DealDamage(1,Lightning);DealDamage(,Lightning)"
+// data "Icon" "PassiveFeature_ElementalAdept_Lightning"
 data "Icon" "PassiveFeature_ElementalAdept_Lightning"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "IF(MainDamageTypeIs(DamageType.Lightning)):MinimumRollResult(Damage,2);IgnoreResistance(Lightning,Resistant)"
 data "Boosts" "IgnoreResistance(Lightning,Resistant);IF(HasDamageDoneForType(DamageType.Lightning)):DamageBonus(1,Lightning)"
 
 new entry "ElementalAdept_Thunder"
 type "PassiveData"
+// // Elemental Adept: Thunder
+// data "DisplayName" "hf422d54egcb40g446eg92b8ga8ad74f9dbb8;2"
+// // Elemental Adept: Thunder
 data "DisplayName" "hd31bdec8g6b9ag5406gce24gbf835b88fd47;1"
-data "Description" "h55669630gc8fdgb1edge915gfc75413d73f6;3"
-data "DescriptionParams" "1"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Thunder damage. In addition, when you deal Thunder damage with a spell, you cannot roll a [1].
+// data "Description" "hc81c47fbgf1b7g41b2g89f0g83dd9affffd8;4"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Thunder damage. When you deal Thunder damage, deal [1] extra damage. Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; score is increased by 1.
+// data "Description" "h55669630gc8fdgb1edge915gfc75413d73f6;3"
+// // Spells you cast and attacks you make ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to[2]. When you deal[2], deal an additional [1]. Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; score is increased by 1.
+data "Description" "h55669630gc8fdgb1edge915gfc75413d73f6;5"
+// data "DescriptionParams" "1"
+data "DescriptionParams" "DealDamage(1,Thunder);DealDamage(,Thunder)"
+// data "Icon" "PassiveFeature_ElementalAdept_Thunder"
 data "Icon" "PassiveFeature_ElementalAdept_Thunder"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "IF(MainDamageTypeIs(DamageType.Thunder)):MinimumRollResult(Damage,2);IgnoreResistance(Thunder,Resistant)"
 data "Boosts" "IgnoreResistance(Thunder,Resistant);IF(HasDamageDoneForType(DamageType.Thunder)):DamageBonus(1,Thunder)"
 
-// Ability score improvements through passives
+// =================================== Ability score improvements through passives ===================================
+
 new entry "ElementalAdept_Intelligence"
 type "PassiveData"
+// // Elemental Adept: Intelligence
 data "DisplayName" "h2012a62c2d294e5f9e0a52248f3a4e6f7eba;1"
+// // Increase your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt; by [1].
 data "Description" "hb553153aec1d4641b01154e1d25355f93165;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -58,7 +121,9 @@ data "Boosts" "Ability(Intelligence, 1)"
 
 new entry "ElementalAdept_Wisdom"
 type "PassiveData"
+// // Elemental Adept: Wisdom
 data "DisplayName" "hc7958a9ed54b4c529a1777b4f815d9b0c322;1"
+// // Increase your &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; by [1].
 data "Description" "h5276aac1f93540189a2496f32f8c24b8gb23;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -67,7 +132,9 @@ data "Boosts" "Ability(Wisdom, 1)"
 
 new entry "ElementalAdept_Charisma"
 type "PassiveData"
+// // Elemental Adept: Charisma
 data "DisplayName" "hc6d78ead507e4029b92e83c1a27714747eae;1"
+// // Increase your &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; by [1].
 data "Description" "h588657cc9bde4733a2723fe28224caf44gg5;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"

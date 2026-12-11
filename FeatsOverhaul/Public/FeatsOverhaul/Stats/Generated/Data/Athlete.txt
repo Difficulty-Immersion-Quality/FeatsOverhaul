@@ -4,7 +4,7 @@
 // type "PassiveData"
 // // Athlete: Standing Up
 // data "DisplayName" "h77609175g99f7g4e74g9911g20c6033d4b7d;2"
-// // When you are <LSTag Type="Status" Tooltip="PRONE">Prone</LSTag>, standing up uses only [1] of your <LSTag Tooltip="MovementSpeed">movement speed</LSTag>.
+// // When you are &lt;LSTag Type="Status" Tooltip="PRONE"&gt;Prone&lt;/LSTag&gt;, standing up uses only [1] of your &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt;.
 // data "Description" "h4b8451c4g75dbg48adgb3a2g10cfe99f8585;4"
 // data "DescriptionParams" "Distance(1.5)"
 // data "Icon" "PassiveFeature_Athlete_StandUp"
@@ -16,7 +16,9 @@
 
 new entry "Athlete_Strength"
 type "PassiveData"
+// // Athlete: Strength
 data "DisplayName" "hb4fa3f4eg6569g4ee3g83aag1950b06c40f3;1"
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1].
 data "Description" "hf51dd462gb417g4b3bg9abegb841dfb988a7;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -25,7 +27,9 @@ data "Boosts" "Ability(Strength, 1)"
 
 new entry "Athlete_Dexterity"
 type "PassiveData"
+// // Athlete: Dexterity
 data "DisplayName" "h6d5d9846g2fafg4d64ga086gad1d2b694103;1"
+// // Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by [1].
 data "Description" "h1c4db49egc213g4be2g843dga5c4a9b3389c;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"

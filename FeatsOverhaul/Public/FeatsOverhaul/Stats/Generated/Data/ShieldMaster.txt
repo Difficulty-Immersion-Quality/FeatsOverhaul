@@ -4,26 +4,37 @@
 // type "PassiveData"
 // // Shield Master
 // data "DisplayName" "hd6465bacg19e6g40d4g8a6cg97785e828a29;1"
-// // While you are wielding a shield, you have a +2 bonus to Dexterity <LSTag Tooltip="SavingThrow">Saving Throws</LSTag>.
+// // While you are wielding a shield, you have a +2 bonus to Dexterity &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.
 // data "Description" "h56af6823g2011g4dd2ga1ffge8e2db50d784;3"
 // data "Icon" "PassiveFeature_ShieldMaster_PassiveBonuses"
 // data "Properties" "Highlighted"
 // data "Boosts" "IF(HasShieldEquipped() and not HasStatus('SG_Incapacitated')):RollBonus(SavingThrow,2,Dexterity)"
 
 // =================================== Shield Master: Block ===================================
-// Now a passive instead of a reaction (same effect as Rogue’s Evasion passive and does not stack with it) and will correctly halve damage on saving throw fail. Also reduces all damage taken by 1
+// Now a passive instead of a reaction (same effect as Rogue's Evasion passive and does not stack with it) and will correctly halve damage on saving throw fail. Also reduces all damage taken by 1
 
 new entry "ShieldMaster_Block"
 type "PassiveData"
+// // Shield Master: Block
+// data "DisplayName" "hf8515c6cg7e44g4100gbba8g80b92f16c5ce;2"
+// // Shield Master: Block
 data "DisplayName" "h855088edge642g42faga481g0487687d1fd1;1"
+// // If a spell forces you to make a Dexterity &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throw&lt;/LSTag&gt;, you can use a &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;reaction&lt;/LSTag&gt; to shield yourself. &lt;br&gt;&lt;br&gt;On a failed Saving Throw, you only take half damage. On a successful Saving Throw, you don't take any damage.
+// data "Description" "h603b55dcg15dbg4765g8dcagb331cac14863;3"
+// // While you are wearing a shield, all incoming damage is reduced by [1]. If a spell forces you to make a &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throw&lt;/LSTag&gt;, you only take half damage if you fail. On a successful &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throw&lt;/LSTag&gt;, you don't take any damage.
 data "Description" "h3fdc7402gdb3cgf4c2ge8feg72081620c975;2"
 data "DescriptionParams" "1"
+// data "ExtraDescription" ""
 data "ExtraDescription" ""
+// data "Icon" "PassiveFeature_ShieldMaster_Block"
 data "Icon" "PassiveFeature_ShieldMaster_Block"
+// data "PriorityOrder" "1"
 data "PriorityOrder" "1"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
 data "BoostContext" "OnEquip;OnCreate"
 data "BoostConditions" "HasShieldEquipped(context.Source)"
+// data "Boosts" "UnlockInterrupt(Interrupt_ShieldMaster)"
 data "Boosts" "AreaDamageEvade();DamageReduction(All, Flat, 1)"
 
 // =================================== Shield Master: Shield Blow ===================================
@@ -31,7 +42,9 @@ data "Boosts" "AreaDamageEvade();DamageReduction(All, Flat, 1)"
 
 new entry "ShieldMaster_Blow"
 type "PassiveData"
+// // Shield Master: Shield Blow
 data "DisplayName" "h9048c459g4a4bgad7dg2ba6gc4adb20a9a4c;1"
+// // You can use &lt;LSTag Type="Spell" Tooltip="Target_ShieldBlow_Riposte_Bonus"&gt;Shield Blow&lt;/LSTag&gt; as a &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt;.
 data "Description" "he4586ab3g8fe5gcf4eg3697g4a6054789eba;1"
 data "Icon" "PassiveFeature_ShieldMaster_Shove"
 data "Properties" "Highlighted;ForceShowInCC"
@@ -43,7 +56,9 @@ new entry "Target_ShieldBlow_Riposte_Bonus"
 type "SpellData"
 data "SpellType" "Target"
 using "Target_ShieldBlow_Riposte"
+// // Shield Blow
 data "DisplayName" "h0f2f4ba0g421bg6f64g78d7g2eda8e3f0c13;1"
+// // Strike an enemy with your shield. Your target must succeed a &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throw&lt;/LSTag&gt; or fall &lt;LSTag Type="Status" Tooltip="PRONE"&gt;Prone&lt;/LSTag&gt;.
 data "Description" "h9f259fb3gef8egf5b6g5e6dg5247dcb6627c;2"
 data "SpellSuccess" "ApplyStatus(PRONE,100,1);Force(0.5);IF(HasPassive('ShieldMaster_PassiveBonuses',context.Source) and HasPassive('MAG_Legendary_ShieldRiposte_Passive',context.Source)):DealDamage(2d4,Force,Nonmagical,,0,,true,true,false,true)"
 data "UseCosts" "BonusActionPoint:1"
@@ -52,8 +67,17 @@ data "UseCosts" "BonusActionPoint:1"
 new entry "MAG_Legendary_ShieldRiposte_Passive"
 type "PassiveData"
 using "MAG_Legendary_ShieldRiposte_Passive"
+// // Rebuke of the Mighty
+// data "DisplayName" "h946566c4ga493g4f40g839bg168fa4ea1ce6;3"
+// // When a foe hits you with a melee attack, you can use your reaction, dealing it [1] and knock it &lt;LSTag Type="Status" Tooltip="PRONE"&gt;Prone&lt;/LSTag&gt; unless they succeed a Dexterity &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throw&lt;/LSTag&gt;.
+// data "Description" "h26f21dd8g9317g42e3gacbagcc19abaf9ba6;4"
+// // When struck by a melee attack, you can riposte against your attacker with the Walking Fortress, dealing [1] and knocking them &lt;LSTag Type="Status" Tooltip="PRONE"&gt;Prone&lt;/LSTag&gt; unless they succeed a &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throw&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;If you have &lt;LSTag Type="Passive" Tooltip="ShieldMaster_Blow"&gt;Shield Master&lt;/LSTag&gt;, your &lt;LSTag Type="Spell" Tooltip="Target_ShieldBlow_Riposte"&gt;Shield Blow&lt;/LSTag&gt; will also deal an additional [2].
 data "Description" "h912c7db4g9ea0g416aga7edg2e991c3ecd24;1"
+// data "DescriptionParams" "DealDamage(2d4, Force)"
 data "DescriptionParams" "DealDamage(2d4,Force);DealDamage(2d4,Force)"
+// data "TooltipSave" "f762efbb-f8f1-493e-b248-2de1567b4bd2"
+// data "Icon" "Action_Bash"
+// data "Boosts" "UnlockInterrupt(Interrupt_Legendary_ShieldBlow)"
 
 // Change for all vanilla Shield Blows to use hybrid save DC instead of spell save DC 
 new entry "Target_Bash"
@@ -61,3 +85,52 @@ type "SpellData"
 data "SpellType" "Target"
 using "Target_Bash"
 data "SpellRoll" "not SavingThrow(Ability.Strength, HybridCasterWeaponActionDC())"
+
+// =================================== Shield Master: Shield Blow - Unused
+
+// new entry "ShieldMaster_Shove"
+// type "PassiveData"
+// // Shield Master: Shove
+// data "DisplayName" "h41329027gf057g46afg8900g50ad11e006f7;1"
+// // If you make a weapon attack, you can &lt;LSTag Type="Spell" Tooltip="Target_ShieldShove"&gt;Shove&lt;/LSTag&gt; a creature with your shield as a bonus action.
+// data "Description" "ha310aaf8ge08cg4f8bga24ega5a94e64d883;2"
+// data "Icon" "PassiveFeature_ShieldMaster_Shove"
+// data "Properties" "OncePerTurn"
+// data "StatsFunctorContext" "OnAttack"
+// data "Conditions" "HasShieldEquipped(context.Source) and (IsWeaponAttack() or IsUnarmedAttack() or SpellId('Target_CommandersStrike')) and HasUseCosts('ActionPoint', true) and not Tagged('EXTRA_ATTACK_BLOCKED',context.Source) and TurnBased() and ConditionResult(context.HitDescription.FirstAttack)"
+// data "StatsFunctors" "ApplyStatus(SELF, SHIELD_MASTER_SHOVE, 100, 1)"
+
+// new entry "SHIELD_MASTER_SHOVE"
+// type "StatusData"
+// data "StatusType" "BOOST"
+// // Shield Master: Shove
+// data "DisplayName" "h39bd1567g1a47g4e71ga7ccg1cb77ff5ef6a;2"
+// // Affected entity can &lt;LSTag Type="Spell" Tooltip="Target_ShieldShove"&gt;Shove&lt;/LSTag&gt; a creature with its shield as a bonus action.
+// data "Description" "hc86d3f2eg1690g46d0ga1f1g867f5c2941d2;2"
+// data "Icon" "PassiveFeature_ShieldMaster_Shove"
+// data "StackId" "SHIELD_MASTER_SHOVE"
+// data "Boosts" "UnlockSpell(Target_ShieldShove)"
+// data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog;DisablePortraitIndicator"
+// data "StatusGroups" "SG_RemoveOnRespec"
+
+// new entry "Target_ShieldShove"
+// type "SpellData"
+// data "SpellType" "Target"
+// using "Target_Shove"
+// data "SpellProperties" "RemoveStatus(SLEEP);RemoveStatus(SLEEPING);RemoveStatus(SELF, SHIELD_MASTER_SHOVE)"
+// data "RequirementConditions" "HasShieldEquipped(context.Source)"
+// data "Icon" "Action_ShieldShove"
+// // Shield Shove
+// data "DisplayName" "h36bda383gff8fg4c23g930ag51ef9e13ce7c;1"
+// // Shove a target with your shield to push it back.
+// data "Description" "h62c586bagac9dg4fb4gb59bge309907668f4;1"
+// data "CastSound" "Action_Cast_Weapon_ShieldShove,OFFHAND"
+// data "CastTextEvent" "CastOffhand"
+// data "SpellAnimation" "8b8bb757-21ce-4e02-a2f3-97d55cf2f90b,,;,,;722df2d7-7898-4b0b-b930-5a850b55ccf0,,;a693a7c3-e7e7-4edb-98dd-db5fd700663f,,;7bb52cd4-0b1c-4926-9165-fa92b75876a3,,;,,;0b07883a-08b8-43b6-ac18-84dc9e84ff50,,;,,;,,"
+// data "VerbalIntent" "Utility"
+// data "SpellFlags" "IsMelee;AddFallDamageOnLand;IsHarmful;Temporary"
+// data "SpellAnimationIntentType" "Aggressive"
+// data "PrepareEffect" "2458c36d-1f0a-42f9-aeeb-f725be981840"
+// data "CastEffect" "c17a618d-6308-440f-9bdb-372a2ba26dfc"
+// data "TargetEffect" "e4c72416-8872-4278-9bd2-ce1529ca88d7"
+// data "Sheathing" "Melee"

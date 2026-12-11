@@ -4,9 +4,9 @@
 new entry "Lucky"
 type "PassiveData"
 using "Lucky"
-// Lucky
+// // Lucky
 // data "DisplayName" "ha5802839g355ag4509g91a0g9f3a2be20c7f;3"
-// // You can use a <LSTag Type="ActionResource" Tooltip="LuckPoint">Luck Point</LSTag> to gain <LSTag Tooltip="Advantage">Advantage</LSTag> on your next <LSTag Tooltip="AbilityCheck">Ability Check</LSTag>.
+// // You can use a &lt;LSTag Type="ActionResource" Tooltip="LuckPoint"&gt;Luck Point&lt;/LSTag&gt; to gain &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on your next &lt;LSTag Tooltip="AbilityCheck"&gt;Ability Check&lt;/LSTag&gt;.
 // data "Description" "h426ba056g4512g4e0cgbb3ag176679520d2c;2"
 // data "TooltipUseCosts" "LuckPoint:1"
 // data "Icon" "PassiveFeature_Lucky_RollAdditionalDie"
@@ -18,3 +18,52 @@ data "Properties" "IsToggled;ToggledDefaultAddToHotbar;Highlighted"
 // data "StatsFunctorContext" "OnAbilityCheck"
 // data "StatsFunctors" "UseActionResource(SELF,LuckPoint,1,0)"
 // data "ToggleOffContext" "OnAbilityCheck"
+
+// =================================== Lucky: Reroll ===================================
+// Renamed for clarity
+// TODO: Interrupts Goon style.
+
+new entry "Lucky_Unlock"
+type "PassiveData"
+using "Lucky_Unlock"
+// // Lucky
+// data "DisplayName" "he172aaaegc3fcg490dg9562g7d6c5752750c;2"
+// // Lucky: Reroll
+data "DisplayName" "hcc0c3580g4e4bg4bd4ga26cgc8885c207da9;1"
+// // You can use a &lt;LSTag Type="ActionResource" Tooltip="LuckPoint"&gt;Luck Point&lt;/LSTag&gt; to gain &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on your next &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt; or &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throw&lt;/LSTag&gt;, or to make an enemy reroll their Attack Roll.
+// data "Description" "hfb1d8bb3g3909g4184ga5edgfff0b160079c;3"
+// data "Icon" "PassiveFeature_Lucky_ReplaceAttackersDie"
+// data "Properties" "Highlighted"
+// data "Boosts" "UnlockInterrupt(Interrupt_Lucky_RollAdditionalDie);UnlockInterrupt(Interrupt_Lucky_ReplaceAttackersDie);ActionResource(LuckPoint,3,0)"
+
+// new entry "Interrupt_Lucky_RollAdditionalDie"
+// type "InterruptData"
+// // Lucky: Reroll with Advantage
+// data "DisplayName" "h6bcc3d81g5543g47fcg8f0eg863a3211b2b5;6"
+// // Spend a &lt;LSTag Type="ActionResource" Tooltip="LuckPoint"&gt;Luck Point&lt;/LSTag&gt; to gain &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on your &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt; or &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throw&lt;/LSTag&gt;.
+// data "Description" "h6336890cg6505g4cd5ga18fg0f06e532eb37;5"
+// data "Icon" "PassiveFeature_Lucky_RollAdditionalDie"
+// data "InterruptContext" "OnPostRoll"
+// data "InterruptContextScope" "Self"
+// data "Container" "YesNoDecision"
+// data "Conditions" "not Dead(context.Observer) and (HasInterruptedAttack() and Self(context.Observer,context.Source) and IsRerollInterruptInteresting(context.Source)) or (HasInterruptedSavingThrow() and Self(context.Observer,context.Target) and IsRerollInterruptInteresting()) and not AnyEntityIsItem()"
+// data "Properties" "SetReroll(19,false)"
+// data "Cost" "LuckPoint:1"
+// data "InterruptDefaultValue" "Ask;Enabled"
+// data "EnableContext" "OnStatusApplied;OnStatusRemoved"
+
+// new entry "Interrupt_Lucky_ReplaceAttackersDie"
+// type "InterruptData"
+// // Lucky: Reroll Attacker's Die
+// data "DisplayName" "h157158c8g7db4g4b27g985bg03ff178a3baa;4"
+// // Spend a &lt;LSTag Type="ActionResource" Tooltip="LuckPoint"&gt;Luck Point&lt;/LSTag&gt; to force a creature to reroll its &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt;.
+// data "Description" "h28166fbcgedbeg4211ga862g22d330cade06;4"
+// data "Icon" "PassiveFeature_Lucky_ReplaceAttackersDie"
+// data "InterruptContext" "OnPostRoll"
+// data "InterruptContextScope" "Self"
+// data "Container" "YesNoDecision"
+// data "Conditions" "not Dead(context.Observer) and HasInterruptedAttack() and Self(context.Observer,context.Target) and not AnyEntityIsItem() and IsRerollInterruptInteresting(context.Source)"
+// data "Properties" "SetReroll(20,true)"
+// data "Cost" "LuckPoint:1"
+// data "InterruptDefaultValue" "Ask;Enabled"
+// data "EnableContext" "OnStatusApplied;OnStatusRemoved"

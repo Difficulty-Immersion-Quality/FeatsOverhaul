@@ -3,25 +3,36 @@
 
 new entry "DefensiveDuelist"
 type "PassiveData"
+// // Defensive Duellist
+// data "DisplayName" "h4ac5e779g24fbg4de3gbd04g81f25082caff;1"
+// // Duellist: Parry
 data "DisplayName" "h830c8c3da7604a92892ae9328d498af54a43;1"
+// // When attacked while wielding a &lt;LSTag Tooltip="Finesse"&gt;Finesse Weapon&lt;/LSTag&gt; you're &lt;LSTag Tooltip="Proficiency"&gt;Proficient&lt;/LSTag&gt; with, you can use a &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;reaction&lt;/LSTag&gt; to add your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; to your &lt;LSTag Tooltip="ArmourClass"&gt;Armour Class&lt;/LSTag&gt;, possibly causing the attack to miss.
+// data "Description" "h73d4efe8gab76g4dd0gb231g6a81b6d38ff9;2"
+// // When attacked while wielding a &lt;LSTag Tooltip="Finesse"&gt;Finesse Weapon&lt;/LSTag&gt; you're &lt;LSTag Tooltip="Proficiency"&gt;Proficient&lt;/LSTag&gt; with, you can use a &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;reaction&lt;/LSTag&gt; to add your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; to your &lt;LSTag Tooltip="ArmourClass"&gt;Armour Class&lt;/LSTag&gt;. Your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; score is increased by 1.
 data "Description" "h512fdfb8g0895g47beg8807gac20c01cbff7;2"
-data "DescriptionParams" "ProficiencyBonus"
+// data "DescriptionParams" "ProficiencyBonus"
+// data "TooltipUseCosts" "ReactionActionPoint:1"
 data "TooltipUseCosts" "ReactionActionPoint:1"
+// data "Icon" "PassiveFeature_DefensiveDualist"
 data "Icon" "PassiveFeature_DefensiveDualist"
+// data "PriorityOrder" "1"
 data "PriorityOrder" "3"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "UnlockInterrupt(Interrupt_DefensiveDuelist)"
 data "Boosts" "UnlockInterrupt(Interrupt_DefensiveDuelist);Ability(Dexterity,1);UnlockSpell(CHT_Duelist_RemoveVersatile)"
 
 // Interrupt: fix the conditions to properly trigger when the attack is from a non-enemy, and allow using while invisible
 new entry "Interrupt_DefensiveDuelist"
 type "InterruptData"
 using "Interrupt_DefensiveDuelist"
-// Defensive Duellist
+// // Defensive Duellist
 // data "DisplayName" "h30c13848ga882g4694g80ceg12693886a1c2;1"
-// When attacked with a melee attack, add your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; to your &lt;LSTag Tooltip="ArmourClass"&gt;Armour Class&lt;/LSTag&gt;, possibly causing attacks to miss.
+// // When attacked with a melee attack, add your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; to your &lt;LSTag Tooltip="ArmourClass"&gt;Armour Class&lt;/LSTag&gt;, possibly causing attacks to miss.
 // data "Description" "h02446f84g87f6g49b1g919bged15f84c0e66;4"
 // data "DescriptionParams" "ProficiencyBonus"
-// Requires a &lt;LSTag Tooltip="Finesse"&gt;Finesse Weapon&lt;/LSTag&gt; you are &lt;LSTag Tooltip="Proficiency"&gt;Proficient&lt;/LSTag&gt; in.
+// // Requires a &lt;LSTag Tooltip="Finesse"&gt;Finesse Weapon&lt;/LSTag&gt; you are &lt;LSTag Tooltip="Proficiency"&gt;Proficient&lt;/LSTag&gt; in.
 // data "ExtraDescription" "hfd7efab4gf066g4701gb7acg29e669b2e875;1"
 // data "Icon" "PassiveFeature_DefensiveDualist"
 // data "InterruptContext" "OnPostRoll"
@@ -44,7 +55,9 @@ data "InterruptFlags" "InterruptWhileInvisible"
 
 new entry "DefensiveDuelist_Precision"
 type "PassiveData"
+// // Duellist: Precision
 data "DisplayName" "h79a678f01ae64219b238623f25128313ae45;1"
+// // When you are holding a &lt;LSTag Tooltip="Finesse"&gt;Finesse Weapon&lt;/LSTag&gt; you're &lt;LSTag Tooltip="Proficiency"&gt;Proficient&lt;/LSTag&gt; with in one hand and your off-hand is empty, your &lt;LSTag Tooltip="MeleeWeaponAttack"&gt;melee weapon attacks&lt;/LSTag&gt; gain an &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt; bonus equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; and the number you need to roll a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; with them is reduced by [1].&lt;br&gt;&lt;br&gt;If your melee weapon has the &lt;LSTag Tooltip="Finesse"&gt;Finesse&lt;/LSTag&gt; and &lt;LSTag Tooltip="Versatile"&gt;Versatile&lt;/LSTag&gt; properties, you can &lt;LSTag Type="Spell" Tooltip="CHT_Duelist_RemoveVersatile"&gt;balance&lt;/LSTag&gt; it to remove the &lt;LSTag Tooltip="Versatile"&gt;Versatile&lt;/LSTag&gt; property from it.
 data "Description" "ha08ee9a5976a401a9d9ea09d0564bd55ac5c;1"
 data "DescriptionParams" "1"
 data "Icon" "PassiveFeature_FightingStyle_Duelling"
@@ -64,7 +77,9 @@ data "Level" "0"
 data "SpellProperties" "IF(CHT_DuelistCheck(GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand, CHT_DUELIST_REMOVED_VERSATILE, 100, -1);IF(not HasStatus('CHT_DUELIST_REMOVEVERSATILE_HELPER')):ApplyStatus(SELF,CHT_DUELIST_REMOVED_VERSATILE_HELPER,100,-1)"
 data "TargetConditions" "Self()"
 data "Icon" "PassiveFeature_DefensiveDualist"
+// // Duellist: Balance Weapon
 data "DisplayName" "h7bb30c90ge822g41ebg8191gad878262e9b5;1"
+// // Balance the melee weapon in your main hand for a duellist's hands, removing the &lt;LSTag Tooltip="Versatile"&gt;Versatile&lt;/LSTag&gt; property while binding it to your inventory. You may &lt;LSTag Type="Spell" Tooltip="CHT_Duelist_RemoveVersatile_Cancel"&gt;undo&lt;/LSTag&gt; this at any time.
 data "Description" "h0466eef8g6a5ag45cfg95aagb91fe4ad08ca;1"
 data "TooltipStatusApply" "ApplyStatus(CHT_DUELIST_REMOVED_VERSATILE, 100, -1)"
 data "PrepareSound" "Spell_Prepare_Buff_Gen_L1to3_01"
@@ -96,7 +111,9 @@ data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog;DisablePortraitIndi
 new entry "CHT_DUELIST_REMOVED_VERSATILE"
 type "StatusData"
 data "StatusType" "BOOST"
+// // Balanced Weapon
 data "DisplayName" "hb023c5d2g8817g4c47g9a20g2515b5a4caac;1"
+// // Weapon has the &lt;LSTag Tooltip="Versatile"&gt;Versatile&lt;/LSTag&gt; property removed and is bound to character's inventory.
 data "Description" "h93059cd3gb9bfg4082gbba2g3957ed6db4b0;1"
 data "Icon" "PassiveFeature_DefensiveDualist"
 data "StackId" "CHT_DUELIST_REMOVED_VERSATILE"
@@ -119,7 +136,9 @@ type "SpellData"
 data "SpellType" "Shout"
 using "CHT_Duelist_RemoveVersatile"
 data "SpellProperties" "RemoveStatus(SELF,CHT_DUELIST_REMOVED_VERSATILE_HELPER);ApplyEquipmentStatus(MeleeMainHand, CHT_DUELIST_REMOVED_VERSATILE_CANCEL_HELPER, 100, 0)"
+// // Duellist: Restore Versatile Weapon
 data "DisplayName" "h1d3aee54g050fg41d3gb64dg1e4d0f0f72a2;1"
+// // Restore the &lt;LSTag Tooltip="Versatile"&gt;Versatile&lt;/LSTag&gt; property to your main hand weapon.
 data "Description" "h7df13240gd0ffg4d1bgb37dgf7fbb42ca067;1"
 data "TooltipStatusApply" ""
 data "CastSound" "Spell_Cast_Buff_ProtectionFromEvilAndGood_L1to3"

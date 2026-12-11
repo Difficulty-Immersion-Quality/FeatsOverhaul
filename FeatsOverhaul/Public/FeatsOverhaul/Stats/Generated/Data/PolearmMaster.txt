@@ -3,14 +3,24 @@
 
 new entry "PolearmMaster_AttackOfOpportunity"
 type "PassiveData"
+// // Polearm Master: Opportunity Attack
+// data "DisplayName" "he1aa8aacg6f82g46b8gaadcg2ede1872fa70;1"
+// // Polearm Master: Opportunity Attack
 data "DisplayName" "h6b81fdc6gdc6egec70g7f25gf2cbec87fff8;1"
+// // When wielding a glaive, halberd, quarterstaff, or spear, you can make an &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attack&lt;/LSTag&gt; when a target comes within range.
+// data "Description" "h5937777fgb71ag475bgb867gccf71cc07023;1"
+// // When wielding a glaive, halberd, pike, quarterstaff, spear, javelin, or trident, you can make an &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attack&lt;/LSTag&gt; when a target comes within range.
 data "Description" "h697b2cf3g279aga146ge50ag1d967a742c8d;1"
+// // Prerequisite: Must be wielding a glaive, halberd, quarterstaff, or spear.
+// data "ExtraDescription" "ha88312bag12ebg46f1gb79cg3b65572427c8;1"
+// data "Icon" "PassiveFeature_PolearmMaster_AttackOfOpportunity"
 data "Icon" "PassiveFeature_PolearmMaster_AttackOfOpportunity"
+// data "Boosts" "UnlockInterrupt(Interrupt_PolearmMaster)"
 data "Boosts" "UnlockInterrupt(Interrupt_PolearmMaster)"
 data "Properties" "Highlighted"
 
 // Allow interrupt to work if disguised. Also no longer triggers if target if invisible or is under the effects of Disengage, Panache, or Fancy Footwork
-// Bug Fix: Gnoll's Sudden Rush is properly implementated in the conditions, preventing Opportunity Atacks against them.
+// Bug Fix: Gnoll's Sudden Rush is properly implemented in the conditions, preventing Opportunity Attacks against them.
 // Bug Fix: Can now be used by Invisible player characters.
 // Changes: Invisible creatures can be attacked if the entity reacting can see through invisibility.
 // Changes: Player characters can now break Sanctuary with an Opportunity Attack.
@@ -19,17 +29,17 @@ data "Properties" "Highlighted"
 new entry "Interrupt_PolearmMaster"
 type "InterruptData"
 using "Interrupt_PolearmMaster"
-// Polearm Master: Opportunity Attack
+// // Polearm Master: Opportunity Attack
 // data "DisplayName" "hbc71d36cgf470g41d4gad2cg9876b1b8b06a;1"
-// Polearm Master: Opportunity Attack
+// // Polearm Master: Opportunity Attack
 data "DisplayName" "hb66859e8gd45bg8e13g9dfbg9bfcfe2d2f53;1"
-// Make an &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attack&lt;/LSTag&gt; whenever a creature enters your reach.
+// // Make an &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attack&lt;/LSTag&gt; whenever a creature enters your reach.
 // data "Description" "hb9c219feg8ecdg403cgb3bbg793ca7feef70;3"
-// Make an &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attack&lt;/LSTag&gt; whenever a creature enters your reach.
+// // Make an &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attack&lt;/LSTag&gt; whenever a creature enters your &lt;LSTag Tooltip="Reach"&gt;reach&lt;/LSTag&gt;.
 data "Description" "hd86fb36cg83fag3ae1ge0a7gf9366ff6bc89;1"
-// Prerequisite: Must be wielding a glaive, halberd, quarterstaff, or spear.
+// // Prerequisite: Must be wielding a glaive, halberd, quarterstaff, or spear.
 // data "ExtraDescription" "h92b56851gffa7g41f4ga3abg76330e742626;1"
-// Prerequisite: Must be wielding a glaive, halberd, pike, quarterstaff, spear, javelin, or trident.
+// // Prerequisite: Must be wielding a glaive, halberd, pike, quarterstaff, spear, javelin, or trident.
 data "ExtraDescription" "h7a70afc8gb481gba1aga700g724ef7d0a458;1"
 // data "Icon" "PassiveFeature_PolearmMaster_AttackOfOpportunity"
 // data "InterruptContext" "OnEnterAttackRange"
@@ -51,13 +61,25 @@ data "InterruptFlags" "InterruptWhileInvisible"
 
 new entry "PolearmMaster_BonusAttack"
 type "PassiveData"
+// // Polearm Master: Bonus Attack
+// data "DisplayName" "h0f0adf72gb81dg4ce5gb950gfaeefe51c389;1"
+// // Polearm Master: Bonus Attack
 data "DisplayName" "h373122d1g38ceg802ag719egbfa84a2cb266;1"
+// // When attacking with a glaive, halberd, quarterstaff, or spear, you can use a bonus action to attack with the butt of your weapon and deal [1].
+// data "Description" "h725d97fcge6eag4f57g896agc54535f61ba1;1"
+// // When attacking with a glaive, halberd, pike, quarterstaff, spear, javelin, or trident, you can use a &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt; to attack with the butt of your weapon and deal [1].
 data "Description" "h86eac956g2d43g4d6fg23cbg701bb67a7e8d;1"
+// data "DescriptionParams" "DealDamage(1d4+max(DexterityModifier,StrengthModifier), Bludgeoning)"
 data "DescriptionParams" "DealDamage(1d4+max(DexterityModifier,StrengthModifier), Bludgeoning)"
+// data "Icon" "Action_PolearmMaster_BonusAttack"
 data "Icon" "Action_PolearmMaster_BonusAttack"
+// data "Properties" "OncePerTurn"
 data "Properties" "OncePerTurn;Highlighted"
+// data "StatsFunctorContext" "OnAttack"
 data "StatsFunctorContext" "OnAttack"
+// data "Conditions" "TurnBased() and ConditionResult(context.HitDescription.FirstAttack) and IsMeleeWeaponAttack() and (HasWeaponProperty(WeaponProperties.Reach, GetAttackWeapon(context.Source)) or Tagged('WPN_STAVE', GetAttackWeapon(context.Source)) or Tagged('WPN_SPEAR', GetAttackWeapon(context.Source)))"
 data "Conditions" "TurnBased() and ConditionResult(context.HitDescription.FirstAttack) and IsMeleeWeaponAttack() and (HasWeaponProperty(WeaponProperties.Reach, GetAttackWeapon(context.Source)) or Tagged('WPN_STAVE', GetAttackWeapon(context.Source)) or Tagged('WPN_TRIDENT', GetActiveWeapon(context.Source, true)) or Tagged('WPN_SPEAR', GetAttackWeapon(context.Source))  or Tagged('WPN_JAVELIN', GetActiveWeapon(context.Source, true)))"
+// data "StatsFunctors" "ApplyStatus(SELF, POLEARM_MASTER_BONUS_ATTACK, 100, 1)"
 data "StatsFunctors" "ApplyStatus(SELF, POLEARM_MASTER_BONUS_ATTACK, 100, 1)"
 
 // Highlight the icon for the bonus attack spell when it becomes available
@@ -65,8 +87,16 @@ new entry "POLEARM_MASTER_BONUS_ATTACK"
 type "StatusData"
 data "StatusType" "BOOST"
 using "POLEARM_MASTER_BONUS_ATTACK"
+// // Polearm Clout
+// data "DisplayName" "hf58f3547g8e9bg45efg81ceg5874c8fef2e9;2"
+// // Sweep your polearm around, whacking a foe with the weapon's heavy haft.
+// data "Description" "h84b36bfcgc879g45b6gaa61gc149d010c63d;2"
+// data "DescriptionParams" "DealDamage(1d4, Bludgeoning)"
+// data "Icon" "PassiveFeature_PolearmMaster_BonusAttack"
+// data "StackId" "POLEARM_MASTER_BONUS_ATTACK"
 // data "Boosts" "UnlockSpell(Target_PolearmMaster_BonusAttack)"
 data "Boosts" "UnlockSpell(Target_PolearmMaster_BonusAttack);UnlockSpellVariant(SpellId('Target_PolearmMaster_BonusAttack'),ModifyIconGlow())"
+// data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog;DisablePortraitIndicator"
 
 // Make damage riders work with the bonus attack and have the damage also change to using your spellcasting ability modifier if you have a spellcasting ability override status on your weapon
 // TODO: figure out why the HEXBLADE_BIND status isn't working in either of Goon's khn checks (Goon_IsSpellcastingModifierWeapon and Goon_IsCharismaModifierWeapon) nor in the vanilla status check used for this spell
@@ -74,23 +104,42 @@ new entry "Target_PolearmMaster_BonusAttack"
 type "SpellData"
 data "SpellType" "Target"
 using "Target_PolearmMaster_BonusAttack"
+// using "Target_MainHandAttack"
+// data "SpellProperties" "RemoveStatus(SELF, POLEARM_MASTER_BONUS_ATTACK);GROUND:DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);GROUND:ExecuteWeaponFunctors(MainHand);CastOffhand[GROUND:DealDamage(OffhandMeleeWeapon, OffhandMeleeWeaponDamageType);GROUND:ExecuteWeaponFunctors(OffHand)];IF(not Player(context.Source)):ApplyStatus(SELF,AI_HELPER_EXTRAATTACK,100,1)"
+// data "TargetRadius" "MeleeMainWeaponRange"
 // data "RequirementConditions" "(HasWeaponProperty(WeaponProperties.Reach, GetActiveWeapon(context.Source)) or Tagged('WPN_STAVE', GetActiveWeapon(context.Source, true)) or Tagged('WPN_SPEAR', GetActiveWeapon(context.Source, true))) "
 data "RequirementConditions" "(HasWeaponProperty(WeaponProperties.Reach, GetActiveWeapon(context.Source)) or Tagged('WPN_STAVE', GetActiveWeapon(context.Source, true)) or Tagged('WPN_TRIDENT', GetActiveWeapon(context.Source, true)) or Tagged('WPN_SPEAR', GetActiveWeapon(context.Source, true)) or Tagged('WPN_JAVELIN', GetActiveWeapon(context.Source, true)))"
 // data "SpellSuccess" "IF(HasAnyStatus({}, {}, {'HEXBLADE_BIND', 'PACT_BLADE'}, GetAttackWeapon())):DealDamage(1d4+max(DexterityModifier,StrengthModifier), Bludgeoning,,,0,,,,,,MainMeleeWeapon);IF(HasAnyStatus({'HEXBLADE_BIND', 'PACT_BLADE'}, {}, {}, GetAttackWeapon())):DealDamage(1d4+CharismaModifier, Bludgeoning,,,0,,,,,,MainMeleeWeapon);"
 data "SpellSuccess" "IF(not WieldingFinesseWeapon(context.Source) and not (Goon_AttackingWithSpellcastingModifierWeapon() or Goon_AttackingWithWisdomModifierWeapon() or Goon_AttackingWithCharismaModifierWeapon())):DealDamage(1d4+StrengthModifier,Bludgeoning,,,0,,,,,,MainMeleeWeapon);IF(WieldingFinesseWeapon(context.Source) and not (Goon_AttackingWithSpellcastingModifierWeapon() or Goon_AttackingWithWisdomModifierWeapon() or Goon_AttackingWithCharismaModifierWeapon())):DealDamage(1d4+max(StrengthModifier,DexterityModifier),Bludgeoning,,,0,,,,,,MainMeleeWeapon);IF(Goon_AttackingWithSpellcastingModifierWeapon()):DealDamage(1d4+max(IntelligenceModifier, WisdomModifier, CharismaModifier), Bludgeoning,,,0,,,,,,MainMeleeWeapon);IF(not Goon_AttackingWithSpellcastingModifierWeapon() and Goon_AttackingWithWisdomModifierWeapon()):DealDamage(1d4+WisdomModifier, Bludgeoning,,,0,,,,,,MainMeleeWeapon);IF(not Goon_AttackingWithSpellcastingModifierWeapon() and (Goon_AttackingWithCharismaModifierWeapon())):DealDamage(1d4+CharismaModifier, Bludgeoning,,,0,,,,,,MainMeleeWeapon)"
+// data "Icon" "Action_PolearmMaster_BonusAttack"
+// // Polearm Clout
+// data "DisplayName" "hdaade16fgee60g400dgbba1gb988a803ffbb;2"
+// // Polearm Clout
 data "DisplayName" "hcd723e04gc2fage95ag8f7fg103cea0319e5;1"
+// // Sweep your polearm around, whacking a foe with the weapon's heavy haft.
+// data "Description" "h711a98c2g1a3bg4ab1g9a70ga05f39cb9bf6;2"
+// // Sweep your polearm around, whacking a foe with the weapon's heavy haft.
 data "Description" "h2cdd9089gf05ag635bgf7c9g903c96bd869f;1"
 // data "DescriptionParams" "DealDamage(1d4+max(DexterityModifier,StrengthModifier), Bludgeoning)"
 data "DescriptionParams" "DealDamage(1d4+max(DexterityModifier,StrengthModifier), Bludgeoning)"
 // data "TooltipDamageList" "DealDamage(1d4+max(DexterityModifier,StrengthModifier), Bludgeoning)"
 data "TooltipDamageList" "DealDamage(1d4+max(DexterityModifier,StrengthModifier), Bludgeoning)"
+// data "CastSound" "Action_Cast_Gen_PolearmMasterBonusAttack"
+// data "UseCosts" "BonusActionPoint:1"
+// data "SpellAnimation" "e4c33fe4-af36-47b7-9f61-51f2f6924210,,;9a52d1ad-09df-473a-bb0c-039b234a37af,5b75ce41-11c8-47ba-aae1-ff664b1f7096,3056d5e2-ff67-4806-958e-23ee1284fc8c;962fa683-1f5e-46c0-8323-596af00d2954,7a6d2859-3050-4393-b445-3e757856f283,3056d5e2-ff67-4806-958e-23ee1284fc8c;ea68cfbb-960e-409f-a967-fdc27ba36378,8fcf26ea-ff00-449e-806e-6e80fba3eafe,38b610f3-6423-41de-855f-c7914279d2fc;6574bfb9-d601-4760-bd53-867747514006,,;66cf0be9-de93-4821-a755-32fdda2743e8,557df80f-8fcc-4a05-a247-7d7c8b5f9923,0810c910-0d90-4036-960f-24957976edb5;a28c0e11-6dc4-4f40-8e58-14e0d7ae4172,,;,,;,,"
+// data "VerbalIntent" "Damage"
+// data "WeaponTypes" "Melee"
+// data "SpellFlags" "IsMelee;IsHarmful;Temporary"
+// data "CastEffect" "9a209fc9-6479-4792-9470-f7d88ce93277"
 
 // =================================== Polearm Master: Reach Weapon ===================================
 // New passive: dynamically give non-Reach polearms the Reach property when they are equipped with both hands
 
 new entry "CHT_PolearmMaster_Reach"
 type "PassiveData"
+// // Polearm Master: Reach Weapon
 data "DisplayName" "he52e426cg26b5g4aadgaf99gc0642aa664d7;1"
+// // When wielding a quarterstaff, spear, or trident with both hands, and the weapon has the &lt;LSTag Tooltip="Versatile"&gt;Versatile&lt;/LSTag&gt; property but not the &lt;LSTag Tooltip="Reach"&gt;Reach&lt;/LSTag&gt; property, it gains the &lt;LSTag Tooltip="Reach"&gt;Reach&lt;/LSTag&gt; property.
 data "Description" "he7c2fcafg03c2g4cdcga1edgb8ab8f7e6f1e;1"
 data "Icon" "PassiveFeature_WarGodsBlessing"
 data "StatsFunctorContext" "OnCreate;OnEquip;OnTurn"

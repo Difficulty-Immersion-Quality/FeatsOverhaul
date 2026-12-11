@@ -1,11 +1,19 @@
 // =================================== Weapon Master ===================================
-// Now gives +1 damage bonus to weapon attacks
+// Now gives half Proficiency Bonus damage bonus to weapon attacks
 
 new entry "WeaponMaster"
 type "PassiveData"
+// // Weapon Master
+// data "DisplayName" "ha4d4a2b6gb639g45d1gbf12g8bfd4b5be053;1"
+// // Weapon Master
 data "DisplayName" "h1e943614gf87agc994g685cgec3246f543d5;1"
+// // You have gained &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; with four weapons of your choice.
+// data "Description" "hf3bf18d8gcbe2g43bbg86e4g20c4034e9c83;1"
+// // You have gained &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; with all weapons and a weapon Fighting Style of your choice. Your weapon attacks deal extra damage equal to half your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;, rounded down. Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; score is increased by 1.
 data "Description" "h422bfbdag718fg699dgef4cgb6795febefea;1"
+// data "Icon" "PassiveFeature_WeaponMaster"
 data "Icon" "PassiveFeature_WeaponMaster"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
 data "Boosts" "Proficiency(SimpleWeapons);Proficiency(MartialWeapons);IF(IsWeaponAttack()):DamageBonus(ProficiencyBonus/2)"
 
@@ -13,7 +21,9 @@ data "Boosts" "Proficiency(SimpleWeapons);Proficiency(MartialWeapons);IF(IsWeapo
 
 new entry "WeaponMaster_Strength"
 type "PassiveData"
+// // Weapon Master: Strength
 data "DisplayName" "h754d4cc40ef645ba82f5f63b2ef1c6df3e96;1"
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1].
 data "Description" "h5fa60502168e45759df3a8401c8a914568db;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -22,7 +32,9 @@ data "Boosts" "Ability(Strength, 1)"
 
 new entry "WeaponMaster_Dexterity"
 type "PassiveData"
+// // Weapon Master: Dexterity
 data "DisplayName" "hd36ee7980727442588daf360ba0731667f4g;1"
+// // Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by [1].
 data "Description" "h5dccc7b456644dc1ad58fb496cfc882deg4g;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"

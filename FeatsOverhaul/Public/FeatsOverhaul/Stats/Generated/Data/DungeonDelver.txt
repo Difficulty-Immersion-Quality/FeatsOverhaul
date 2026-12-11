@@ -1,20 +1,48 @@
 // =================================== Dungeon Delver: Expertise ===================================
-// Expertise in more skills and rollbonus bonus to Dexterity saving throws
+// New passive to grant Expertise in more skills and rollbonus bonus to Dexterity saving throws
 
 new entry "DungeonDelver_Expertise"
 type "PassiveData"
+// // Dungeon Delver: Expertise
 data "DisplayName" "ha35597cdg2bb3g8a2agcfb3g5929b216157b;1"
+// // You have &lt;LSTag Tooltip="Expertise"&gt;Expertise&lt;/LSTag&gt; in &lt;LSTag Tooltip="SleightOfHand"&gt;Sleight of Hand&lt;/LSTag&gt; and &lt;LSTag Tooltip="Perception"&gt;Perception&lt;/LSTag&gt; &lt;LSTag Tooltip="SkillCheck"&gt;Checks&lt;/LSTag&gt;. You gain a +[1] bonus to &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;, and your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; or &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; score is increased by 1.
 data "Description" "hb82a68a9g45c1ge32ag7510g48461f74d61b;2"
 data "DescriptionParams" "1"
 data "Icon" "PassiveFeature_DungeonDelver_Perception"
 data "Properties" "Highlighted"
 data "Boosts" "ProficiencyBonus(Skill,Perception);ExpertiseBonus(Perception);ProficiencyBonus(Skill,SleightOfHand);ExpertiseBonus(SleightOfHand);RollBonus(SavingThrow,1,Dexterity)"
 
+// =================================== Dungeon Delver: Perception ===================================
+
+// new entry "DungeonDelver_Perception"
+// type "PassiveData"
+// // Dungeon Delver: Perception
+// data "DisplayName" "h1718f7ebgdeb5g4051g918cg696a057e3a25;1"
+// // You have &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on Perception &lt;LSTag Tooltip="AbilityCheck"&gt;Checks&lt;/LSTag&gt; made to detect hidden objects.
+// data "Description" "h61d99584g092cg4745gb69ag99b445999706;1"
+// data "Icon" "PassiveFeature_DungeonDelver_Perception"
+// data "Properties" "Highlighted"
+// data "Boosts" "IF(Item()):Advantage(Skill,Perception)"
+
+// =================================== Dungeon Delver: Resist Traps ===================================
+
+// new entry "DungeonDelver_ResistTraps"
+// type "PassiveData"
+// // Dungeon Delver: Resist Traps
+// data "DisplayName" "hbccb5200g6260g47a6ga0c3g1daa736cabf6;1"
+// // You have &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; made to avoid traps and &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to trap damage.
+// data "Description" "h67914ae8g1c62g45bcg9890gadf3aba9a389;1"
+// data "Icon" "PassiveFeature_DungeonDelver_ResistTraps"
+// data "Properties" "Highlighted"
+// data "Boosts" "IF(IsTrap()):Advantage(SavingThrow, Strength);IF(IsTrap()):Advantage(SavingThrow, Wisdom);IF(IsTrap()):Advantage(SavingThrow, Constitution);IF(IsTrap()):Advantage(SavingThrow, Dexterity);IF(IsTrap()):Advantage(SavingThrow, Intelligence);IF(IsTrap()):Advantage(SavingThrow, Charisma);IF(IsTrap()):DamageReduction(All,Half)"
+
 // =================================== Ability score improvements through passives ===================================
 
 new entry "DungeonDelver_Dexterity"
 type "PassiveData"
+// // Dungeon Delver: Dexterity
 data "DisplayName" "h24dfda8025994b7ca56b9e9c14c4b3a8ggg4;1"
+// // Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by [1].
 data "Description" "ha57cbd449a224313acc8b0d6d7e42ddd8cf4;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -23,7 +51,9 @@ data "Boosts" "Ability(Dexterity, 1)"
 
 new entry "DungeonDelver_Wisdom"
 type "PassiveData"
+// // Dungeon Delver: Wisdom
 data "DisplayName" "h9963dc24bece4a448553150560844f28aa98;1"
+// // Increase your &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; by [1].
 data "Description" "he4e5c2a4cb07495492153a8d917b64e8dg3c;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"

@@ -3,18 +3,29 @@
 
 new entry "SpellSniper_Critical"
 type "PassiveData"
+// // Spell Sniper
+// data "DisplayName" "h3abb25c3g5277g4e27g8a7dg11e16d12fcdd;1"
+// // Spell Sniper: Arcane Marksmanship
 data "DisplayName" "hcd18d56dg77c3g407dgb974gd4a27bdd85b1;1"
+// // The number you need to &lt;LSTag Tooltip="AttackRoll"&gt;roll&lt;/LSTag&gt; a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; while attacking with a spell is reduced by 1. This effect can stack.
+// data "Description" "h82a5c523gd8bag47c5gb74fga97c6bb5eec4;3"
+// // Your &lt;LSTag Tooltip="RangedSpellAttack"&gt;Ranged Spell Attacks&lt;/LSTag&gt; do not receive penalties from &lt;LSTag Tooltip="HighGroundRules"&gt;High Ground Rules&lt;/LSTag&gt;, and the number you need to &lt;LSTag Tooltip="AttackRoll"&gt;roll&lt;/LSTag&gt; a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; with them is reduced by 1.
 data "Description" "hb3433a9fg2dbdg41bfgaae8g650eacb3a0ed;1"
+// data "Icon" "PassiveFeature_SpellSniper_Snipe"
 data "Icon" "PassiveFeature_SpellSniper_Snipe"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "IF(IsSpell() and IsSpellAttack()):ReduceCriticalAttackThreshold(1)"
 data "Boosts" "IF(IsSpell() and IsSpellAttack()):ReduceCriticalAttackThreshold(1);IgnoreLowGroundPenalty(RangedSpellAttack)"
 
 // =================================== Spell Sniper: Empowered Spells ===================================
-// New passive to give advantage on damage rolls for select list of spells
+// New passive to give advantage on spell attack damage rolls
 
 new entry "SpellSniper_Empowered"
 type "PassiveData"
+// // Spell Sniper: Empowered Spells
 data "DisplayName" "h10bed100gba9dg4187gbbffgec83807b26af;1"
+// // When you deal damage with a &lt;LSTag Tooltip="Cantrip"&gt;cantrip&lt;/LSTag&gt; or spell using an &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt;, you roll your damage dice twice and use the highest result. &lt;LSTag Tooltip="Cantrip"&gt;Cantrips&lt;/LSTag&gt; and spells that have multiple attacks do not benefit from this for subsequent attacks after the first.
 data "Description" "h77a2ec95g1349g4105gb33fg0d1c2111e481;1"
 data "Icon" "PassiveFeature_SpellSniper_Spell"
 data "Properties" "Highlighted"

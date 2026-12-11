@@ -39,26 +39,47 @@ data "InterruptFlags" "InterruptWhileInvisible"
 // type "PassiveData"
 // // Sentinel: Snare
 // data "DisplayName" "h5d1804e6g83a8g4cefga5b0g89437047cae3;4"
-// // When you hit a creature with an <LSTag Tooltip="OpportunityAttack">Opportunity Attack</LSTag>, it can no longer move for the rest of its turn.
+// // When you hit a creature with an &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attack&lt;/LSTag&gt;, it can no longer move for the rest of its turn.
 // data "Description" "h78aadfb6g3438g4bdcg948fg08900665571d;5"
 // data "Icon" "PassiveFeature_Sentinel_ZeroSpeed"
 // data "Properties" "Highlighted"
 
+// new entry "SENTINEL"
+// type "StatusData"
+// data "StatusType" "BOOST"
+// // Sentinel Foe
+// data "DisplayName" "h08cbf9f9gf641g4a53gb074g16cc0f469658;2"
+// // Can't move. Restrained by an &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attack&lt;/LSTag&gt; from a Sentinel.
+// data "Description" "h2beeba0bg1e95g411fg9077g217d1f9a9a0a;2"
+// data "Icon" "PassiveFeature_Sentinel_ZeroSpeed"
+// data "StillAnimationType" "Snared"
+// data "StillAnimationPriority" "Snared"
+// data "StackId" "SENTINEL"
+// data "TickType" "EndTurn"
+// data "Boosts" "ActionResourceBlock(Movement)"
+// data "StatusPropertyFlags" "DisableCombatlog;DisableOverhead"
+// data "StatusGroups" "SG_RemoveOnRespec"
+
 // =================================== Sentinel: Opportunity Advantage ===================================
 
-// new entry "Target_Sentinel_AttackOfOpportunity"
-// type "SpellData"
-// data "SpellType" "Target"
-// using "Target_MainHandAttack"
-// data "SpellSuccess" "DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);ApplyStatus(SENTINEL,100,1)"
-// data "Icon" "PassiveFeature_Sentinel_Attack"
-// data "TooltipStatusApply" "ApplyStatus(SENTINEL,100,1)"
+// new entry "Sentinel_OpportunityAdvantage"
+// type "PassiveData"
+// // Sentinel: Opportunity Advantage
+// data "DisplayName" "ha6b0d656g6b78g4ddeg9ff6gd74ce7de49eb;2"
+// // You have &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attacks&lt;/LSTag&gt;.
+// data "Description" "h85d32fdbg67c2g43c9ga4e4gd10db070a9a1;3"
+// data "Icon" "PassiveFeature_Sentinel_OpportunityAdvantage"
+// data "Properties" "Highlighted"
+// data "Boosts" "IF(SpellId('Target_Sentinel_AttackOfOpportunity')):Advantage(AttackRoll)"
 
 // Add pushback to Sentinel's opportunity attack if you also have Polearm Master
 new entry "Target_Sentinel_AttackOfOpportunity"
 type "SpellData"
 data "SpellType" "Target"
 using "Target_MainHandAttack"
+// data "SpellSuccess" "DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);ApplyStatus(SENTINEL,100,1)"
 data "SpellSuccess" "IF(HasPassive('PolearmMaster_AttackOfOpportunity',context.Source) and HasWeaponProperty(WeaponProperties.Reach, GetAttackWeapon(context.Source))):Force(0.8);DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);ApplyStatus(SENTINEL,100,1)"
+// data "Icon" "PassiveFeature_Sentinel_Attack"
 data "Icon" "PassiveFeature_Sentinel_Attack"
+// data "TooltipStatusApply" "ApplyStatus(SENTINEL,100,1)"
 data "TooltipStatusApply" "ApplyStatus(SENTINEL,100,1)"

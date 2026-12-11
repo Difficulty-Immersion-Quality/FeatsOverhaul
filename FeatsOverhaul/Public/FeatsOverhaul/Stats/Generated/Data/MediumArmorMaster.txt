@@ -3,13 +3,24 @@
 
 new entry "MediumArmorMaster"
 type "PassiveData"
+// // Medium Armour Master
+// data "DisplayName" "ha0cc91d9g0295g41bdgad78g46ffc8b217d4;2"
+// // Medium Armour Master
 data "DisplayName" "h014e2037gb08dg99fdg9643gac915d5fdc69;1"
+// // When you wear Medium Armour, it doesn't impose &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt; on Stealth &lt;LSTag Tooltip="AbilityCheck"&gt;Checks&lt;/LSTag&gt;. The bonus to &lt;LSTag Tooltip="ArmourClass"&gt;Armour Class&lt;/LSTag&gt; you can gain from your Dexterity &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt; also becomes +[1] instead of +[2].
+// data "Description" "h9f463949g869ag408agb2deg4270133d18bb;2"
+// // When you wear Medium Armour, it doesn't impose &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="Stealth"&gt;Stealth&lt;/LSTag&gt; &lt;LSTag Tooltip="SkillCheck"&gt;Checks&lt;/LSTag&gt;. Gain a +[1] bonus to &lt;LSTag Tooltip="ArmourClass"&gt;Armour Class&lt;/LSTag&gt;, and at the start of combat, you gain &lt;LSTag Tooltip="TemporaryHitPoints"&gt;temporary hit points&lt;/LSTag&gt; equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; while wearing Medium Armour. Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; score is increased by 1.
 data "Description" "h306f7e67gfcb4gb306g240bgf1f046cb760d;1"
+// data "DescriptionParams" "3;2"
 data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_MediumArmorMaster"
 data "Icon" "PassiveFeature_MediumArmorMaster"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "BoostContext" "OnCreate;OnEquip"
 data "BoostContext" "OnCreate;OnEquip"
 data "BoostConditions" "CHT_WearingMediumArmour(context.Source)"
+// data "Boosts" "IF(not HasStatus('MAG_EXOTIC_MATERIAL_ARMOR_TECHNICAL', context.Source)):ArmorAbilityModifierCapOverride(Hide, 3);IF(not HasStatus('MAG_EXOTIC_MATERIAL_ARMOR_TECHNICAL', context.Source)):ArmorAbilityModifierCapOverride(ChainShirt, 3);IF(not HasStatus('MAG_EXOTIC_MATERIAL_ARMOR_TECHNICAL', context.Source)):ArmorAbilityModifierCapOverride(ScaleMail, 3);IF(not HasStatus('MAG_EXOTIC_MATERIAL_ARMOR_TECHNICAL', context.Source)):ArmorAbilityModifierCapOverride(BreastPlate, 3);IF(not HasStatus('MAG_EXOTIC_MATERIAL_ARMOR_TECHNICAL', context.Source)):ArmorAbilityModifierCapOverride(HalfPlate, 3)"
 data "Boosts" "AC(1)"
 data "StatsFunctorContext" "OnCombatStarted"
 data "Conditions" "CHT_WearingMediumArmour(context.Source)"
@@ -20,6 +31,7 @@ new entry "CHT_MEDIUMARMORMASTER_TEMP_HP"
 type "StatusData"
 data "StatusType" "BOOST"
 using "MAG_TEMPORARY_HP"
+// // Entity gained &lt;LSTag Tooltip="TemporaryHitPoints"&gt;temporary hit points&lt;/LSTag&gt; equal to its &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;.
 data "Description" "h3d05f29fd30a40729b20979984a8f787a15g;1"
 data "StackPriority" "3"
 data "Boosts" "TemporaryHP(ProficiencyBonus)"
@@ -28,7 +40,9 @@ data "Boosts" "TemporaryHP(ProficiencyBonus)"
 
 new entry "MediumArmorMaster_Strength"
 type "PassiveData"
+// // Medium Armour Master: Strength
 data "DisplayName" "hb4eaca87b146425a9b9a61e39d38b7582ad0;1"
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1].
 data "Description" "ha9b462e09a064a348115921d09d686e3c9dg;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -37,7 +51,9 @@ data "Boosts" "Ability(Strength, 1)"
 
 new entry "MediumArmorMaster_Dexterity"
 type "PassiveData"
+// // Medium Armour Master: Dexterity
 data "DisplayName" "he21caf77e44d470f8875fb49c373926aefb9;1"
+// // Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by [1].
 data "Description" "h11d1ea1042ba4296807dae8dc4f5fb37c9e6;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
