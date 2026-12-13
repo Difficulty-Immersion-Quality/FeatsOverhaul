@@ -1,117 +1,121 @@
 
 function StatusDoesNotInvokeOnStatusApply()
-	return StatusId('PERFORM_POSITIVE_DOS2_1')
-    | StatusId('PERFORM_POSITIVE_DOS2_2')
-    | StatusId('PERFORM_POSITIVE_DOS2_3')
-    | StatusId('DOS2_JOIN_1')
-    | StatusId('DOS2_JOIN_2')
-    | StatusId('DOS2_JOIN_3')
-    | StatusId('PERFORM_POSITIVE')
-    | StatusId('PERFORM_POSITIVE_THEPOWER')
-    | StatusId('PERFORM_POSITIVE_STARGAZING')
-    | StatusId('PERFORM_POSITIVE_BARDDANCE')
-    | StatusId('PERFORM_NEGATIVE')
-    | StatusId('DASH')
-    | StatusId('DASH_STACKED')
-    | StatusId('DASH_STACKED_2')
-    | StatusId('SNEAKING') 
-    | StatusId('SNEAKING_CLEAR')
-    | StatusId('SNEAKING_LIGHTLY_OBSCURED')
-    | StatusId('SNEAKING_HEAVILY_OBSCURED')
-    | StatusId('DISENGAGE') 
-    | StatusId('NON_LETHAL')
-    | StatusId('MONK_SOUND_SWITCH')
-    | StatusId('FLANKED')
-    | StatusId('MAG_FROST_DURATION_TECHNICAL')
-    | StatusId('MAG_FROST_FROZEN_CHECK_TECHNICAL') 
-    | StatusId('MAG_RADIANT_RADIATING_ORB_DURATION_TECHNICAL')
-    | StatusId('MAG_ZOC_FORCE_CONDUIT_DURATION_TECHNICAL')
-    | StatusId('MAG_FIRE_HEAT_DURATION_TECHNICAL')
-    | StatusId('MAG_THUNDER_REVERBERATION_DURATION_TECHNICAL')
-    | StatusId('MAG_PSYCHIC_MENTAL_FATIGUE_DURATION_TECHNICAL')
-	| StatusId('MAG_VIOLENCE_DURATION_TECHNICAL')
-	| StatusId('MAG_MOMENTUM_DURATION_TECHNICAL')
-	| StatusId('MAG_CHARGED_LIGHTNING_DURATION_TECHNICAL')
-	| StatusId('MAG_ATTACK_DEBUFF_DURATION_TECHNICAL')
-	| StatusId('MAG_FORCE_SHIELD_WARD_TECHNICAL')
-	| StatusId('MAG_GISH_ARCANE_ACUITY_DURATION_TECHNICAL')
-	| StatusId('PASSIVE_AGONIZING_BLAST')
-	| StatusId('PASSIVE_ARMOR_OF_AGATHYS')
-	| StatusId('PASSIVE_ARMOR_OF_AGATHYS_ATTACKER')
-	| StatusId('PASSIVE_BANE')
-	| StatusId('PASSIVE_BLESS')
-	| StatusId('PASSIVE_DARK_ONES_BLESSING')
-	| StatusId('PASSIVE_DEFENSIVE_DUELIST')
-	| StatusId('PASSIVE_DISCIPLE_OF_LIFE')
-	| StatusId('PASSIVE_FIGHTING_STYLE_PROTECTION')
-	| StatusId('PASSIVE_HEX')
-	| StatusId('PASSIVE_HUNTERS_MARK')
-	| StatusId('PASSIVE_REPELLING_BLAST')
-	| StatusId('PASSIVE_STAGE_FRIGHT')
-	| StatusId('PASSIVE_TRUE_STRIKE')
-	| StatusId('PASSIVE_WARDING_FLARE')
-	| StatusId('PASSIVE_STEADY_ATTACK')
-	| StatusId('PASSIVE_FULL_SWING_ATTACK')
-	| StatusId('PASSIVE_GAPING_WOUND_ATTACK')
-	| StatusId('PASSIVE_OVERWHELM_ATTACK')
-	| StatusId('INTERRUPT_SMITE_DIVINE_VFX')
-	| StatusId('INTERRUPT_BARDIC_INSPIRATION_ATTACK')
-	| StatusId('INTERRUPT_BARDIC_INSPIRATION_SAVINGTHROW')
-	| StatusId('INTERRUPT_BARDIC_INSPIRATION_COMBAT_ATTACK')
-	| StatusId('INTERRUPT_BARDIC_INSPIRATION_COMBAT_DEFENSE')
-	| StatusId('INTERRUPT_BARDIC_INSPIRATION_COMBAT_DAMAGE')
-	| StatusId('INTERRUPT_CUTTING_WORDS')
-	| StatusId('INTERRUPT_CUTTING_WORDS_TARGET')
-	| StatusId('INTERRUPT_DEFENSIVE_DUELIST')
-	| StatusId('INTERRUPT_GIANTKILLER')
-	| StatusId('INTERRUPT_RIPOSTE')
-	| StatusId('MAGESLAYER_AURA_BUFF')
-    | StatusId('YSRSLIDFWWADNIWHWIHLY_YWNK')
-    | StatusId('SAVED_AGAINST_HOSTILE_SPELL')
-    | StatusId('SANCTUARY_AURA')
-    | StatusId('SEE_INVISIBILITY_SEEN')
-    | StatusId('SEE_INVISIBILITY_REVEAL')
-    | StatusId('SEE_INVISIBILITY_SUCCESS')
-    | StatusId('PASSIVE_EPOCH_ACID')
-    | StatusId('PASSIVE_ABSOLUTES_BANE')
-    | StatusId('PASSIVE_BANEFUL_BOND')
-    | StatusId('PASSIVE_HAROLDISH_DOOM')
-    | StatusId('PASSIVE_INFERNAL_TOUCH')
-    | StatusId('PASSIVE_SWEET_BLOODLETTING')
-    | StatusId('PASSIVE_COMPELLED_DUEL')
-    | StatusId('PASSIVE_LESSER_INFERNAL_TOUCH')
-    | StatusId('PASSIVE_RUPTURING')
-    | StatusId('PASSIVE_ABSOLUTE_NIGHT')
-    | StatusId('PASSIVE_SHADOW_BLINDING')
-    | StatusId('PASSIVE_CAUTERISER')
-    | StatusId('PASSIVE_EPOCH_BURNING')
-    | StatusId('PASSIVE_HELLSTALKER')
-    | StatusId('PASSIVE_DAZZLING_RAY')
-    | StatusId('PASSIVE_CHILLING_COUNTER')
-    | StatusId('PASSIVE_INSIDIOUS_COLD')
-    | StatusId('PASSIVE_EPOCH_CHILLED')
-    | StatusId('PASSIVE_INFECTIOUS_MADNESS')
-    | StatusId('PASSIVE_SPITEFUL_THUNDER')
-    | StatusId('PASSIVE_DAZING_ECHO')
-    | StatusId('PASSIVE_FLY_TRAP')
-    | StatusId('PASSIVE_BLOODCURDLING_EMISSION')
-    | StatusId('PASSIVE_TORTUROUS_EDGES')
-    | StatusId('PASSIVE_PROMISED_VICTORY')
-    | StatusId('PASSIVE_INFERNAL_WEAPON')
-    | StatusId('PASSIVE_HANDMAIDENS_POISON')
-    | StatusId('PASSIVE_MALEBOLGE_STINGER')
-    | StatusId('PASSIVE_ENVENOM')
-    | StatusId('PASSIVE_SUSSUR_WEAPON')
-    | StatusId('PASSIVE_SHOCKING_STING')
-    | StatusId('PASSIVE_COUNTERSHOCK')
-    | StatusId('PASSIVE_INFESTED')
-    | StatusId('PASSIVE_BAD_BREATH')
-    | StatusId('PASSIVE_LESSER_INFERNAL_RETRIBUTION')
-    | StatusId('PASSIVE_GRIM_IRONY')
-    | StatusId('PASSIVE_OVERCHARGE')
-    | StatusId('PASSIVE_IMPERIAL_RETALIATION')
-    | StatusId('PASSIVE_SANCTIFIED_WEAPON')
-	| StatusId('ATT_TIMESTOP_HELPER')
+    if StatusId('PERFORM_POSITIVE_DOS2_1').Result
+    or StatusId('PERFORM_POSITIVE_DOS2_2').Result
+    or StatusId('PERFORM_POSITIVE_DOS2_3').Result
+    or StatusId('DOS2_JOIN_1').Result
+    or StatusId('DOS2_JOIN_2').Result
+    or StatusId('DOS2_JOIN_3').Result
+    or StatusId('PERFORM_POSITIVE').Result
+    or StatusId('PERFORM_POSITIVE_THEPOWER').Result
+    or StatusId('PERFORM_POSITIVE_STARGAZING').Result
+    or StatusId('PERFORM_POSITIVE_BARDDANCE').Result
+    or StatusId('PERFORM_NEGATIVE').Result
+    or StatusId('DASH').Result
+    or StatusId('DASH_STACKED').Result
+    or StatusId('DASH_STACKED_2').Result
+    or StatusId('SNEAKING').Result
+    or StatusId('SNEAKING_CLEAR').Result
+    or StatusId('SNEAKING_LIGHTLY_OBSCURED').Result
+    or StatusId('SNEAKING_HEAVILY_OBSCURED').Result
+    or StatusId('DISENGAGE').Result
+    or StatusId('NON_LETHAL').Result
+    or StatusId('MONK_SOUND_SWITCH').Result
+    or StatusId('FLANKED').Result
+    or StatusId('MAG_FROST_DURATION_TECHNICAL').Result
+    or StatusId('MAG_FROST_FROZEN_CHECK_TECHNICAL').Result
+    or StatusId('MAG_RADIANT_RADIATING_ORB_DURATION_TECHNICAL').Result
+    or StatusId('MAG_ZOC_FORCE_CONDUIT_DURATION_TECHNICAL').Result
+    or StatusId('MAG_FIRE_HEAT_DURATION_TECHNICAL').Result
+    or StatusId('MAG_THUNDER_REVERBERATION_DURATION_TECHNICAL').Result
+    or StatusId('MAG_PSYCHIC_MENTAL_FATIGUE_DURATION_TECHNICAL').Result
+    or StatusId('MAG_VIOLENCE_DURATION_TECHNICAL').Result
+    or StatusId('MAG_MOMENTUM_DURATION_TECHNICAL').Result
+    or StatusId('MAG_CHARGED_LIGHTNING_DURATION_TECHNICAL').Result
+    or StatusId('MAG_ATTACK_DEBUFF_DURATION_TECHNICAL').Result
+    or StatusId('MAG_FORCE_SHIELD_WARD_TECHNICAL').Result
+    or StatusId('MAG_GISH_ARCANE_ACUITY_DURATION_TECHNICAL').Result
+    or StatusId('PASSIVE_AGONIZING_BLAST').Result
+    or StatusId('PASSIVE_ARMOR_OF_AGATHYS').Result
+    or StatusId('PASSIVE_ARMOR_OF_AGATHYS_ATTACKER').Result
+    or StatusId('PASSIVE_BANE').Result
+    or StatusId('PASSIVE_BLESS').Result
+    or StatusId('PASSIVE_DARK_ONES_BLESSING').Result
+    or StatusId('PASSIVE_DEFENSIVE_DUELIST').Result
+    or StatusId('PASSIVE_DISCIPLE_OF_LIFE').Result
+    or StatusId('PASSIVE_FIGHTING_STYLE_PROTECTION').Result
+    or StatusId('PASSIVE_HEX').Result
+    or StatusId('PASSIVE_HUNTERS_MARK').Result
+    or StatusId('PASSIVE_REPELLING_BLAST').Result
+    or StatusId('PASSIVE_STAGE_FRIGHT').Result
+    or StatusId('PASSIVE_TRUE_STRIKE').Result
+    or StatusId('PASSIVE_WARDING_FLARE').Result
+    or StatusId('PASSIVE_STEADY_ATTACK').Result
+    or StatusId('PASSIVE_FULL_SWING_ATTACK').Result
+    or StatusId('PASSIVE_GAPING_WOUND_ATTACK').Result
+    or StatusId('PASSIVE_OVERWHELM_ATTACK').Result
+    or StatusId('INTERRUPT_SMITE_DIVINE_VFX').Result
+    or StatusId('INTERRUPT_BARDIC_INSPIRATION_ATTACK').Result
+    or StatusId('INTERRUPT_BARDIC_INSPIRATION_SAVINGTHROW').Result
+    or StatusId('INTERRUPT_BARDIC_INSPIRATION_COMBAT_ATTACK').Result
+    or StatusId('INTERRUPT_BARDIC_INSPIRATION_COMBAT_DEFENSE').Result
+    or StatusId('INTERRUPT_BARDIC_INSPIRATION_COMBAT_DAMAGE').Result
+    or StatusId('INTERRUPT_CUTTING_WORDS').Result
+    or StatusId('INTERRUPT_CUTTING_WORDS_TARGET').Result
+    or StatusId('INTERRUPT_DEFENSIVE_DUELIST').Result
+    or StatusId('INTERRUPT_GIANTKILLER').Result
+    or StatusId('INTERRUPT_RIPOSTE').Result
+    or StatusId('MAGESLAYER_AURA_BUFF').Result
+    or StatusId('YSRSLIDFWWADNIWHWIHLY_YWNK').Result
+    or StatusId('SAVED_AGAINST_HOSTILE_SPELL').Result
+    or StatusId('SANCTUARY_AURA').Result
+    or StatusId('SEE_INVISIBILITY_SEEN').Result
+    or StatusId('SEE_INVISIBILITY_REVEAL').Result
+    or StatusId('SEE_INVISIBILITY_SUCCESS').Result
+    or StatusId('PASSIVE_EPOCH_ACID').Result
+    or StatusId('PASSIVE_ABSOLUTES_BANE').Result
+    or StatusId('PASSIVE_BANEFUL_BOND').Result
+    or StatusId('PASSIVE_HAROLDISH_DOOM').Result
+    or StatusId('PASSIVE_INFERNAL_TOUCH').Result
+    or StatusId('PASSIVE_SWEET_BLOODLETTING').Result
+    or StatusId('PASSIVE_COMPELLED_DUEL').Result
+    or StatusId('PASSIVE_LESSER_INFERNAL_TOUCH').Result
+    or StatusId('PASSIVE_RUPTURING').Result
+    or StatusId('PASSIVE_ABSOLUTE_NIGHT').Result
+    or StatusId('PASSIVE_SHADOW_BLINDING').Result
+    or StatusId('PASSIVE_CAUTERISER').Result
+    or StatusId('PASSIVE_EPOCH_BURNING').Result
+    or StatusId('PASSIVE_HELLSTALKER').Result
+    or StatusId('PASSIVE_DAZZLING_RAY').Result
+    or StatusId('PASSIVE_CHILLING_COUNTER').Result
+    or StatusId('PASSIVE_INSIDIOUS_COLD').Result
+    or StatusId('PASSIVE_EPOCH_CHILLED').Result
+    or StatusId('PASSIVE_INFECTIOUS_MADNESS').Result
+    or StatusId('PASSIVE_SPITEFUL_THUNDER').Result
+    or StatusId('PASSIVE_DAZING_ECHO').Result
+    or StatusId('PASSIVE_FLY_TRAP').Result
+    or StatusId('PASSIVE_BLOODCURDLING_EMISSION').Result
+    or StatusId('PASSIVE_TORTUROUS_EDGES').Result
+    or StatusId('PASSIVE_PROMISED_VICTORY').Result
+    or StatusId('PASSIVE_INFERNAL_WEAPON').Result
+    or StatusId('PASSIVE_HANDMAIDENS_POISON').Result
+    or StatusId('PASSIVE_MALEBOLGE_STINGER').Result
+    or StatusId('PASSIVE_ENVENOM').Result
+    or StatusId('PASSIVE_SUSSUR_WEAPON').Result
+    or StatusId('PASSIVE_SHOCKING_STING').Result
+    or StatusId('PASSIVE_COUNTERSHOCK').Result
+    or StatusId('PASSIVE_INFESTED').Result
+    or StatusId('PASSIVE_BAD_BREATH').Result
+    or StatusId('PASSIVE_LESSER_INFERNAL_RETRIBUTION').Result
+    or StatusId('PASSIVE_GRIM_IRONY').Result
+    or StatusId('PASSIVE_OVERCHARGE').Result
+    or StatusId('PASSIVE_IMPERIAL_RETALIATION').Result
+    or StatusId('PASSIVE_SANCTIFIED_WEAPON').Result
+    or StatusId('ATT_TIMESTOP_HELPER').Result
+    then 
+        return ConditionResult(true)
+    end
+    return ConditionResult(false)
 end
 
 function CHT_DDIsFlatValueInterruptInteresting(max, entity)
@@ -138,50 +142,89 @@ end
 
 function CHT_DuelistCheck(entity)
 	entity = entity or context.AttackWeapon
-	result = CHT_IsFinesseWeapon(entity) & CHT_IsVersatileWeapon(entity)
+	local result = CHT_IsFinesseWeapon(entity) & CHT_IsVersatileWeapon(entity)
 	return ConditionResult(result.Result, {ConditionError("CHT_NotFinesseOrVersatile")})
 end
 
 function CHT_NotBalancedWeapon(entity)
 	entity = entity or context.AttackWeapon
-	result = ~HasStatus('CHT_DUELIST_REMOVED_VERSATILE', entity)
+	local result = ~HasStatus('CHT_DUELIST_REMOVED_VERSATILE', entity)
 	return ConditionResult(result.Result, {ConditionError("CHT_WeaponAlreadyBalanced")})
 end
 
 function CHT_IsBalancedWeapon(entity)
 	entity = entity or context.AttackWeapon
-	result = HasStatus('CHT_DUELIST_REMOVED_VERSATILE', entity)
+	local result = HasStatus('CHT_DUELIST_REMOVED_VERSATILE', entity)
 	return ConditionResult(result.Result, {ConditionError("CHT_WeaponNotBalanced")})
 end
 
 function CHT_NotBalancedWeaponActive(entity)
 	entity = entity or context.Source
-	result = ~HasStatus('CHT_DUELIST_REMOVED_VERSATILE_HELPER', entity)
+	local result = ~HasStatus('CHT_DUELIST_REMOVED_VERSATILE_HELPER', entity)
 	return ConditionResult(result.Result, {ConditionError("CHT_HasBalancedWeaponActive")})
 end
 
 function CHT_RitualCasterCheck()
-    return 
-	SpellId('Target_AntHaul') | IsSpellChildOrVariantFromContext('Target_AntHaul') 
-	| SpellId('Target_Ceremony') | IsSpellChildOrVariantFromContext('Target_Ceremony') | SpellId('Target_Ceremony_BlessWater') | IsSpellChildOrVariantFromContext('Target_Ceremony_BlessWater') | SpellId('Target_Ceremony_ComingOfAge') | IsSpellChildOrVariantFromContext('Target_Ceremony_ComingOfAge') | SpellId('Target_Ceremony_Dedication') | IsSpellChildOrVariantFromContext('Target_Ceremony_Dedication') 
-	| SpellId('Shout_CommuneWithNature') | IsSpellChildOrVariantFromContext('Shout_CommuneWithNature') 
-	| SpellId('Shout_DetectMagic') | IsSpellChildOrVariantFromContext('Shout_DetectMagic') 
-	| SpellId('Shout_DetectThoughts') | IsSpellChildOrVariantFromContext('Shout_DetectThoughts') 
-	| SpellId('Shout_DisguiseSelf') | IsSpellChildOrVariantFromContext('Shout_DisguiseSelf') | SpellId('Shout_DisguiseSelf_Dragonborn_Female') | SpellId('Shout_DisguiseSelf_Dragonborn_Male') | SpellId('Shout_DisguiseSelf_HalfOrc_Female') | SpellId('Shout_DisguiseSelf_HalfOrc_Male') | SpellId('Shout_DisguiseSelf_Drow_Female') | SpellId('Shout_DisguiseSelf_Drow_Male') | SpellId('Shout_DisguiseSelf_Dwarf_Female') | SpellId('Shout_DisguiseSelf_Dwarf_Male') | SpellId('Shout_DisguiseSelf_Elf_Female') | SpellId('Shout_DisguiseSelf_Elf_Male') | SpellId('Shout_DisguiseSelf_Githyanki_Female') | SpellId('Shout_DisguiseSelf_Githyanki_Male') | SpellId('Shout_DisguiseSelf_Gnome_Female') | SpellId('Shout_DisguiseSelf_Gnome_Male') | SpellId('Shout_DisguiseSelf_HalfElf_Female') | SpellId('Shout_DisguiseSelf_HalfElf_Male') | SpellId('Shout_DisguiseSelf_Halfling_Female') | SpellId('Shout_DisguiseSelf_Halfling_Male') | SpellId('Shout_DisguiseSelf_Human_Female') | SpellId('Shout_DisguiseSelf_Human_Male') | SpellId('Shout_DisguiseSelf_Tiefling_Female') | SpellId('Shout_DisguiseSelf_Tiefling_Male') 
-	| SpellId('Target_Jump') | IsSpellChildOrVariantFromContext('Target_Jump') 
-	| SpellId('Shout_FeatherFall') | IsSpellChildOrVariantFromContext('Shout_FeatherFall') 
-	| SpellId('Target_FindFamiliar') | IsSpellChildOrVariantFromContext('Target_FindFamiliar') | SpellId('Target_FindFamiliar_Rat') | SpellId('Target_FindFamiliar_Spider') | SpellId('Target_FindFamiliar_Cat') | SpellId('Target_FindFamiliar_Crab') | SpellId('Target_FindFamiliar_Frog') | SpellId('Target_FindFamiliar_Raven') | SpellId('Target_FindFamiliar_Dog') 
-	| SpellId('Target_Longstrider') | IsSpellChildOrVariantFromContext('Target_Longstrider') 
-	| SpellId('Shout_SpeakWithAnimals') | IsSpellChildOrVariantFromContext('Shout_SpeakWithAnimals') 
-	| SpellId('Target_SpeakWithDead') | IsSpellChildOrVariantFromContext('Target_SpeakWithDead') 
-	| SpellId('Target_UnseenServant') | IsSpellChildOrVariantFromContext('Target_UnseenServant') 
-	| SpellId('Shout_WaterWalk') | IsSpellChildOrVariantFromContext('Shout_WaterWalk')
+    if IsSpellChildOrVariantFromContext('Target_AntHaul').Result
+    or IsSpellChildOrVariantFromContext('Target_Ceremony').Result
+    or IsSpellChildOrVariantFromContext('Target_Ceremony_BlessWater').Result
+    or IsSpellChildOrVariantFromContext('Target_Ceremony_ComingOfAge').Result
+    or IsSpellChildOrVariantFromContext('Target_Ceremony_Dedication').Result
+    or IsSpellChildOrVariantFromContext('Shout_CommuneWithNature').Result
+    or IsSpellChildOrVariantFromContext('Shout_DetectMagic').Result
+    or IsSpellChildOrVariantFromContext('Shout_DetectThoughts').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Dragonborn_Female').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Dragonborn_Male').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_HalfOrc_Female').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_HalfOrc_Male').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Drow_Female').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Drow_Male').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Dwarf_Female').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Dwarf_Male').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Elf_Female').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Elf_Male').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Githyanki_Female').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Githyanki_Male').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Gnome_Female').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Gnome_Male').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_HalfElf_Female').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_HalfElf_Male').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Halfling_Female').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Halfling_Male').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Human_Female').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Human_Male').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Tiefling_Female').Result
+    or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Tiefling_Male').Result
+    or IsSpellChildOrVariantFromContext('Target_Jump').Result
+    or IsSpellChildOrVariantFromContext('Shout_FeatherFall').Result
+    or IsSpellChildOrVariantFromContext('Target_FindFamiliar').Result
+    or IsSpellChildOrVariantFromContext('Target_FindFamiliar_Rat').Result
+    or IsSpellChildOrVariantFromContext('Target_FindFamiliar_Spider').Result
+    or IsSpellChildOrVariantFromContext('Target_FindFamiliar_Cat').Result
+    or IsSpellChildOrVariantFromContext('Target_FindFamiliar_Crab').Result
+    or IsSpellChildOrVariantFromContext('Target_FindFamiliar_Frog').Result
+    or IsSpellChildOrVariantFromContext('Target_FindFamiliar_Raven').Result
+    or IsSpellChildOrVariantFromContext('Target_FindFamiliar_Dog').Result
+    or IsSpellChildOrVariantFromContext('Target_Longstrider').Result
+    or IsSpellChildOrVariantFromContext('Shout_SpeakWithAnimals').Result
+    or IsSpellChildOrVariantFromContext('Target_SpeakWithDead').Result
+    or IsSpellChildOrVariantFromContext('Target_UnseenServant').Result
+    or IsSpellChildOrVariantFromContext('Shout_WaterWalk').Result
+    then 
+        return ConditionResult(true)
+    end
+    return ConditionResult(false)
 end
 
 function CHT_WearingMediumArmour(entity)
 	entity = entity or context.Target
-	local armor = GetActiveArmor(entity)
-	local WearingMediumArmor = armor.ArmorType == ArmorType.Hide or armor.ArmorType == ArmorType.ChainShirt or armor.ArmorType == ArmorType.ScaleMail or armor.ArmorType == ArmorType.BreastPlate or armor.ArmorType == ArmorType.HalfPlate
+	local armorType = GetActiveArmor(entity).ArmorType
+	local WearingMediumArmor = armorType == ArmorType.Hide 
+                            or armorType == ArmorType.ChainShirt 
+                            or armorType == ArmorType.ScaleMail 
+                            or armorType == ArmorType.BreastPlate 
+                            or armorType == ArmorType.HalfPlate
 	return ConditionResult(WearingMediumArmor)
 end
 
@@ -203,5 +246,14 @@ value "Plate"]]
 
 function CHT_PolearmMasterCheck(entity)
     entity = entity or context.Target
-    return WieldingWeapon('Melee', false, false, entity) & WieldingWeapon('Versatile', false, false, entity) & ~HasShieldEquipped(entity) & ~WieldingWeapon('Melee', true, false, entity)
+    if HasShieldEquipped(entity).Result
+    or WieldingWeapon('Melee', true, false, entity).Result
+    then 
+        return ConditionResult(false) 
+    end
+    if (WieldingWeapon('Melee', false, false, entity) & WieldingWeapon('Versatile', false, false, entity)).Result
+    then
+        return ConditionResult(true)
+    end
+    return ConditionResult(false)
 end
