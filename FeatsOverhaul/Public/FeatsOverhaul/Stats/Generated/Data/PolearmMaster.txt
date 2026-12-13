@@ -78,7 +78,7 @@ data "Properties" "OncePerTurn;Highlighted"
 // data "StatsFunctorContext" "OnAttack"
 data "StatsFunctorContext" "OnAttack"
 // data "Conditions" "TurnBased() and ConditionResult(context.HitDescription.FirstAttack) and IsMeleeWeaponAttack() and (HasWeaponProperty(WeaponProperties.Reach, GetAttackWeapon(context.Source)) or Tagged('WPN_STAVE', GetAttackWeapon(context.Source)) or Tagged('WPN_SPEAR', GetAttackWeapon(context.Source)))"
-data "Conditions" "TurnBased() and ConditionResult(context.HitDescription.FirstAttack) and IsMeleeWeaponAttack() and (HasWeaponProperty(WeaponProperties.Reach, GetAttackWeapon(context.Source)) or Tagged('WPN_STAVE', GetAttackWeapon(context.Source)) or Tagged('WPN_TRIDENT', GetActiveWeapon(context.Source, true)) or Tagged('WPN_SPEAR', GetAttackWeapon(context.Source))  or Tagged('WPN_JAVELIN', GetActiveWeapon(context.Source, true)))"
+data "Conditions" "TurnBased() and ConditionResult(context.HitDescription.FirstAttack) and IsMeleeWeaponAttack() and (HasWeaponProperty(WeaponProperties.Reach, GetAttackWeapon(context.Source)) or Tagged('WPN_STAVE', GetAttackWeapon(context.Source)) or Tagged('WPN_TRIDENT', GetAttackWeapon(context.Source)) or Tagged('WPN_SPEAR', GetAttackWeapon(context.Source)) or Tagged('WPN_JAVELIN', GetAttackWeapon(context.Source)))"
 // data "StatsFunctors" "ApplyStatus(SELF, POLEARM_MASTER_BONUS_ATTACK, 100, 1)"
 data "StatsFunctors" "ApplyStatus(SELF, POLEARM_MASTER_BONUS_ATTACK, 100, 1)"
 
