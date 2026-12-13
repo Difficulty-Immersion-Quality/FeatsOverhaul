@@ -41,6 +41,7 @@
 // data "StatusGroups" "SG_RemoveOnRespec"
 
 // =================================== Great Weapon Master: All In ===================================
+// Bug Fix: All In's damage bonus now only applies to melee weapon attacks, like its attack roll penalty. Thrown Versatile weapons (spear, trident) no longer get the damage without the penalty. The GreatWeaponMaster khn function is still unedited in this mod.
 // Damage bonus and attack roll penalty now scale with proficiency bonus
 
 new entry "GreatWeaponMaster_BonusDamage"
@@ -61,4 +62,4 @@ data "PriorityOrder" "1"
 // data "Properties" "IsToggled;ToggledDefaultAddToHotbar;ToggledDefaultOn;Highlighted"
 data "Properties" "IsToggled;ToggledDefaultAddToHotbar;ToggledDefaultOn;Highlighted"
 // data "Boosts" "IF(GreatWeaponMaster(context.Source)):RollBonus(MeleeWeaponAttack, -5);IF(GreatWeaponMaster(context.Source)):CharacterWeaponDamage(10)"
-data "Boosts" "IF(GreatWeaponMaster(context.Source) and IsMeleeWeaponAttack() and HasPassive('GreatWeaponMaster_BonusDamage',context.Source)):RollBonus(MeleeWeaponAttack, LevelMapValue(CHT_GWM_SS_AttackPenalty));IF(GreatWeaponMaster(context.Source)):CharacterWeaponDamage(LevelMapValue(CHT_GWM_SS_Damage))"
+data "Boosts" "IF(GreatWeaponMaster(context.Source) and IsMeleeWeaponAttack()):RollBonus(MeleeWeaponAttack, LevelMapValue(CHT_GWM_SS_AttackPenalty));IF(GreatWeaponMaster(context.Source) and IsMeleeWeaponAttack()):CharacterWeaponDamage(LevelMapValue(CHT_GWM_SS_Damage))"
