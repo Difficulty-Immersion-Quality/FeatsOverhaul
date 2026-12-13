@@ -16,7 +16,7 @@ data "Icon" "PassiveFeature_SpellSniper_Snipe"
 // data "Properties" "Highlighted"
 data "Properties" "Highlighted"
 // data "Boosts" "IF(IsSpell() and IsSpellAttack()):ReduceCriticalAttackThreshold(1)"
-data "Boosts" "IF(IsSpell() and IsSpellAttack()):ReduceCriticalAttackThreshold(1);IgnoreLowGroundPenalty(RangedSpellAttack)"
+data "Boosts" "IF(IsSpell() and IsRangedSpellAttack()):ReduceCriticalAttackThreshold(1);IgnoreLowGroundPenalty(RangedSpellAttack)"
 
 // =================================== Spell Sniper: Empowered Spells ===================================
 // New passive to give advantage on spell attack damage rolls
