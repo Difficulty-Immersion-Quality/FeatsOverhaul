@@ -45,11 +45,11 @@ type "StatusData"
 data "StatusType" "BOOST"
 // // Ritual Caster: Freecast
 data "DisplayName" "hf7816fbcg3181g4275g942fgd9b799dd54e5;1"
-// // Entity's next &lt;LSTag Tooltip="RitualSpell"&gt;ritual spells&lt;/LSTag&gt; will be cast without expending a &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;.
+// // Entity's next &lt;LSTag Tooltip="RitualSpell"&gt;ritual spell&lt;/LSTag&gt; cast in combat will be cast without expending a &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;.
 data "Description" "hb047ef39g36dfg4dcdg8d57gab5d0c37ccf8;1"
 data "Icon" "PassiveFeature_RitualCaster_FreeSpells"
 data "StackId" "CHT_RITUALCASTER_FREECAST"
-data "Boosts" "UnlockSpellVariant(CHT_RitualCasterCheck(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlot,0,-1,SpellSlot),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup))"
+data "Boosts" "UnlockSpellVariant(CHT_RitualCasterCheck(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlot,0,-1,SpellSlot),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup))"
 data "StatusPropertyFlags" "DisableCombatlog"
 data "StatusGroups" "SG_RemoveOnRespec"
 
@@ -59,7 +59,7 @@ data "StatusType" "BOOST"
 data "StackId" "CHT_RITUALCASTER_FREECAST_TRACKER"
 data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog;DisablePortraitIndicator;ApplyToDead;IgnoreResting"
 data "RemoveEvents" "OnSpellCast"
-data "RemoveConditions" "HasStatus('CHT_RITUALCASTER_FREECAST',context.Source)"
+data "RemoveConditions" "HasStatus('CHT_RITUALCASTER_FREECAST',context.Source) and CHT_RitualCasterCheck() and Combat()"
 data "OnRemoveFunctors" "IF(HasStatus('CHT_RITUALCASTER_FREECAST',context.Source)):ApplyStatus(CHT_RITUALCASTER_FREECAST_USED,100,-1)"
 
 new entry "CHT_RITUALCASTER_FREECAST_USED"

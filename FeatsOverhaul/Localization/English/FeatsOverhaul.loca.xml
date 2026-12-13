@@ -265,7 +265,7 @@
 	<content contentuid="h82e4a645d14b4cee9e1c44717d8cb420725b" version="1">Ritual Caster: Charisma</content>
 	<content contentuid="hbba617cbg0dd6g4f26ga072g8e37154bc2a7" version="1">Increase your &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; by [1].</content>
 	<content contentuid="hf7816fbcg3181g4275g942fgd9b799dd54e5" version="1">Ritual Caster: Freecast</content>
-	<content contentuid="hb047ef39g36dfg4dcdg8d57gab5d0c37ccf8" version="1">Entity's next &lt;LSTag Tooltip="RitualSpell"&gt;ritual spells&lt;/LSTag&gt; will be cast without expending a &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;.</content>
+	<content contentuid="hb047ef39g36dfg4dcdg8d57gab5d0c37ccf8" version="1">Entity's next &lt;LSTag Tooltip="RitualSpell"&gt;ritual spell&lt;/LSTag&gt; cast in combat will be cast without expending a &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;.</content>
 	<content contentuid="h79381d39g4175g4182gb7ebg01357380cf46" version="1">Ritual Caster: Level 1 Spell Slot Recovered</content>
 	<content contentuid="h6128a2b4g872bg4641gab3bgf0a37706905f" version="1">Ritual Caster: Level 2 Spell Slot Recovered</content>
 	<content contentuid="h3cbf0a6bg30b1g4de5g9f05gcf10702f7891" version="1">Ritual Caster: Level 3 Spell Slot Recovered</content>

@@ -167,11 +167,16 @@ end
 function CHT_RitualCasterCheck()
     if IsSpellChildOrVariantFromContext('Target_AntHaul').Result
     or IsSpellChildOrVariantFromContext('Target_Ceremony').Result
+    -- or IsSpellChildOrVariantFromContext('Target_Ceremony_Ritual').Result
     or IsSpellChildOrVariantFromContext('Target_Ceremony_BlessWater').Result
+    -- or IsSpellChildOrVariantFromContext('Target_Ceremony_BlessWater_Ritual').Result
     or IsSpellChildOrVariantFromContext('Target_Ceremony_ComingOfAge').Result
+    -- or IsSpellChildOrVariantFromContext('Target_Ceremony_ComingOfAge_Ritual').Result
     or IsSpellChildOrVariantFromContext('Target_Ceremony_Dedication').Result
+    -- or IsSpellChildOrVariantFromContext('Target_Ceremony_Dedication_Ritual').Result
     or IsSpellChildOrVariantFromContext('Shout_CommuneWithNature').Result
     or IsSpellChildOrVariantFromContext('Shout_DetectMagic').Result
+    -- or IsSpellChildOrVariantFromContext('Shout_DetectMagic_Ritual').Result
     or IsSpellChildOrVariantFromContext('Shout_DetectThoughts').Result
     or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf').Result
     or IsSpellChildOrVariantFromContext('Shout_DisguiseSelf_Dragonborn_Female').Result
@@ -210,6 +215,7 @@ function CHT_RitualCasterCheck()
     or IsSpellChildOrVariantFromContext('Shout_SpeakWithAnimals').Result
     or IsSpellChildOrVariantFromContext('Target_SpeakWithDead').Result
     or IsSpellChildOrVariantFromContext('Target_UnseenServant').Result
+    -- or IsSpellChildOrVariantFromContext('Target_UnseenServant_Ritual').Result
     or IsSpellChildOrVariantFromContext('Shout_WaterWalk').Result
     then 
         return ConditionResult(true)
