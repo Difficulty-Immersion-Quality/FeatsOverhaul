@@ -10,7 +10,9 @@ local function initializeweaponProperties()
         for uuid, data in pairs(ModVars) do
             local entity = H.GetEntity(uuid)
             if entity and entity.Weapon then
-                entity.Weapon.WeaponProperties = data.WeaponProperties
+                -- Just strips Versatile again on load instead of copying back the saved properties, which could undo other changes like Reach from Polearm Master
+                -- entity.Weapon.WeaponProperties = data.WeaponProperties
+                entity.Weapon.WeaponProperties = entity.Weapon.WeaponProperties & ~2048
                 -- push it to clients too on load, otherwise they might keep the stats-default properties (untested, revisit)
                 entity:Replicate("Weapon")
             end
@@ -92,6 +94,9 @@ end
 
 -- Listening for statuses being applied to the weapon
 Ext.Osiris.RegisterListener("StatusApplied", 4, "after", function(weapon, status, _, _)
+    if status ~= "CHT_DUELIST_REMOVED_VERSATILE" and Osi.HasActiveStatus(string.sub(weapon, -36), "CHT_DUELIST_REMOVED_VERSATILE") ~= 1 then
+        return
+    end
     local weaponEntity = H.GetEntity(weapon)
     if not weaponEntity or not weaponEntity.Weapon then
         return
@@ -118,6 +123,9 @@ local suppressRestore = {}
 
 -- Listening for the remove Versatile status being removed from the weapon (not listening for the restore Versatile helper status being applied, to also catch long rests which remove the main status but don't apply that helper status)
 Ext.Osiris.RegisterListener("StatusRemoved", 4, "after", function(weapon, status, _, _)
+    if status ~= "CHT_DUELIST_REMOVED_VERSATILE" and Osi.HasActiveStatus(string.sub(weapon, -36), "CHT_DUELIST_REMOVED_VERSATILE") ~= 1 then
+        return
+    end
     local weaponEntity = H.GetEntity(weapon)
     if not weaponEntity or not weaponEntity.Weapon then
         return
@@ -134,6 +142,9 @@ Ext.Osiris.RegisterListener("StatusRemoved", 4, "after", function(weapon, status
         if tracker and tracker.Wielder then
             Osi.RemoveStatus(tracker.Wielder,"CHT_DUELIST_REMOVED_VERSATILE_HELPER")
         end
+        -- Clear the stale tracker otherwise initializeweaponProperties will remove Versatile from this weapon on the next load
+        ModVars[entityUUID] = nil
+        Ext.Vars.GetModVariables(ModuleUUID).WeaponPropertyTracker = ModVars
         -- -- Debugging
         -- local displayName = H.GetDisplayName(entityUUID)
         -- _P(string.format(

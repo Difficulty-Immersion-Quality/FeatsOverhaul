@@ -263,3 +263,21 @@ function CHT_PolearmMasterCheck(entity)
     end
     return ConditionResult(false)
 end
+
+function CHT_DuellistPrecisionConditions(requireMeleeWeaponAttack, source)
+    source = source or context.Source
+    if requireMeleeWeaponAttack and not IsMeleeWeaponAttack().Result
+    then
+        return ConditionResult(false)
+    end
+    local weapon = GetActiveWeapon(source)
+    if not weapon.IsValid
+    or not HasWeaponProperty(WeaponProperties.Finesse, weapon).Result
+    or HasWeaponProperty(WeaponProperties.Versatile, weapon).Result
+    or not IsProficientWith(source, weapon).Result
+    or GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand, source).IsValid
+    then
+        return ConditionResult(false)
+    end
+    return ConditionResult(true)
+end

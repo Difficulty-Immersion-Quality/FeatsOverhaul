@@ -63,9 +63,9 @@ data "DescriptionParams" "1"
 data "Icon" "PassiveFeature_FightingStyle_Duelling"
 data "PriorityOrder" "2"
 data "Properties" "Highlighted"
-data "BoostContext" "OnCreate;OnEquip;OnCombatStarted;OnTurn;OnAttack;OnCast;OnMovedDistance"
-data "BoostConditions" "HasWeaponProperty(WeaponProperties.Finesse, GetActiveWeapon(context.Observer)) and not HasWeaponProperty(WeaponProperties.Versatile, GetActiveWeapon(context.Observer)) and IsProficientWith(context.Observer, GetActiveWeapon(context.Observer)) and IsOffHandSlotEmpty()"
-data "Boosts" "RollBonus(MeleeWeaponAttack, ProficiencyBonus);IF(IsMeleeWeaponAttack()):ReduceCriticalAttackThreshold(1)"
+// data "BoostContext" "OnCreate;OnEquip;OnCombatStarted;OnTurn;OnAttack;OnCast;OnMovedDistance"
+// data "BoostConditions" "HasWeaponProperty(WeaponProperties.Finesse, GetActiveWeapon(context.Source)) and not HasWeaponProperty(WeaponProperties.Versatile, GetActiveWeapon(context.Source)) and IsProficientWith(context.Source, GetActiveWeapon(context.Source)) and IsOffHandSlotEmpty()"
+data "Boosts" "IF(CHT_DuellistPrecisionConditions()):RollBonus(MeleeWeaponAttack, ProficiencyBonus);IF(CHT_DuellistPrecisionConditions(true)):ReduceCriticalAttackThreshold(1)"
 
 // =================================== New spell to remove Versatile property ===================================
 
@@ -74,7 +74,7 @@ new entry "CHT_Duelist_RemoveVersatile"
 type "SpellData"
 data "SpellType" "Shout"
 data "Level" "0"
-data "SpellProperties" "IF(CHT_DuelistCheck(GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand, CHT_DUELIST_REMOVED_VERSATILE, 100, -1);IF(not HasStatus('CHT_DUELIST_REMOVEVERSATILE_HELPER')):ApplyStatus(SELF,CHT_DUELIST_REMOVED_VERSATILE_HELPER,100,-1)"
+data "SpellProperties" "IF(CHT_DuelistCheck(GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand, CHT_DUELIST_REMOVED_VERSATILE, 100, -1);ApplyStatus(SELF,CHT_DUELIST_REMOVED_VERSATILE_HELPER,100,-1)"
 data "TargetConditions" "Self()"
 data "Icon" "PassiveFeature_DefensiveDualist"
 // // Duellist: Balance Weapon
