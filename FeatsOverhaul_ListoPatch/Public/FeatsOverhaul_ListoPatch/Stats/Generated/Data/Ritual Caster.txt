@@ -1,7 +1,11 @@
+// ==================================== Ritual Caster ====================================
+
 // Granting spell container for all ritual spells, plus Disguise Self and Find Familiar separately because they are spell containers  themselves and so don't work inside another container
 new entry "RitualCaster_FreeSpells"
 type "PassiveData"
+// // Ritual Caster: Free Spells
 data "DisplayName" "h4f38a5e9g59aag489fga69fg0e0e5429cd91;1"
+// // You have learned several &lt;LSTag Tooltip="RitualSpell"&gt;ritual spells&lt;/LSTag&gt; and [1] utility cantrips of your choice. You copy spell scrolls at half price. Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt;, or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; score is increased by 1.
 data "Description" "h9e305c23ga30dg4355gad8fg61269aed3be2;1"
 data "DescriptionParams" "2"
 data "Icon" "PassiveFeature_RitualCaster_FreeSpells"
@@ -13,7 +17,9 @@ new entry "CHT_Target_RitualCaster_Container"
 type "SpellData"
 data "SpellType" "Target"
 data "Icon" "PassiveFeature_RitualCaster_FreeSpells"
+// // Ritual Spells
 data "DisplayName" "h6b57a318g3f5fg4327g9304g2130e7162dec;1"
+// // Contains the &lt;LSTag Tooltip="RitualSpell"&gt;ritual spells&lt;/LSTag&gt; you learned from Ritual Caster.
 data "Description" "h88d3d5bcg799ag41b2gbf41gc051b93a9450;1"
 data "ContainerSpells" "Target_AntHaul;Shout_CommuneWithNature;Shout_DetectMagic;Shout_DetectThoughts;Target_Jump;Shout_FeatherFall;Target_Longstrider;Shout_SpeakWithAnimals;Target_SpeakWithDead;Target_UnseenServant_Ritual;Shout_WaterWalk"
 data "TargetRadius" "18"

@@ -6,15 +6,21 @@
 			<children>
 
 				<node id="FeatDescription">
+					<!-- You have &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; to maintain &lt;LSTag Tooltip="Concentration"&gt;Concentration&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;You can also use a &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;Reaction&lt;/LSTag&gt; to cast a spell when a hostile creature's movement provokes an &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attack&lt;/LSTag&gt; from you. -->
 					<!-- <attribute id="Description" type="TranslatedString" handle="h38ecd31dgf4a3g48f2g8f4eg001116af57de" version="1"/> -->
+					<!-- You have &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; to maintain &lt;LSTag Tooltip="Concentration"&gt;Concentration&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;You can also use a &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;Reaction&lt;/LSTag&gt; to cast a spell when a hostile creature's movement provokes an &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attack&lt;/LSTag&gt; from you. -->
 					<attribute id="Description" type="TranslatedString" handle="h38ecd31dgf4a3g48f2g8f4eg001116af57de" version="1"/>
+					<!-- War Caster (2014) -->
 					<!-- <attribute id="DisplayName" type="TranslatedString" handle="h72ef015ag83f0g463ag93eegbdd654211c39" version="1"/> -->
+					<!-- War Caster -->
 					<attribute id="DisplayName" type="TranslatedString" handle="h6cee28687ca14f85a43334b0112a50d7ae73" version="1"/>
 					<attribute id="ExactMatch" type="FixedString" value="WarCaster"/>
 					<attribute id="FeatId" type="guid" value="ed4e367d-d136-4285-abac-077147e84cf2"/>
 					<attribute id="UUID" type="guid" value="ce02138b-918a-4191-87d1-092892642ff8"/>
 				</node>
 
+				<!-- Description: You have &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; to maintain &lt;LSTag Tooltip="Concentration"&gt;Concentration&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;You can also use a &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;Reaction&lt;/LSTag&gt; to cast a spell at a target moving out of melee range. -->
+				<!-- DisplayName: War Caster (2024) -->
 				<!-- <node id="FeatDescription">
 					<attribute id="Description" type="TranslatedString" handle="hf1c82907gfd6ag4bf3g884eged5fae362817" version="1"/>
 					<attribute id="DisplayName" type="TranslatedString" handle="h16aeee0dg9074g4f9bg9893g37487b8b2436" version="1"/>

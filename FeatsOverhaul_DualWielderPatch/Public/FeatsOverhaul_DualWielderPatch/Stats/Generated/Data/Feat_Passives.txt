@@ -1,21 +1,52 @@
+// ==================================== Dual Wielding Master ====================================
 // Editing localization from Dual Wielding Master
 
 new entry "DualWielder_Focus_Attack"
 type "PassiveData"
 using "DualWielder_Focus_Attack"
-data "DisplayName" "h4cb2ca79ge560g4a75g9566g96c5835aa145;2"
-data "Description" "h2c1ef704gcb15g4d1agbd6bgb9f9023e6456;2"
+// data "DisplayName" "h78d312beg85a2g46f0g940dg2836de5b75be;2"
+// // Dual Wielding Master
+data "DisplayName" "h4cb2ca79ge560g4a75g9566g96c5835aa145;1"
+// data "Description" "hc0cdf2d3gba0ag4cd2g8472ge13e6a026c93;2"
+// // Focus on attacking with both weapons. Attacking with both weapons does not consume a &lt;LSTag Tooltip="BonusAction"&gt;bonus action&lt;/LSTag&gt;, at the cost of a -3 penalty to the &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt;. (You can toggle this on and off)
+data "Description" "h2c1ef704gcb15g4d1agbd6bgb9f9023e6456;1"
+// data "Icon" "PassiveFeature_DualWielder_PassiveBonuses"
+// data "PriorityOrder" "1"
+// data "Properties" "IsToggled;ToggledDefaultAddToHotbar;ToggledDefaultOn;Highlighted"
+// data "Boosts" "IF(DualWielder(context.Source)):RollBonus(MeleeWeaponAttack, -3);IF(DualWielder(context.Source)):RollBonus(MeleeOffHandWeaponAttack, -3)"
+// data "ToggleOnFunctors" "ApplyStatus(DUAL_WIELDING_FOCUS,100,-1)"
+// data "ToggleOffFunctors" "RemoveStatus(DUAL_WIELDING_FOCUS)"
 
 new entry "DUAL_WIELDING_FOCUS"
 type "StatusData"
 data "StatusType" "BOOST"
 using "DUAL_WIELDING_FOCUS"
-data "DisplayName" "h4cb2ca79ge560g4a75g9566g96c5835aa145;2"
-data "Description" "h464f44f8g7e7ag4d93gb1eeg1c202b314b8e;4"
+// data "DisplayName" "h78d312beg85a2g46f0g940dg2836de5b75be;2"
+// // Dual Wielding Master
+data "DisplayName" "h4cb2ca79ge560g4a75g9566g96c5835aa145;1"
+// data "Description" "h26e23aebgead1g43feg84c1g328d9147bb12;4"
+// // You are focused on attacking with both weapons. While focused, attacking with both weapons does not consume a &lt;LSTag Tooltip="BonusAction"&gt;bonus action&lt;/LSTag&gt;, at the cost of a -3 &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt; penalty.
+data "Description" "h464f44f8g7e7ag4d93gb1eeg1c202b314b8e;1"
+// data "Icon" "PassiveFeature_FightingStyle_TwoWeaponFighting"
+// data "StackId" "MOD_DUAL_WIELDING_FOCUS"
+// data "StackPriority" "1"
+// data "Boosts" "IF(DualWielder(context.Source)):UnlockSpellVariant(SpellId('Target_MainHandAttack'),ModifyUseCosts(Replace,BonusActionPoint,0,0,BonusActionPoint),ModifyIconGlow(),ModifyTooltipDescription());IF(DualWielder(context.Source) and HasStatus('DUAL_WIELDING_BONUS_ATTACK', context.Source)):UnlockSpellVariant(SpellId('Target_DualWielding_BonusAttack'),ModifyUseCosts(Replace,BonusActionPoint,0,0,BonusActionPoint),ModifyIconGlow(),ModifyTooltipDescription())"
+// data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog"
+// data "StatusGroups" "SG_RemoveOnRespec"
 
 new entry "DUAL_WIELDING_BONUS_ATTACK"
 type "StatusData"
 data "StatusType" "BOOST"
 using "DUAL_WIELDING_BONUS_ATTACK"
-data "DisplayName" "h77041bc6g41c5g4ad3g835fg7f03565dc187;2"
-data "Description" "h15cf0acfgf98dg4d98g9783g50ee33c18234;4"
+// data "DisplayName" "h5fe6ae4cga4f8g41f2gbd8bg6ecdbd8bb163;2"
+// // Bonus Off-Hand Attack
+data "DisplayName" "h77041bc6g41c5g4ad3g835fg7f03565dc187;1"
+// data "Description" "h946bf7e5ga079g4d69gbb9bg418ad468719d;4"
+// // &lt;LSTag Type="Passive" Tooltip="DualWielder_Focus_Attack"&gt;Dual Wielding Master&lt;/LSTag&gt; allows you to make an additional attack.
+data "Description" "h15cf0acfgf98dg4d98g9783g50ee33c18234;1"
+// data "Icon" "Target_OffHandAttack"
+// data "StackId" "MOD_BETTER_DUAL_WIELDING_BONUS_ATTACK"
+// data "StackPriority" "1"
+// data "Boosts" "IF(BDWGiveFreeMeleeCond() and HasStatus('DUAL_WIELDING_FOCUS', context.Source)):UnlockSpell(Target_DualWielding_BonusAttack)"
+// data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog"
+// data "StatusGroups" "SG_RemoveOnRespec"

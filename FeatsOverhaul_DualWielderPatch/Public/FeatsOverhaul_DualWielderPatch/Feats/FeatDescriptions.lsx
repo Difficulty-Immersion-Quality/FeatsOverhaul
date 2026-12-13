@@ -5,7 +5,9 @@
         <node id="root">
             <children>
                 <node id="FeatDescription">
+                    <!-- You gain &lt;LSTag Type="Status" Tooltip="CHT_FIGHTINGSTYLE_TWOWEAPONFIGHTING"&gt;Two-Weapon Fighting&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;You can dual wield even if your weapons aren't &lt;LSTag Tooltip="Light"&gt;Light&lt;/LSTag&gt;, and you gain a +1 bonus to &lt;LSTag Tooltip="ArmourClass"&gt;Armour Class&lt;/LSTag&gt; while wielding a melee weapon in each hand. You cannot dual-wield &lt;LSTag Tooltip="TwoHanded"&gt;Two-Handed&lt;/LSTag&gt; weapons.&lt;br&gt;&lt;br&gt;When wielding a melee weapon in each hand, you can attack with both weapons without consuming a &lt;LSTag Tooltip="BonusAction"&gt;bonus action&lt;/LSTag&gt;, at the cost of a -3 penalty to the &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt;. (You can toggle this on and off) -->
                     <attribute id="Description" type="TranslatedString" handle="hba97fa34g9630g4a2cgaa09g94f184dc1099" version="6"/>
+                    <!-- Dual Wielder -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h029c61a3g6b59g79a4g2fc9g3f32ea0fe99e" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="DualWielder"/>
                     <attribute id="FeatId" type="guid" value="f692f7b5-ffd5-4942-91a1-a71ebb2f5e7c"/>

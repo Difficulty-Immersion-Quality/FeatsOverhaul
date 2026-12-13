@@ -4,5 +4,13 @@
 new entry "GreatWeaponMaster_BonusDamage"
 type "PassiveData"
 using "GreatWeaponMaster_BonusDamage"
+// // Great Weapon Master: All In
+// data "DisplayName" "h307c2db0ge721g3c9cg4b6fga18f158a62c4;1"
+// // When attacking with a melee weapon you are &lt;LSTag Tooltip="Proficiency"&gt;Proficient&lt;/LSTag&gt; with and are wielding in both hands, you can deal additional damage equal to double your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; minus [1], at the cost of an &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt; penalty equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;.
+// data "Description" "haa04cbe4g96bbg47d3g848bg793733ebf495;2"
+// data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_GreatWeaponMaster_BonusDamage"
+// data "PriorityOrder" "1"
+// data "Properties" "IsToggled;ToggledDefaultAddToHotbar;ToggledDefaultOn;Highlighted"
+// data "Boosts" "IF(GreatWeaponMaster(context.Source) and IsMeleeWeaponAttack()):RollBonus(MeleeWeaponAttack, LevelMapValue(CHT_GWM_SS_AttackPenalty));IF(GreatWeaponMaster(context.Source) and IsMeleeWeaponAttack()):CharacterWeaponDamage(LevelMapValue(CHT_GWM_SS_Damage))"
 data "Boosts" "IF(GreatWeaponMaster(context.Source) and IsMeleeWeaponAttack() and HasPassive('GreatWeaponMaster_BonusDamage',context.Source)):RollBonus(MeleeWeaponAttack, LevelMapValue(CHT_GWM_SS_AttackPenalty));IF(GreatWeaponMaster(context.Source) and IsMeleeWeaponAttack() and HasPassive('GreatWeaponMaster_BonusDamage',context.Source)):DamageBonus(LevelMapValue(CHT_GWM_SS_Damage))"
-

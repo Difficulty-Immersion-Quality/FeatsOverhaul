@@ -4,10 +4,14 @@
 	<region id="Templates">
 		<node id="Templates">
 			<children>
+				<!-- Performer_Gold_1: 25 gold pile, spawned by Projectile_GEB_Perform_TossCoin_Upgrade_1 -->
 				<node id="GameObjects">
+					<!-- <attribute id="Amount" type="int32" value="25" /> -->
 					<attribute id="Amount" type="int32" value="20" />
 					<attribute id="CastShadow" type="bool" value="False" />
+					<!-- You can find a dozen different currencies in Faerûn, but everyone accepts gold. -->
 					<attribute id="Description" type="TranslatedString" handle="he74ca9efg9f38g41f2g9b19g105c3a37b62b" version="1" />
+					<!-- Gold -->
 					<attribute id="DisplayName" type="TranslatedString" handle="h523872b9g92a5g4be0g9103g121af5d84ff1" version="1" />
 					<attribute id="DropSound" type="FixedString" value="a2e61cd2-fc08-5baa-d73f-348251f325ad" />
 					<attribute id="Icon" type="FixedString" value="Item_LOOT_COINS_Gold_Pile_Small_A" />
@@ -99,10 +103,14 @@
 						</node>
 					</children>
 				</node>
+				<!-- Performer_Gold_2: 45 gold pile, spawned by Projectile_GEB_Perform_TossCoin_Upgrade_2 -->
 				<node id="GameObjects">
+					<!-- <attribute id="Amount" type="int32" value="45" /> -->
 					<attribute id="Amount" type="int32" value="35" />
 					<attribute id="CastShadow" type="bool" value="False" />
+					<!-- You can find a dozen different currencies in Faerûn, but everyone accepts gold. -->
 					<attribute id="Description" type="TranslatedString" handle="he74ca9efg9f38g41f2g9b19g105c3a37b62b" version="1" />
+					<!-- Gold -->
 					<attribute id="DisplayName" type="TranslatedString" handle="h523872b9g92a5g4be0g9103g121af5d84ff1" version="1" />
 					<attribute id="DropSound" type="FixedString" value="a2e61cd2-fc08-5baa-d73f-348251f325ad" />
 					<attribute id="Icon" type="FixedString" value="Item_LOOT_COINS_Gold_Pile_Small_A" />
@@ -194,10 +202,14 @@
 						</node>
 					</children>
 				</node>
+				<!-- Performer_Gold_3: 70 gold pile, spawned by Projectile_GEB_Perform_TossCoin_Upgrade_3 -->
 				<node id="GameObjects">
+					<!-- <attribute id="Amount" type="int32" value="70" /> -->
 					<attribute id="Amount" type="int32" value="55" />
 					<attribute id="CastShadow" type="bool" value="False" />
+					<!-- You can find a dozen different currencies in Faerûn, but everyone accepts gold. -->
 					<attribute id="Description" type="TranslatedString" handle="he74ca9efg9f38g41f2g9b19g105c3a37b62b" version="1" />
+					<!-- Gold -->
 					<attribute id="DisplayName" type="TranslatedString" handle="h523872b9g92a5g4be0g9103g121af5d84ff1" version="1" />
 					<attribute id="DropSound" type="FixedString" value="a2e61cd2-fc08-5baa-d73f-348251f325ad" />
 					<attribute id="Icon" type="FixedString" value="Item_LOOT_COINS_Gold_Pile_Small_A" />
@@ -289,10 +301,14 @@
 						</node>
 					</children>
 				</node>
+				<!-- Performer_Gold_4: 90 gold pile, spawned by Projectile_GEB_Perform_TossCoin_Upgrade_4 -->
 				<node id="GameObjects">
+					<!-- <attribute id="Amount" type="int32" value="90" /> -->
 					<attribute id="Amount" type="int32" value="70" />
 					<attribute id="CastShadow" type="bool" value="False" />
+					<!-- You can find a dozen different currencies in Faerûn, but everyone accepts gold. -->
 					<attribute id="Description" type="TranslatedString" handle="he74ca9efg9f38g41f2g9b19g105c3a37b62b" version="1" />
+					<!-- Gold -->
 					<attribute id="DisplayName" type="TranslatedString" handle="h523872b9g92a5g4be0g9103g121af5d84ff1" version="1" />
 					<attribute id="DropSound" type="FixedString" value="a2e61cd2-fc08-5baa-d73f-348251f325ad" />
 					<attribute id="Icon" type="FixedString" value="Item_LOOT_COINS_Gold_Pile_Small_A" />
@@ -384,10 +400,14 @@
 						</node>
 					</children>
 				</node>
+				<!-- Performer_Gold_5: 110 gold pile, spawned by Projectile_GEB_Perform_TossCoin_Upgrade_5 -->
 				<node id="GameObjects">
+					<!-- <attribute id="Amount" type="int32" value="110" /> -->
 					<attribute id="Amount" type="int32" value="90" />
 					<attribute id="CastShadow" type="bool" value="False" />
+					<!-- You can find a dozen different currencies in Faerûn, but everyone accepts gold. -->
 					<attribute id="Description" type="TranslatedString" handle="he74ca9efg9f38g41f2g9b19g105c3a37b62b" version="1" />
+					<!-- Gold -->
 					<attribute id="DisplayName" type="TranslatedString" handle="h523872b9g92a5g4be0g9103g121af5d84ff1" version="1" />
 					<attribute id="DropSound" type="FixedString" value="a2e61cd2-fc08-5baa-d73f-348251f325ad" />
 					<attribute id="Icon" type="FixedString" value="Item_LOOT_COINS_Gold_Pile_Small_A" />

@@ -5,7 +5,9 @@
         <node id="root">
             <children>
                 <node id="FeatDescription">
+                    <!-- You gain a +5 bonus to Initiative and can't be &lt;LSTag Type="Status" Tooltip="SURPRISED"&gt;Surprised&lt;/LSTag&gt;. -->
                     <attribute id="Description" type="TranslatedString" handle="h00cc62cegda83g4cf3gb18eg202e5bf8a0f7" version="3"/>
+                    <!-- Alert -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h96fd2278gd794g485fg920fg5ffa868bcf87" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="Alert"/>
                     <attribute id="FeatId" type="guid" value="f57bd72c-be64-4855-9e3a-bb7d7665e656"/>

@@ -5,9 +5,14 @@
         <node id="root">
             <children>
                 <node id="FeatDescription">
+                    <!-- Your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; increases by 1, to a maximum of 20.&lt;br&gt;&lt;br&gt;When you roll a Hit Die to regain &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt;, the minimum number of hit points you regain from the roll equals twice your Constitution &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt; (minimum of 2). -->
                     <!-- <attribute id="Description" type="TranslatedString" handle="hc293ef448ffc425c95d487e39d220aa963bf" version="1"/> -->
+                    <!-- Your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; increases by 1.&lt;br&gt;&lt;br&gt;In combat, if you start your turn with 60% or less &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt;, you regain &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt; equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; plus your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;When you roll a Hit Die to regain &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt;, the minimum number of hit points you regain from the roll equals twice your Constitution &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt; (minimum of 2). -->
                     <attribute id="Description" type="TranslatedString" handle="hb2c518ffgd4a7g4ae7g9a33g6f37976ffca2" version="1"/>
-                    <attribute id="DisplayName" type="TranslatedString" handle="hf90f7d58507f4c5faa784ffd146348b1bbde" version="1"/>
+                    <!-- Durable -->
+                    <!-- <attribute id="DisplayName" type="TranslatedString" handle="hf90f7d58507f4c5faa784ffd146348b1bbde" version="1"/> -->
+                    <!-- Durable -->
+                    <attribute id="DisplayName" type="TranslatedString" handle="h03a2ca08g0f4dg4858g801fg2ede11eef8f2" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="DurableRAW"/>
                     <attribute id="FeatId" type="guid" value="56c3c247-35cf-4ffd-86dd-7d249cc1808f"/>
                     <attribute id="UUID" type="guid" value="43c5159d-1ba2-400b-8657-805aa84bec04"/>
