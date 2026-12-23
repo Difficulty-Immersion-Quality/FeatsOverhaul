@@ -1,13 +1,28 @@
-//  =================================== Mage Slayer: Break Concentration ===================================
+// =================================== Mage Slayer: Break Concentration ===================================
 // Effect is now an aura and make passive highlighted
 
 new entry "MageSlayer_BreakConcentration"
 type "PassiveData"
+// // Mage Slayer: Break Concentration
+// data "DisplayName" "hd6ad0f28gf9bfg40beg899egdf022619c88c;2"
+// // Mage Slayer: Break Concentration
+// data "DisplayName" "h5a0585c8gbdacg4a6fgbd37ge6e9622cd001;2"
+// // Mage Slayer: Break Concentration
 data "DisplayName" "hc25ffc82g723cgb631gc8e4ga40f25e9fd37;1"
+// // Creatures taking a &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throw&lt;/LSTag&gt; to maintain their &lt;LSTag Tooltip="Concentration"&gt;Concentration&lt;/LSTag&gt; after you hit them do so with &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt;.
+// data "Description" "h04821a3fgf86eg4508g927cgbc4b98077078;2"
+// // Enemies you hit have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt; when making &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; to maintain their &lt;LSTag Tooltip="Concentration"&gt;Concentration&lt;/LSTag&gt;.
+// data "Description" "hb5dda104g22fdg495fg9f61g672302c3434d;4"
+// // Enemies within [1] of you have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="Concentration"&gt;Concentration&lt;/LSTag&gt; &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;. This can be toggled on and off.
 data "Description" "h1c3c654ag6a00g2556g9dd4g04ecf65c7bc2;2"
 data "DescriptionParams" "Distance(3)"
+// data "Icon" "PassiveFeature_MageSlayer_BreakConcentration"
+// data "Icon" "Status_KnockedOut"
 data "Icon" "PassiveFeature_MageSlayer_BreakConcentration"
 data "Properties" "ToggledDefaultOn;IsToggled;ToggledDefaultAddToHotbar;Highlighted"
+// data "StatsFunctorContext" "OnDamage"
+// data "Conditions" "IsMeleeAttack() and IsConcentrating(context.Target)"
+// data "StatsFunctors" "BreakConcentration(context.Target)"
 data "ToggleOnFunctors" "ApplyStatus(MAGESLAYER_AURA, 100, -1)"
 data "ToggleOffFunctors" "RemoveStatus(MAGESLAYER_AURA)"
 
@@ -27,8 +42,10 @@ data "AuraFlags" "IgnoreItems"
 new entry "MAGESLAYER_AURA_BUFF"
 type "StatusData"
 data "StatusType" "BOOST"
-data "DisplayName" "he6f81661g867fg4363g8668ge114ae8ee3a4;1"
-data "Description" "ha557595dg817cg49d9g9629g17427e8aaa2e;1"
+// // Mage Slayer Nearby
+data "DisplayName" "he6f81661g867fg4363g8668ge114ae8ee3a4;2"
+// // Entity has &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="Concentration"&gt;Concentration&lt;/LSTag&gt; &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.
+data "Description" "ha557595dg817cg49d9g9629g17427e8aaa2e;2"
 data "Icon" "GenericIcon_Intent_Debuff"
 data "StackId" "MAGESLAYER_AURA_BUFF"
 data "StackPriority" "5"
@@ -40,9 +57,23 @@ data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog"
 
 new entry "MageSlayer_Advantage"
 type "PassiveData"
+// // Mage Slayer: Advantage
+// data "DisplayName" "hf745d443ga478g498bgb62dg386c11cad7bf;2"
+// // Mage Slayer: Saving Throw Advantage
+// data "DisplayName" "h83a7411dg1841g4ae3ga93fg57444a5ad017;2"
+// // Mage Slayer: Magic Resistance
 data "DisplayName" "h2361564ag5a28gd2f7gc1e5gcd556cc8ac75;2"
+// // You have &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; against spells cast by creatures within [1] of you.
+// data "Description" "h9e0f8184ge5d7g4ef0gb8b4g20d65fc33cc4;2"
+// // You have &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; against spells cast by creatures within [1] of you.
+// data "Description" "h87ebd743ge0a9g44e4g8032g5f0a67e8e68a;2"
+// // You reduce all incoming damage from spells by an amount equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;. You have &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; against spells.
 data "Description" "h568c7c2dg2e3dgf8bag8c00g104a2e2415a2;1"
+// data "DescriptionParams" "Distance(1.5)"
+// data "Icon" "PassiveFeature_MageSlayer_Advantage"
+// data "Icon" "PassiveFeature_Generic_Magical"
 data "Icon" "PassiveFeature_MageSlayer_Advantage"
+// data "Boosts" "IF(InMeleeRange() and IsSpell()):Advantage(AllSavingThrows)"
 data "Boosts" "IF(IsSpell()):Advantage(AllSavingThrows);IF(IsSpell()):DamageReduction(All,Flat,ProficiencyBonus)"
 data "Properties" "Highlighted"
 
@@ -52,8 +83,12 @@ data "Properties" "Highlighted"
 
 // new entry "MageSlayer_AttackCaster"
 // type "PassiveData"
+// // Mage Slayer: Attack a Caster
+// data "DisplayName" "hee1578a3gaf21g4a23gb665gc908bab4df8b;2"
 // // Mage Slayer: Attack Caster
 // data "DisplayName" "h3b348abcg1ccbg4ac2gadcbgf97694100813;2"
+// // You can use a &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;reaction&lt;/LSTag&gt; to make an attack against an enemy after it casts a spell within [1] of you.
+// data "Description" "h92b20293gcad2g4a65g9485gf37dc8d74850;2"
 // // You can use a &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;reaction&lt;/LSTag&gt; to make an attack against an enemy after it casts a spell within [1] of you.
 // data "Description" "ha36dcc22gd0c0g498fga346ged1bebb7c456;3"
 // data "DescriptionParams" "Distance(1.5)"
@@ -67,8 +102,12 @@ type "InterruptData"
 using "Interrupt_MageSlayer"
 // // Mage Slayer
 // data "DisplayName" "ha7485350ga681g4861gbd5bg3d4c8df27e98;1"
+// // Mage Slayer
+data "DisplayName" "h420e6d49gbb3eg3520g1292gf50ab0c4571a;1"
 // // Attack an enemy as a &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;reaction&lt;/LSTag&gt; if they cast a spell near you. 
 // data "Description" "h9b63daaeg493bg470fga510g69dc14094f35;2"
+// // Attack an enemy as a &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;reaction&lt;/LSTag&gt; if they cast a spell near you.
+data "Description" "he317842dg113cgb40ege0c5gce655c004086;1"
 // data "Icon" "PassiveFeature_MageSlayer_AttackACaster"
 // data "InterruptContext" "OnSpellCast"
 // data "InterruptContextScope" "Nearby"

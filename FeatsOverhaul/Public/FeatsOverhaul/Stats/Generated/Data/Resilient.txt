@@ -4,35 +4,77 @@
 new entry "Resilient_Charisma"
 type "PassiveData"
 using "Resilient_Charisma"
+// // Resilient: Charisma
+// data "DisplayName" "h0d31ee79g7041g4b20g8e33g8ac34f362229;2"
+// // Increase your &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; by [1] and gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in Charisma &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.
+// data "Description" "h9fda9110g06ccg4c82ga716g35adc054a77a;3"
+// data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_Resilient"
+// data "Properties" "Highlighted"
 // data "Boosts" "Ability(Charisma,1,20);ProficiencyBonus(SavingThrow,Charisma)"
 data "Boosts" "Ability(Charisma,1);ProficiencyBonus(SavingThrow,Charisma)"
 
 new entry "Resilient_Constitution"
 type "PassiveData"
 using "Resilient_Constitution"
+// // Resilient: Constitution
+// data "DisplayName" "hf6c75e81g7f4cg4145ga8ebg5afead46df15;1"
+// // Increase your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; by [1] and gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in Constitution &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.
+// data "Description" "h2cf494f7gb77ag4101g824cg1884ce1b92b6;2"
+// data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_Resilient"
+// data "Properties" "Highlighted"
 // data "Boosts" "Ability(Constitution,1,20);ProficiencyBonus(SavingThrow,Constitution)"
 data "Boosts" "Ability(Constitution,1);ProficiencyBonus(SavingThrow,Constitution)"
 
 new entry "Resilient_Dexterity"
 type "PassiveData"
 using "Resilient_Dexterity"
+// // Resilient: Dexterity
+// data "DisplayName" "haea55019g07bfg4881g8512geddd2045684c;1"
+// // Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by [1] and gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in Dexterity &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.
+// data "Description" "h0611a318g41cdg4356ga7bcgf148a0af56bc;2"
+// data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_Resilient"
+// data "Properties" "Highlighted"
 // data "Boosts" "Ability(Dexterity,1,20);ProficiencyBonus(SavingThrow,Dexterity)"
 data "Boosts" "Ability(Dexterity,1);ProficiencyBonus(SavingThrow,Dexterity)"
 
 new entry "Resilient_Intelligence"
 type "PassiveData"
 using "Resilient_Intelligence"
+// // Resilient: Intelligence
+// data "DisplayName" "hf5f28ce7g85dfg40b0g9078gbed930c92a6a;1"
+// // Increase your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt; by [1] and gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in Intelligence &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.
+// data "Description" "h05da96c6g04a7g4e40g9adag7bb9bd67f91b;2"
+// data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_Resilient"
+// data "Properties" "Highlighted"
 // data "Boosts" "Ability(Intelligence,1,20);ProficiencyBonus(SavingThrow,Intelligence)"
 data "Boosts" "Ability(Intelligence,1);ProficiencyBonus(SavingThrow,Intelligence)"
 
 new entry "Resilient_Strength"
 type "PassiveData"
 using "Resilient_Strength"
+// // Resilient: Strength
+// data "DisplayName" "h95f4f93bg4faag4e49ga731g11a45c7c0e37;1"
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1] and gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in Strength &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.
+// data "Description" "h3044f5c4g001ag4c02g9d49g7155c08287c7;2"
+// data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_Resilient"
+// data "Properties" "Highlighted"
 // data "Boosts" "Ability(Strength,1,20);ProficiencyBonus(SavingThrow,Strength)"
 data "Boosts" "Ability(Strength,1);ProficiencyBonus(SavingThrow,Strength)"
 
 new entry "Resilient_Wisdom"
 type "PassiveData"
 using "Resilient_Wisdom"
+// // Resilient: Wisdom
+// data "DisplayName" "h66dd16a0g4ee7g45e1gbfaeg9d965989234a;1"
+// // Increase your &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; by [1] and gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in Wisdom &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.
+// data "Description" "hcc780621gd48bg4d16g9cc0gc981c4499698;2"
+// data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_Resilient"
+// data "Properties" "Highlighted"
 // data "Boosts" "Ability(Wisdom,1,20);ProficiencyBonus(SavingThrow,Wisdom)"
 data "Boosts" "Ability(Wisdom,1);ProficiencyBonus(SavingThrow,Wisdom)"

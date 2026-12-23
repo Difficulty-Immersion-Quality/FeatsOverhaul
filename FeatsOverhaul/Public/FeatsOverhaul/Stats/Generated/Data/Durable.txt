@@ -1,12 +1,21 @@
 // =================================== Durable ===================================
 // Now gives hp regen if you are at 60% or less hp
+
 new entry "Durable"
 type "PassiveData"
+// // Durable
+// data "DisplayName" "h52ed0302g36beg4fb2g917fgc1f62992fbd0;2"
+// // Durable
 data "DisplayName" "h8b085007gbd97g8d18g4382g5c5d68618fcc;1"
+// // You regain full &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt; when you &lt;LSTag Tooltip="ShortRest"&gt;Short Rest&lt;/LSTag&gt;. Your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; score is increased by 1, to a maximum of 20.
+// data "Description" "h71165ff5g7a9bg4779g8c39g4897776fe026;4"
+// // In combat, if you start your turn with 60% or less &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt;, you regain &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt; equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; plus your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt;. You regain full &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt; when you &lt;LSTag Tooltip="ShortRest"&gt;Short Rest&lt;/LSTag&gt;. Your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; score is increased by 1.
 data "Description" "h80dc8f77991549c094a6c020866c7fe0e9d4;1"
-data "DescriptionParams" "RegainHitPoints()"
+// data "Icon" "PassiveFeature_Durable"
 data "Icon" "PassiveFeature_Durable"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted;ForceShowInCC"
+// data "Boosts" "Ability(Constitution,1,20)"
 data "Boosts" "Ability(Constitution, 1)"
 data "StatsFunctorContext" "OnTurn"
 data "Conditions" "Combat() and not IsDowned()"

@@ -6,7 +6,7 @@ type "PassiveData"
 using "Mobile_PassiveBonuses"
 // // Mobile
 // data "DisplayName" "h0c538acfgb124g4607ga1e1gd0fbf858788e;2"
-// // Your <LSTag Tooltip="MovementSpeed">movement speed</LSTag> increases by [1].
+// // Your &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt; increases by [1].
 // data "Description" "h3b532c4dg43beg476egb187g3cb1d1a2cb7c;3"
 // data "DescriptionParams" "Distance(3)"
 // data "Icon" "Action_Dash"
@@ -18,11 +18,25 @@ data "Properties" "Highlighted"
 
 new entry "Mobile_CounterAttackOfOpportunity"
 type "PassiveData"
+// // Mobile: Evade Opportunity Attack
+// data "DisplayName" "hf2a4da83gd74fg4a70g90adg3370e3fc610a;2"
+// // Mobile: Evade Opportunity Attack
 data "DisplayName" "hbac2c75bg82c1g4192g903fg37d9f1e17bc5;1"
+// // If you move after making a melee attack, you don't provoke &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attacks&lt;/LSTag&gt; from your target.
+// data "Description" "h818d1e0eg2333g4902g8e7fg2125c117c494;3"
+// // Enemies have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attacks&lt;/LSTag&gt; against you.
 data "Description" "h5a53c6cagc951gc3c5g0a08g3ffc38a9bbc9;2"
+// // This effect still works if your attack misses.
+// data "ExtraDescription" "had05dc1fga914g4137gb059gcecfcce6a601;1"
+// data "Icon" "PassiveFeature_Mobile_CounterAttackOfOpportunity"
 data "Icon" "PassiveFeature_Mobile_CounterAttackOfOpportunity"
+// data "PriorityOrder" "1"
 data "PriorityOrder" "1"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "StatsFunctorContext" "OnAttack"
+// data "Conditions" "IsMeleeAttack() and Character()"
+// data "StatsFunctors" "ApplyStatus(SELF,MOBILE_NO_AOO_SOURCE,100,1);ApplyStatus(MOBILE_NO_AOO,100,1)"
 data "Boosts" "IF(IsReactionAttack(context.Source)):Disadvantage(AttackTarget)"
 
 // Bug fix for vanilla status which is no longer used by the mod's version of Mobile, but might as well add here
@@ -32,7 +46,7 @@ data "StatusType" "BOOST"
 using "MOBILE_NO_AOO"
 // // Sluggardly
 // data "DisplayName" "h76646995gdd8eg49d9g9f2fgf21672ef959a;2"
-// // Can't make an <LSTag Tooltip="OpportunityAttack">Opportunity Attack</LSTag> against its most recent attacker.
+// // Can't make an &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attack&lt;/LSTag&gt; against its most recent attacker.
 // data "Description" "h9317a7ddg9f80g441fg9c9dg28472c5d6fba;2"
 // data "Icon" "statIcons_MobileFoe"
 // data "StackId" "MOBILE_NO_AOO"
@@ -45,9 +59,18 @@ data "StatusPropertyFlags" "TickingWithSource"
 
 new entry "Mobile_DashAcrossDifficultTerrain"
 type "PassiveData"
+// // Mobile: Evade Difficult Terrain
+// data "DisplayName" "hca3cd55agaffeg4033gab8dg66627af1db89;2"
+// // Mobile: Evade Difficult Terrain
 data "DisplayName" "hc6631404g8aa1g4c6cga651g2c3a0cec268e;1"
+// // When you &lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;Dash&lt;/LSTag&gt;, &lt;LSTag Type="Status" Tooltip="DIFFICULT_TERRAIN"&gt;Difficult Terrain&lt;/LSTag&gt; doesn't slow you down.
+// data "Description" "hba2fb532gfa0fg4f6fgb8dcg75df3eaa63dd;3"
+// // Your &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt; cannot be reduced by &lt;LSTag Type="Status" Tooltip="DIFFICULT_TERRAIN"&gt;Difficult Terrain&lt;/LSTag&gt; or any other effects.
 data "Description" "h122eb52fg52f4gf2c7g26c8g4e5fdba0c946;1"
+// data "Icon" "PassiveFeature_Mobile_DashAcrossDifficultTerrain"
 data "Icon" "PassiveFeature_Mobile_DashAcrossDifficultTerrain"
+// data "PriorityOrder" "1"
 data "PriorityOrder" "1"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
 data "Boosts" "StatusImmunity(SG_DifficultTerrain);ActionResourcePreventReduction(Movement)"

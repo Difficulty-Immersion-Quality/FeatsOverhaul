@@ -3,8 +3,19 @@
 
 new entry "Actor"
 type "PassiveData"
-data "DisplayName" "h03eb5577gda2dg69f3gad66gd11707b4d127"
-data "Description" "hfc6d7e30gb93fga14fgc3e1g1a2a5f84ea2f"
+// // Actor
+// data "DisplayName" "h76bce77ag0b0cg4dd9gba94gee9f60adf26c;2"
+// // Actor
+data "DisplayName" "h03eb5577gda2dg69f3gad66gd11707b4d127;1"
+// // You have become a true thespian. Your &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; increases by [1], to a maximum of [2]. Your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; is doubled for Deception and Performance &lt;LSTag Tooltip="AbilityCheck"&gt;Checks&lt;/LSTag&gt;.
+// data "Description" "hda771f3fg22ebg4abbgb98bg29d12cac62c0;3"
+// // You have become a true thespian. Your &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; increases by [1]. You have &lt;LSTag Tooltip="Expertise"&gt;Expertise&lt;/LSTag&gt; in &lt;LSTag Tooltip="Deception"&gt;Deception&lt;/LSTag&gt;, &lt;LSTag Tooltip="Persuasion"&gt;Persuasion&lt;/LSTag&gt;, &lt;LSTag Tooltip="Intimidation"&gt;Intimidation&lt;/LSTag&gt;, and &lt;LSTag Tooltip="Performance"&gt;Performance&lt;/LSTag&gt; &lt;LSTag Tooltip="SkillCheck"&gt;Checks&lt;/LSTag&gt;.
+data "Description" "hfc6d7e30gb93fga14fgc3e1g1a2a5f84ea2f;2"
+// data "DescriptionParams" "1;20"
+data "DescriptionParams" "1"
+// data "Icon" "Action_Perform_Voice"
 data "Icon" "Action_Perform_Voice"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "ProficiencyBonus(Skill,Deception);ExpertiseBonus(Deception);ProficiencyBonus(Skill,Performance);ExpertiseBonus(Performance);Ability(Charisma, 1)"
 data "Boosts" "ProficiencyBonus(Skill,Deception);ExpertiseBonus(Deception);ProficiencyBonus(Skill,Persuasion);ExpertiseBonus(Persuasion);ProficiencyBonus(Skill,Intimidation);ExpertiseBonus(Intimidation);ProficiencyBonus(Skill,Performance);ExpertiseBonus(Performance);Ability(Charisma,1)"

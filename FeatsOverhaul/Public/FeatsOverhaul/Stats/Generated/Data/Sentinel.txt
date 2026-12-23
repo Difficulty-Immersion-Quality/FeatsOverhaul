@@ -1,6 +1,6 @@
 // =================================== Sentinel: Vengeance ===================================
 // Bug Fix: Can now be used by Invisible characters.
-// Changes: Restrictions on what attacks you can interrupt loosened to be pseudo 5e RAW; you can now interrupt all attackers except for allies, instead of strictly enemies attacking allies.
+// Changes: no longer requires the attack to be a melee attack, so ranged, spell and thrown attacks made from within melee range can also be interrupted, per 5e RAW.
 
 // new entry "Sentinel_Attack"
 // type "PassiveData"
@@ -24,13 +24,14 @@ using "Interrupt_Sentinel"
 // data "InterruptContextScope" "Nearby"
 // data "Container" "YesNoDecision"
 // data "Conditions" "not Self(context.Target,context.Observer) and not Self(context.Source,context.Observer) and Ally(context.Target, context.Observer) and Enemy(context.Source, context.Observer) and not HasPassive('Sentinel_Attack',context.Target) and IsAbleToReact(context.Observer) and IsMeleeAttack() and not DistanceToEntityGreaterThan(2, context.ObserverPosition, context.Source) and not AnyEntityIsItem() and HasLastAttackTriggered()"
-data "Conditions" "Goon_BasicHarmfulInterruptConditions(false,true) and Goon_InAttackRange(nil,nil,false,true) and not Self(context.Target, context.Observer) and Ally(context.Target, context.Observer) and not HasPassive('Sentinel_Attack',context.Target) and IsMeleeAttack()"
+data "Conditions" "Goon_BasicHarmfulInterruptConditions(false,true) and Goon_InAttackRange(nil,nil,false,true) and not Self(context.Target, context.Observer) and Ally(context.Target, context.Observer) and not HasPassive('Sentinel_Attack',context.Target) and IsAttack()"
 // data "Properties" "UseAttack(OBSERVER_SOURCE)"
 // data "Cost" "ReactionActionPoint:1"
 // data "InterruptDefaultValue" "Ask;Enabled"
 // data "EnableCondition" "not HasAnyStatus({'SG_Polymorph','SG_Blinded'},{},{'WILDSHAPE_MYRMIDON_AIR_PLAYER','WILDSHAPE_MYRMIDON_AIR_PLAYER_12','WILDSHAPE_MYRMIDON_FIRE_PLAYER','WILDSHAPE_MYRMIDON_FIRE_PLAYER_12','WILDSHAPE_MYRMIDON_WATER_PLAYER','WILDSHAPE_MYRMIDON_WATER_PLAYER_12',}) or Tagged('MINDFLAYER') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});"
-data "EnableCondition" "Goon_BasicHarmfulInterruptEnableConditions()"
+data "EnableCondition" "Goon_BasicHarmfulInterruptEnableConditions(nil,nil,nil,nil,true,true,false)"
 // data "EnableContext" "OnStatusApplied;OnStatusRemoved"
+data "EnableContext" "OnStatusApplied;OnStatusRemoved;OnEquip"
 data "InterruptFlags" "InterruptWhileInvisible"
 
 // =================================== Sentinel: Snare ===================================
@@ -39,26 +40,47 @@ data "InterruptFlags" "InterruptWhileInvisible"
 // type "PassiveData"
 // // Sentinel: Snare
 // data "DisplayName" "h5d1804e6g83a8g4cefga5b0g89437047cae3;4"
-// // When you hit a creature with an <LSTag Tooltip="OpportunityAttack">Opportunity Attack</LSTag>, it can no longer move for the rest of its turn.
+// // When you hit a creature with an &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attack&lt;/LSTag&gt;, it can no longer move for the rest of its turn.
 // data "Description" "h78aadfb6g3438g4bdcg948fg08900665571d;5"
 // data "Icon" "PassiveFeature_Sentinel_ZeroSpeed"
 // data "Properties" "Highlighted"
 
+// new entry "SENTINEL"
+// type "StatusData"
+// data "StatusType" "BOOST"
+// // Sentinel Foe
+// data "DisplayName" "h08cbf9f9gf641g4a53gb074g16cc0f469658;2"
+// // Can't move. Restrained by an &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attack&lt;/LSTag&gt; from a Sentinel.
+// data "Description" "h2beeba0bg1e95g411fg9077g217d1f9a9a0a;2"
+// data "Icon" "PassiveFeature_Sentinel_ZeroSpeed"
+// data "StillAnimationType" "Snared"
+// data "StillAnimationPriority" "Snared"
+// data "StackId" "SENTINEL"
+// data "TickType" "EndTurn"
+// data "Boosts" "ActionResourceBlock(Movement)"
+// data "StatusPropertyFlags" "DisableCombatlog;DisableOverhead"
+// data "StatusGroups" "SG_RemoveOnRespec"
+
 // =================================== Sentinel: Opportunity Advantage ===================================
 
-// new entry "Target_Sentinel_AttackOfOpportunity"
-// type "SpellData"
-// data "SpellType" "Target"
-// using "Target_MainHandAttack"
-// data "SpellSuccess" "DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);ApplyStatus(SENTINEL,100,1)"
-// data "Icon" "PassiveFeature_Sentinel_Attack"
-// data "TooltipStatusApply" "ApplyStatus(SENTINEL,100,1)"
+// new entry "Sentinel_OpportunityAdvantage"
+// type "PassiveData"
+// // Sentinel: Opportunity Advantage
+// data "DisplayName" "ha6b0d656g6b78g4ddeg9ff6gd74ce7de49eb;2"
+// // You have &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attacks&lt;/LSTag&gt;.
+// data "Description" "h85d32fdbg67c2g43c9ga4e4gd10db070a9a1;3"
+// data "Icon" "PassiveFeature_Sentinel_OpportunityAdvantage"
+// data "Properties" "Highlighted"
+// data "Boosts" "IF(SpellId('Target_Sentinel_AttackOfOpportunity')):Advantage(AttackRoll)"
 
 // Add pushback to Sentinel's opportunity attack if you also have Polearm Master
 new entry "Target_Sentinel_AttackOfOpportunity"
 type "SpellData"
 data "SpellType" "Target"
 using "Target_MainHandAttack"
+// data "SpellSuccess" "DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);ApplyStatus(SENTINEL,100,1)"
 data "SpellSuccess" "IF(HasPassive('PolearmMaster_AttackOfOpportunity',context.Source) and HasWeaponProperty(WeaponProperties.Reach, GetAttackWeapon(context.Source))):Force(0.8);DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);ApplyStatus(SENTINEL,100,1)"
+// data "Icon" "PassiveFeature_Sentinel_Attack"
 data "Icon" "PassiveFeature_Sentinel_Attack"
+// data "TooltipStatusApply" "ApplyStatus(SENTINEL,100,1)"
 data "TooltipStatusApply" "ApplyStatus(SENTINEL,100,1)"

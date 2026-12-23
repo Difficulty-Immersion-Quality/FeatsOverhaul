@@ -1,14 +1,20 @@
+// ==================================== Durable ====================================
+
 new entry "DurableRAW"
 type "PassiveData"
-using "DurableRAW"
-// Durable
+// // Durable
 // data "DisplayName" "he728a1632c804292be0a0a531aae60b47e7f;1"
-// When you roll a Hit Die to regain &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt;, the minimum number of hit points you regain from the roll equals twice your Constitution &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt; (minimum of 2). Your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; score is increased by 1, to a maximum of 20.
+// // Durable
+data "DisplayName" "h03a2ca08g0f4dg4858g801fg2ede11eef8f2;1"
+// // When you roll a Hit Die to regain &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt;, the minimum number of hit points you regain from the roll equals twice your Constitution &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt; (minimum of 2). Your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; score is increased by 1, to a maximum of 20.
 // data "Description" "hbca80ccc68864f14b2f5bc50c56f8174b1e7;1"
-// In combat, if you start your turn with less than 60% &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt;, you regain hit points equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; plus your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt;. When you roll a Hit Die to regain hit points, the minimum number of hit points you regain from the roll equals twice your Constitution &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt; (minimum of 2). Your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; score is increased by 1.
+// // In combat, if you start your turn with 60% or less &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt;, you regain &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt; equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; plus your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt;. Your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; score is increased by 1.&lt;br&gt;&lt;br&gt;When you roll a Hit Die to regain &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt;, the minimum number of[1] you regain from the roll equals twice your Constitution &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt; (minimum of 2).
 data "Description" "h9e62caedg7509g466fg8de7ga966c3bf4b4b;1"
+data "DescriptionParams" "RegainHitPoints()"
 // data "Icon" "PassiveFeature_Durable"
+data "Icon" "PassiveFeature_Durable"
 // data "Properties" "Highlighted"
+data "Properties" "Highlighted;ForceShowInCC"
 // data "Boosts" "Ability(Constitution,1,20)"
 data "Boosts" "Ability(Constitution, 1)"
 // data "StatsFunctorContext" ""

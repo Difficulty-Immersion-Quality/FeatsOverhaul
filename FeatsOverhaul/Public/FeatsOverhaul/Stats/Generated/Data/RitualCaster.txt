@@ -3,10 +3,19 @@
 
 new entry "RitualCaster_FreeSpells"
 type "PassiveData"
+// // Ritual Caster: Free Spells
+// data "DisplayName" "hf969469bg629eg4287g92a2gff00388f836f;2"
+// // Ritual Caster: Free Spells
 data "DisplayName" "ha96a2d1cgc088g2a1cg4e75g6ccdb09d5c4f;1"
+// // You have learnt two &lt;LSTag Tooltip="RitualSpell"&gt;ritual spells&lt;/LSTag&gt; of your choice.
+// data "Description" "hfdf49163g5cc8g4c41gb12bg6a4ac15e5320;3"
+// // You have learned [1] &lt;LSTag Tooltip="RitualSpell"&gt;ritual spells&lt;/LSTag&gt; and [2] utility &lt;LSTag Tooltip="Cantrip"&gt;cantrips&lt;/LSTag&gt; of your choice. You copy spell scrolls at half price. Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt;, or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; score is increased by 1.
 data "Description" "h57970174g63e0g7105g7a50g18460fbff6c1;1"
+// data "DescriptionParams" "2"
 data "DescriptionParams" "3;2"
+// data "Icon" "PassiveFeature_RitualCaster_FreeSpells"
 data "Icon" "PassiveFeature_RitualCaster_FreeSpells"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
 data "Boosts" "Savant(Enchantment);Savant(Divination);Savant(Necromancy);Savant(Abjuration);Savant(Illusion);Savant(Conjuration);Savant(Transmutation);Savant(Evocation)"
 
@@ -15,7 +24,9 @@ data "Boosts" "Savant(Enchantment);Savant(Divination);Savant(Necromancy);Savant(
 
 new entry "CHT_RitualCaster_Freecast"
 type "PassiveData"
+// // Ritual Caster: Freecast
 data "DisplayName" "haa1b38b0ge8fdg424fgbef2gdc909906eae3;1"
+// // You can cast a &lt;LSTag Tooltip="RitualSpell"&gt;ritual spell&lt;/LSTag&gt; in combat without expending a &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;.
 data "Description" "h1dba8c83ge059g43dcg8819gb6c80c138a24;1"
 data "Icon" "PassiveFeature_RitualCaster_FreeSpells"
 data "Properties" "Highlighted;ToggledDefaultAddToHotbar;IsToggled;OncePerShortRest"
@@ -32,11 +43,13 @@ data "ToggleOffContext" "OnCastResolved"
 new entry "CHT_RITUALCASTER_FREECAST"
 type "StatusData"
 data "StatusType" "BOOST"
+// // Ritual Caster: Freecast
 data "DisplayName" "hf7816fbcg3181g4275g942fgd9b799dd54e5;1"
+// // Entity's next &lt;LSTag Tooltip="RitualSpell"&gt;ritual spell&lt;/LSTag&gt; cast in combat will be cast without expending a &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;.
 data "Description" "hb047ef39g36dfg4dcdg8d57gab5d0c37ccf8;1"
 data "Icon" "PassiveFeature_RitualCaster_FreeSpells"
 data "StackId" "CHT_RITUALCASTER_FREECAST"
-data "Boosts" "UnlockSpellVariant(CHT_RitualCasterCheck(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlot,0,-1,SpellSlot),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup))"
+data "Boosts" "UnlockSpellVariant(CHT_RitualCasterCheck(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlot,0,-1,SpellSlot),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup))"
 data "StatusPropertyFlags" "DisableCombatlog"
 data "StatusGroups" "SG_RemoveOnRespec"
 
@@ -46,7 +59,7 @@ data "StatusType" "BOOST"
 data "StackId" "CHT_RITUALCASTER_FREECAST_TRACKER"
 data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog;DisablePortraitIndicator;ApplyToDead;IgnoreResting"
 data "RemoveEvents" "OnSpellCast"
-data "RemoveConditions" "HasStatus('CHT_RITUALCASTER_FREECAST',context.Source)"
+data "RemoveConditions" "HasStatus('CHT_RITUALCASTER_FREECAST',context.Source) and CHT_RitualCasterCheck() and Combat()"
 data "OnRemoveFunctors" "IF(HasStatus('CHT_RITUALCASTER_FREECAST',context.Source)):ApplyStatus(CHT_RITUALCASTER_FREECAST_USED,100,-1)"
 
 new entry "CHT_RITUALCASTER_FREECAST_USED"
@@ -63,7 +76,9 @@ data "RemoveEvents" "OnStatusApplied"
 
 new entry "RitualCaster_SpellSlotRestoration_1"
 type "PassiveData"
+// // Ritual Caster: Regain Spell Slots
 data "DisplayName" "hd9326ba8g3fddg4eb3g90cdg08567cb258a5;1"
+// // When you take a &lt;LSTag Tooltip="ShortRest"&gt;Short Rest&lt;/LSTag&gt;, you have a [1]% chance to regain a level 1 &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;. At level 5, you also gain a separate [2]% chance to regain a level 2 &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;, and at level 12, you also gain a separate [3]% chance to regain a level 3 &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;.
 data "Description" "hecbd1fbdg8c84g4e7fgb26eg78cefdd70264;1"
 data "DescriptionParams" "20;20;20"
 data "Icon" "PassiveFeature_RitualCaster_MemorizeSpells"
@@ -90,7 +105,9 @@ new entry "RITUALCASTER_RESTORE_SPELLSLOT_1"
 type "StatusData"
 data "StatusType" "BOOST"
 data "StackId" "WW_RESTORE_SPELLSLOT_ONE"
+// // Ritual Caster: Level 1 Spell Slot Recovered
 data "DisplayName" "h79381d39g4175g4182gb7ebg01357380cf46;1"
+// // You have recovered a level [1] &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt; from &lt;LSTag Type="Passive" Tooltip="RitualCaster_SpellSlotRestoration_1"&gt;taking a short rest&lt;/LSTag&gt;.
 data "Description" "h07d1c270g2a6bg4624g8cb9g70895217d70d;1"
 data "DescriptionParams" "1"
 data "Icon" "PassiveFeature_Generic_Magical"
@@ -101,7 +118,9 @@ new entry "RITUALCASTER_RESTORE_SPELLSLOT_2"
 type "StatusData"
 data "StatusType" "BOOST"
 data "StackId" "WW_RESTORE_SPELLSLOT_2"
+// // Ritual Caster: Level 2 Spell Slot Recovered
 data "DisplayName" "h6128a2b4g872bg4641gab3bgf0a37706905f;1"
+// // You have recovered a level [1] &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt; from &lt;LSTag Type="Passive" Tooltip="RitualCaster_SpellSlotRestoration_1"&gt;taking a short rest&lt;/LSTag&gt;.
 data "Description" "h07d1c270g2a6bg4624g8cb9g70895217d70d;1"
 data "DescriptionParams" "2"
 data "Icon" "PassiveFeature_Generic_Magical"
@@ -112,17 +131,22 @@ new entry "RITUALCASTER_RESTORE_SPELLSLOT_3"
 type "StatusData"
 data "StatusType" "BOOST"
 data "StackId" "WW_RESTORE_SPELLSLOT_3"
+// // Ritual Caster: Level 3 Spell Slot Recovered
 data "DisplayName" "h3cbf0a6bg30b1g4de5g9f05gcf10702f7891;1"
+// // You have recovered a level [1] &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt; from &lt;LSTag Type="Passive" Tooltip="RitualCaster_SpellSlotRestoration_1"&gt;taking a short rest&lt;/LSTag&gt;.
 data "Description" "h07d1c270g2a6bg4624g8cb9g70895217d70d;1"
 data "DescriptionParams" "3"
 data "Icon" "PassiveFeature_Generic_Magical"
 data "StatusPropertyFlags" "DisablePortraitIndicator"
 data "OnApplyFunctors" "RestoreResource(SpellSlot,1,3)"
 
-// Ability score improvements through passives
+// =================================== Ability score improvements through passives ===================================
+
 new entry "RitualCaster_Intelligence"
 type "PassiveData"
+// // Ritual Caster: Intelligence
 data "DisplayName" "h0b8bc8c06bff441a9bd32f24190d2f0eg133;1"
+// // Increase your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt; by [1].
 data "Description" "h8ca4cd6297974b05b8090499b5594e41ec7a;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -131,7 +155,9 @@ data "Boosts" "Ability(Intelligence, 1)"
 
 new entry "RitualCaster_Wisdom"
 type "PassiveData"
+// // Ritual Caster: Wisdom
 data "DisplayName" "h7a6eb19d4bd242de8d9da9f2d44b082642c1;1"
+// // Increase your &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; by [1].
 data "Description" "h59c91e86fb5841c69b5bf1a6c5d1d41c20e6;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -140,7 +166,9 @@ data "Boosts" "Ability(Wisdom, 1)"
 
 new entry "RitualCaster_Charisma"
 type "PassiveData"
+// // Ritual Caster: Charisma
 data "DisplayName" "h82e4a645d14b4cee9e1c44717d8cb420725b;1"
+// // Increase your &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; by [1].
 data "Description" "hbba617cbg0dd6g4f26ga072g8e37154bc2a7;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"

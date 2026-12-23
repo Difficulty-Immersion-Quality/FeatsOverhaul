@@ -4,7 +4,7 @@
 // type "PassiveData"
 // // Dual Wielder
 // data "DisplayName" "h9ef97c94gf583g4b93gadbbgebca8fbf2d84;2"
-// // You can use Two-Weapon Fighting even if the weapons you are wielding aren't Light. You cannot dual-wield <LSTag Tooltip="TwoHanded">Two-Handed</LSTag> weapons.
+// // You can use Two-Weapon Fighting even if the weapons you are wielding aren't Light. You cannot dual-wield &lt;LSTag Tooltip="TwoHanded"&gt;Two-Handed&lt;/LSTag&gt; weapons.
 // data "Description" "ha9556d5ag4aefg4913gb866g5daabe7fbc78;2"
 // data "Icon" "PassiveFeature_DualWielder_PassiveBonuses"
 // data "PriorityOrder" "1"
@@ -17,7 +17,7 @@
 // type "PassiveData"
 // // Dual Wielder: Bonus Armour Class
 // data "DisplayName" "h28117af8g9ff5g40c2gb780g675b8d6a54ab;2"
-// // You have a +1 bonus to <LSTag Tooltip="ArmourClass">Armour Class</LSTag> while wielding a melee weapon in each hand.
+// // You have a +1 bonus to &lt;LSTag Tooltip="ArmourClass"&gt;Armour Class&lt;/LSTag&gt; while wielding a melee weapon in each hand.
 // data "Description" "h29e0a6b9gc775g4d54gac59g046dfec1825a;2"
 // data "Icon" "PassiveFeature_DualWielder_BonusAC"
 // data "PriorityOrder" "1"
@@ -30,9 +30,9 @@
 new entry "CHT_FIGHTINGSTYLE_TWOWEAPONFIGHTING"
 type "StatusData"
 data "StatusType" "BOOST"
-// Two-Weapon Fighting
+// // Two-Weapon Fighting
 data "DisplayName" "hdcfca7a2ga47fg4ea3g956ag264e0810b8ba;2"
-// When you make an <LSTag Tooltip="AttackRoll">attack</LSTag> with your off-hand weapon, you can add your <LSTag Tooltip="AbilityModifier">Ability Modifier</LSTag> to the damage of the attack.
+// // When you make an &lt;LSTag Tooltip="AttackRoll"&gt;attack&lt;/LSTag&gt; with your off-hand weapon, you can add your &lt;LSTag Tooltip="AbilityModifier"&gt;Ability Modifier&lt;/LSTag&gt; to the damage of the attack.
 data "Description" "h5153f9f3g7dcbg45d9gae1bgd19f398959a2;4"
 data "Icon" "PassiveFeature_FightingStyle_TwoWeaponFighting"
 data "StackId" "CHT_FIGHTINGSTYLE_TWOWEAPONFIGHTING"

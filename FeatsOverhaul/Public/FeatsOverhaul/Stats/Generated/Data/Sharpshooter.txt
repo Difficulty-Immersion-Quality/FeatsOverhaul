@@ -3,12 +3,23 @@
 
 new entry "Sharpshooter_AllIn"
 type "PassiveData"
+// // Sharpshooter: All In
+// data "DisplayName" "h2ed97e4fga2a5g4cc9ga79bg460f9da9c39c;3"
+// // Sharpshooter: All In
 data "DisplayName" "h1bdf58ceg829dgc59bg332dg15f213bfdfc6;1"
+// // Ranged weapon attacks with weapons you are &lt;LSTag Tooltip="Proficiency"&gt;Proficient&lt;/LSTag&gt; with have a -[1] penalty to their &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt;, but deal an additional [2] damage.
+// data "Description" "h5eb928ceg541bg41edg8dc6g0f26b72907cd;5"
+// // Ranged weapon attacks with weapons you are &lt;LSTag Tooltip="Proficiency"&gt;Proficient&lt;/LSTag&gt; with deal additional damage equal to double your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; minus [1], at the cost of an &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt; penalty equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;.
 data "Description" "h0aabaab9g8645g917fg5194g04fd1eea2d55;2"
+// data "DescriptionParams" "5;10"
 data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_Sharpshooter_AllIn"
 data "Icon" "PassiveFeature_Sharpshooter_AllIn"
+// data "PriorityOrder" "1"
 data "PriorityOrder" "1"
+// data "Properties" "IsToggled;ToggledDefaultAddToHotbar;ToggledDefaultOn;Highlighted"
 data "Properties" "IsToggled;ToggledDefaultAddToHotbar;ToggledDefaultOn;Highlighted"
+// data "Boosts" "IF(Sharpshooter(context.Source)):RollBonus(RangedWeaponAttack, -5);IF(Sharpshooter(context.Source)):RollBonus(RangedOffHandWeaponAttack, -5);IF(Sharpshooter(context.Source)):CharacterWeaponDamage(10)"
 data "Boosts" "IF(Sharpshooter(context.Source)):RollBonus(RangedWeaponAttack, LevelMapValue(CHT_GWM_SS_AttackPenalty));IF(Sharpshooter(context.Source)):RollBonus(RangedOffHandWeaponAttack, LevelMapValue(CHT_GWM_SS_AttackPenalty));IF(Sharpshooter(context.Source)):CharacterWeaponDamage(LevelMapValue(CHT_GWM_SS_Damage))"
 
 // =================================== Sharpshooter: Low Ground ===================================
@@ -17,7 +28,7 @@ data "Boosts" "IF(Sharpshooter(context.Source)):RollBonus(RangedWeaponAttack, Le
 // type "PassiveData"
 // // Sharpshooter: Low Ground
 // data "DisplayName" "h9cd48bd6gaaddg480eg9e6cgc3a331a5bbbe;2"
-// // Your <LSTag Tooltip="RangedWeaponAttack">ranged weapon attacks</LSTag> do not receive penalties from <LSTag Tooltip="HighGroundRules">High Ground Rules</LSTag>.
+// // Your &lt;LSTag Tooltip="RangedWeaponAttack"&gt;ranged weapon attacks&lt;/LSTag&gt; do not receive penalties from &lt;LSTag Tooltip="HighGroundRules"&gt;High Ground Rules&lt;/LSTag&gt;.
 // data "Description" "hd23ddae5gc8f4g4f67g9eccg3dd49b017602;4"
 // data "Icon" "PassiveFeature_Sharpshooter_Bonuses"
 // data "Properties" "Highlighted"

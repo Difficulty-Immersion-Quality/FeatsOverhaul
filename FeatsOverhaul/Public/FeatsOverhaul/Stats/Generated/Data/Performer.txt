@@ -3,17 +3,27 @@
 
 new entry "Performer"
 type "PassiveData"
+// // Performer
+// data "DisplayName" "h825e990bg5973g4c90g885eg689e928e2d92;2"
+// // Performer
 data "DisplayName" "h1ce947e2g5564g4d5bg92bbge681cfca2cd3;1"
+// // You know how to play musical instruments.
+// data "Description" "h3e5b9db9g8cc9g4cd3g98f1gdaaeb98ca036;1"
+// // You know how to play musical instruments and have &lt;LSTag Tooltip="Expertise"&gt;Expertise&lt;/LSTag&gt; in &lt;LSTag Tooltip="Performance"&gt;Performance&lt;/LSTag&gt; and &lt;LSTag Tooltip="Acrobatics"&gt;Acrobatics&lt;/LSTag&gt; &lt;LSTag Tooltip="SkillCheck"&gt;Checks&lt;/LSTag&gt;. You earn significantly more gold when you make a successful musical performance with an instrument, with the amount of gold you earn increasing with your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;. Your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; score is increased by 1.
 data "Description" "hd35b73a9ge2bbg4472g810fg74225a0c6345;1"
 data "Icon" "PassiveFeature_FontOfInspiration"
+// data "Properties" "IsHidden"
 data "Properties" "Highlighted"
+// data "Boosts" "Proficiency(MusicalInstrument)"
 data "Boosts" "Proficiency(MusicalInstrument);ProficiencyBonus(Skill,Performance);ExpertiseBonus(Performance);ProficiencyBonus(Skill,Acrobatics);ExpertiseBonus(Acrobatics)"
 
 // =================================== Ability score improvements through passives ===================================
 
 new entry "Performer_Dexterity"
 type "PassiveData"
+// // Performer: Dexterity
 data "DisplayName" "h60085f3e94804b09a718b2eb38aea9ddd00a;1"
+// // Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by [1].
 data "Description" "h83579ebcf6be4784b4f64fbef1ae803d2994;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -22,7 +32,9 @@ data "Boosts" "Ability(Dexterity, 1)"
 
 new entry "Performer_Charisma"
 type "PassiveData"
+// // Performer: Charisma
 data "DisplayName" "h60234896e895490384b982637ae3ea3447ac;1"
+// // Increase your &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; by [1].
 data "Description" "h9fbf85aa9ba0488d800e01864ec5221da209;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"

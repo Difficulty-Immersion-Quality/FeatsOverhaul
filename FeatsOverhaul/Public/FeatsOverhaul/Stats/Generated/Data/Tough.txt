@@ -3,9 +3,19 @@
 
 new entry "Tough"
 type "PassiveData"
+// // Tough
+// data "DisplayName" "h4b77813cgf03cg457cgb88egcf7141dd03e3;2"
+// // Tough
 data "DisplayName" "hc0a56c08gbc9fgc88bg6c9fgc6f5d075d0f5;1"
+// // Your hit point maximum increases by 2 for every level you have gained.
+// data "Description" "h815519e2g1a74g4015g96bdg2527961ede2b;2"
+// // Your &lt;LSTag Tooltip="HitPoints"&gt;hit point&lt;/LSTag&gt; maximum increases by 2 for every level you have gained and you gain a +2 bonus to &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;. Your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; score is increased by 1.
 data "Description" "hd6e7dd41gf661g5bafg8632g841e0dbce7ac;2"
+// data "DescriptionParams" "Level*2"
 data "DescriptionParams" "Level*2"
+// data "Icon" "PassiveFeature_Tough"
 data "Icon" "PassiveFeature_Tough"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "IncreaseMaxHP(Level*2)"
 data "Boosts" "IncreaseMaxHP(Level*2);RollBonus(SavingThrow,2,Constitution);Ability(Constitution,1)"

@@ -6,7 +6,7 @@
       <children>
         <node id="SpellList">
             <attribute id="Name" type="FixedString" value="Ritual Caster Ritual Spells" />
-            <attribute id="Spells" type="LSString" value="Target_SpeakWithDead;Target_FindFamiliar;Target_Longstrider;Target_Jump;Shout_DisguiseSelf;Shout_SpeakWithAnimals;Target_AntHaul;Target_Ceremony_Ritual;Shout_DetectMagic;Shout_DetectThoughts;Target_Jump;Shout_FeatherFall;Target_Longstrider;Target_UnseenServant_Ritual;Shout_CommuneWithNature;Shout_WaterWalk" />
+            <attribute id="Spells" type="LSString" value="Target_SpeakWithDead;Target_FindFamiliar;Target_Longstrider;Target_Jump;Shout_DisguiseSelf;Shout_SpeakWithAnimals;Target_AntHaul;Target_Ceremony;Shout_DetectMagic;Shout_DetectThoughts;Shout_FeatherFall;Target_UnseenServant;Shout_CommuneWithNature;Shout_WaterWalk" />
             <attribute id="UUID" type="guid" value="c3d37058-9a90-4643-91ec-848df48ba452" />
         </node>
         <node id="SpellList">

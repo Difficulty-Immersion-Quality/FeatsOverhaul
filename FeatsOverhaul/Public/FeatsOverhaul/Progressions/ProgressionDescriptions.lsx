@@ -5,7 +5,9 @@
     <node id="root">
       <children>
         <node id="ProgressionDescription">
+          <!-- You take a penalty to &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt; made with melee weapons wielded in both hands equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;. -->
           <attribute id="Description" type="TranslatedString" handle="habb10b1fg56cdgf350gafdbg7ecddd957a9e" version="1" />
+          <!-- Melee Attack Roll Penalty -->
           <attribute id="DisplayName" type="TranslatedString" handle="hdbf07665g78f7ge899gdb73g751b7a0b8475" version="2" />
           <attribute id="Hidden" type="bool" value="false" />
           <attribute id="PassivePrototype" type="FixedString" value="GreatWeaponMaster_BonusDamage" />
@@ -13,7 +15,9 @@
           <attribute id="UUID" type="guid" value="6280318f-6d55-4476-a03d-8a306688abd5" />
         </node>
         <node id="ProgressionDescription">
+          <!-- You have a bonus to damage rolls you make with melee weapons wielded in both hands equal to double your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; minus 1. -->
           <attribute id="Description" type="TranslatedString" handle="h129d6c54gf851g52fdg1b77g5be1811194b3" version="2" />
+          <!-- Melee Damage Bonus -->
           <attribute id="DisplayName" type="TranslatedString" handle="ha5123ddfg2661gfd58g638fgac1584efc121" version="2" />
           <attribute id="Hidden" type="bool" value="false" />
           <attribute id="PassivePrototype" type="FixedString" value="GreatWeaponMaster_BonusDamage" />
@@ -21,7 +25,9 @@
           <attribute id="UUID" type="guid" value="2e4c9331-93aa-4654-a808-53f66361cdde" />
         </node>
         <node id="ProgressionDescription">
+          <!-- Fighting Style -->
           <attribute id="DisplayName" type="TranslatedString" handle="h2926d620ga93fg480fgb65bg54e8be585e06" version="1" />
+          <!-- Choose a Fighting Style to specialize in. -->
           <attribute id="Description" type="TranslatedString" handle="h26b878b7g4924g4d0fgbc5dgf0abacb71a10" version="1" />
           <attribute id="SelectorId" type="FixedString" value="WeaponMaster_FightingStyle" />
           <attribute id="UUID" type="guid" value="dded8828-ef74-4cf6-bfd4-556316748af9" />

@@ -3,17 +3,28 @@
 
 new entry "HeavilyArmored"
 type "PassiveData"
+// // Heavily Armoured
+// data "DisplayName" "h68b0e75cg762eg4aa7g8481gf7539227fa68;2"
+// // Heavily Armoured
 data "DisplayName" "h3792983fg925cg381fgb4bbg1d60782c1592;1"
+// // You have &lt;LSTag Tooltip="ArmourProficiency"&gt;Armour Proficiency&lt;/LSTag&gt; with Heavy Armour and your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; increases by 1, to a maximum of 20.
+// data "Description" "h3e3fb217gd9ddg4971ga26dg8eb980341ebd;3"
+// // You have &lt;LSTag Tooltip="ArmourProficiency"&gt;Armour Proficiency&lt;/LSTag&gt; with Heavy Armour. Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; score is increased by 1 and you gain a +[1] bonus to &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; with the chosen &lt;LSTag Tooltip="Abilities"&gt;ability&lt;/LSTag&gt;.
 data "Description" "h2863c22dg0c59g9ffagfc2fg451b54201523;1"
 data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_HeavilyArmored"
 data "Icon" "PassiveFeature_HeavilyArmored"
+// data "Properties" "Highlighted"
 data "Properties" "Highlighted"
+// data "Boosts" "Ability(Strength, 1, 20);Proficiency(HeavyArmor)"
 data "Boosts" "Proficiency(HeavyArmor)"
 
 // =================================== Ability score improvements through passives + giving +1 saving throw bonus for selected ability ===================================
 new entry "HeavilyArmored_Strength"
 type "PassiveData"
+// // Heavily Armoured: Strength
 data "DisplayName" "h995e43f935784a7491f6bad75e94819bg7a6;1"
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1].
 data "Description" "h9db51d2f71184067b0a9c7796fac250d5gf3;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -22,7 +33,9 @@ data "Boosts" "Ability(Strength, 1);RollBonus(SavingThrow,1,Strength)"
 
 new entry "HeavilyArmored_Constitution"
 type "PassiveData"
+// // Heavily Armoured: Constitution
 data "DisplayName" "hae6203bd470748ed9cff7380b366c356c82g;1"
+// // Increase your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; by [1].
 data "Description" "ha9babdb475db43438d289f4b2a925bfbdd8c;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"

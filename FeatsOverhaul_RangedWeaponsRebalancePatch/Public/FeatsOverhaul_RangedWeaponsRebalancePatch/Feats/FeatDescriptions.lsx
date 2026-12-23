@@ -4,10 +4,16 @@
     <region id="FeatDescriptions">
         <node id="root">
             <children>
-
                 <node id="FeatDescription">
+                    <!-- You become proficient at quickly reloading any type of crossbow, removing the once per turn limitation when attacking with crossbows. When you make crossbow attacks within melee range, the &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt; do not have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;Your &lt;LSTag Type="Spell" Tooltip="Projectile_PiercingShot"&gt;Piercing Shot&lt;/LSTag&gt; also inflicts &lt;LSTag Type="Status" Tooltip="GAPING_WOUND"&gt;Gaping Wounds&lt;/LSTag&gt; for twice as long. -->
+                    <!-- <attribute id="Description" type="TranslatedString" handle="h428203ecg416dgde96g4923g30f378de018e" version="2"/> -->
+                    <!-- Your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; increases by 1. You gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; with all bow types and also remove the once per turn limitation when attacking with crossbows.&lt;br&gt;&lt;br&gt;When you make bow attacks within melee range, the &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt; do not have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Spell" Tooltip="Projectile_PiercingShot"&gt;Piercing Shot&lt;/LSTag&gt; and &lt;LSTag Type="Spell" Tooltip="Projectile_HamstringShot"&gt;Hamstring Shot&lt;/LSTag&gt; are harder for targets to resist and inflict their conditions for twice as long. -->
                     <attribute id="Description" type="TranslatedString" handle="hd72ec37ag683cg44ddga571g0e8f32238238" version="6"/>
+                    <!-- Crossbow Expert -->
+                    <!-- <attribute id="DisplayName" type="TranslatedString" handle="h42b1ac92g7348g13c0g9fbcgc0b7bf3b88f8" version="1"/> -->
+                    <!-- Bow Expert -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h00904b9fg3924gd523g5186gc2ac05c309b2" version="1"/>
+                    <!-- <attribute id="ExactMatch" type="FixedString" value="CrossbowExpert"/> -->
                     <attribute id="ExactMatch" type="FixedString" value="BowExpert"/>
                     <attribute id="FeatId" type="guid" value="94a78b4c-a8f2-404f-8cdc-2d454c13cb97"/>
                     <attribute id="UUID" type="guid" value="0715b482-2377-4288-a2b3-9c818a1836b3"/>

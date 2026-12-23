@@ -5,7 +5,9 @@
         <node id="root">
             <children>
                 <node id="FeatDescription">
+                    <!-- Your &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; increases by 1.&lt;br&gt;&lt;br&gt;Gain &lt;LSTag Tooltip="Expertise"&gt;Expertise&lt;/LSTag&gt; in &lt;LSTag Tooltip="Deception"&gt;Deception&lt;/LSTag&gt;, &lt;LSTag Tooltip="Persuasion"&gt;Persuasion&lt;/LSTag&gt;, &lt;LSTag Tooltip="Intimidation"&gt;Intimidation&lt;/LSTag&gt;, and &lt;LSTag Tooltip="Performance"&gt;Performance&lt;/LSTag&gt; &lt;LSTag Tooltip="SkillCheck"&gt;Checks&lt;/LSTag&gt;. -->
                     <attribute id="Description" type="TranslatedString" handle="h6b29e28bf5bb45b6be1f14eca8948b10770c" version="1"/>
+                    <!-- Actor -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h504bf06509ca4649989622383beface06e31" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="Actor"/>
                     <attribute id="FeatId" type="guid" value="cdcbc538-883b-401c-a8ed-1373fb6d1720"/>
@@ -19,238 +21,307 @@
                     <attribute id="UUID" type="guid" value="e5a796ab-3b90-4cd3-8b5a-c3aa5d993833" />
                 </node>
                 <node id="FeatDescription">
+                    <!-- You gain a bonus to Initiative equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;, you gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in &lt;LSTag Tooltip="Perception"&gt;Perception&lt;/LSTag&gt;, and you cannot be &lt;LSTag Type="Status" Tooltip="SURPRISED"&gt;Surprised&lt;/LSTag&gt;. -->
                     <attribute id="Description" type="TranslatedString" handle="ha8d7435bffe54ea6ba3a65b0ebe439314g8f" version="1"/>
+                    <!-- Alert -->
                     <attribute id="DisplayName" type="TranslatedString" handle="heea48967715a4055b3c93fbe1059ae74ddf1" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="Alert"/>
                     <attribute id="FeatId" type="guid" value="f57bd72c-be64-4855-9e3a-bb7d7665e656"/>
                     <attribute id="UUID" type="guid" value="bc5281f4-70f0-4b5e-851d-2755886f25db"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- Your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; increases by 1, and you gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; with all bow types.&lt;br&gt;&lt;br&gt;When you make bow attacks within melee range, the &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt; do not have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Spell" Tooltip="Projectile_PiercingShot"&gt;Piercing Shot&lt;/LSTag&gt; and &lt;LSTag Type="Spell" Tooltip="Projectile_HamstringShot"&gt;Hamstring Shot&lt;/LSTag&gt; are harder for targets to resist and inflict their conditions for twice as long. -->
                     <attribute id="Description" type="TranslatedString" handle="h38f56906g9c5cgaff4g5cfag5727edccea8c" version="6"/>
+                    <!-- Bow Expert -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h00904b9fg3924gd523g5186gc2ac05c309b2" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="BowExpert"/>
                     <attribute id="FeatId" type="guid" value="94a78b4c-a8f2-404f-8cdc-2d454c13cb97"/>
                     <attribute id="UUID" type="guid" value="0715b482-2377-4288-a2b3-9c818a1836b3"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You gain &lt;LSTag Type="Spell" Tooltip="Rush_Charger_Attack"&gt;Charger: Weapon Attack&lt;/LSTag&gt; and &lt;LSTag Type="Spell" Tooltip="Rush_Charger_Push"&gt;Charger: Shove&lt;/LSTag&gt;. You can only use Charger: Weapon Attack once per turn. -->
                     <attribute id="Description" type="TranslatedString" handle="h45639f74g44e8g4aabg85c8g31f5be171813" version="1" />
+                    <!-- Charger -->
                     <attribute id="DisplayName" type="TranslatedString" handle="hdcec521fg2151g4d01g9efeg6cbe59a1f8f7" version="1" />
                     <attribute id="ExactMatch" type="FixedString" value="Charger" />
                     <attribute id="FeatId" type="guid" value="eab25714-15d6-4e26-b809-3fad832d0484" />
                     <attribute id="UUID" type="guid" value="cfe571e4-5d45-4715-82e6-d63dd4a8335b" />
                 </node>
                 <node id="FeatDescription">
-                    <attribute id="Description" type="TranslatedString" handle="h56b3d62eg64bfg16ecg6a74g60b9241cce58" version="3"/>
+                    <!-- When attacked while wielding a &lt;LSTag Tooltip="Finesse"&gt;Finesse Weapon&lt;/LSTag&gt; you're &lt;LSTag Tooltip="Proficiency"&gt;Proficient&lt;/LSTag&gt; with, you can use a &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;reaction&lt;/LSTag&gt; to add your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; to your &lt;LSTag Tooltip="ArmourClass"&gt;Armour Class&lt;/LSTag&gt;, possibly causing the attack to miss.&lt;br&gt;&lt;br&gt;When you are holding a &lt;LSTag Tooltip="Finesse"&gt;Finesse Weapon&lt;/LSTag&gt; you're &lt;LSTag Tooltip="Proficiency"&gt;Proficient&lt;/LSTag&gt; with in one hand and your off-hand is empty, your &lt;LSTag Tooltip="MeleeWeaponAttack"&gt;melee weapon attacks&lt;/LSTag&gt; gain an &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt; bonus equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; and the number you need to roll a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; with them is reduced by 1.&lt;br&gt;&lt;br&gt;Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by 1. -->
+                    <attribute id="Description" type="TranslatedString" handle="h56b3d62eg64bfg16ecg6a74g60b9241cce58" version="2"/>
+                    <!-- Duellist -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h2cae5a8dg0522geaa6g7b6eg0a4fbc3c5f6d" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="DefensiveDuelist"/>
                     <attribute id="FeatId" type="guid" value="661eee63-ff91-4f29-9f21-3a974c9d6fe5"/>
                     <attribute id="UUID" type="guid" value="413644a9-3cb5-4f76-980a-bf2397dcac3d"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You gain &lt;LSTag Type="Status" Tooltip="CHT_FIGHTINGSTYLE_TWOWEAPONFIGHTING"&gt;Two-Weapon Fighting&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;You can dual wield even if your weapons aren't &lt;LSTag Tooltip="Light"&gt;Light&lt;/LSTag&gt;, and you gain a +1 bonus to &lt;LSTag Tooltip="ArmourClass"&gt;Armour Class&lt;/LSTag&gt; while wielding a melee weapon in each hand. You cannot dual-wield &lt;LSTag Tooltip="TwoHanded"&gt;Two-Handed&lt;/LSTag&gt; weapons. -->
                     <attribute id="Description" type="TranslatedString" handle="hbf12b7e7g7391ga859g2067g761846e750b0" version="6"/>
+                    <!-- Dual Wielder -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h029c61a3g6b59g79a4g2fc9g3f32ea0fe99e" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="DualWielder"/>
                     <attribute id="FeatId" type="guid" value="f692f7b5-ffd5-4942-91a1-a71ebb2f5e7c"/>
                     <attribute id="UUID" type="guid" value="95777965-bb2b-4ad5-8cc8-3c0c407c4bc4"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- Your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; or &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; increases by 1, you gain a +1 bonus to &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;, and you gain &lt;LSTag Tooltip="Expertise"&gt;Expertise&lt;/LSTag&gt; in &lt;LSTag Tooltip="SleightOfHand"&gt;Sleight of Hand&lt;/LSTag&gt; and &lt;LSTag Tooltip="Perception"&gt;Perception&lt;/LSTag&gt; &lt;LSTag Tooltip="SkillCheck"&gt;Checks&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;You also gain &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="Perception"&gt;Perception&lt;/LSTag&gt; &lt;LSTag Tooltip="SkillCheck"&gt;Checks&lt;/LSTag&gt; made to detect hidden objects and on &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; made to avoid or resist traps. You gain &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to the damage dealt by traps. -->
                     <attribute id="Description" type="TranslatedString" handle="hf0e3dadfgb501g6ec6g5968g016f5c0d7d86" version="6"/>
+                    <!-- Dungeon Delver -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h14f9e648g6ce5g85a4g7bf5gbc6146b4b8c4" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="DungeonDelver"/>
                     <attribute id="FeatId" type="guid" value="71b65667-0eac-4e62-b878-fa862e88ebbf"/>
                     <attribute id="UUID" type="guid" value="5438a1a6-83e6-44dd-813a-b87c0f8fba36"/>
                 </node>
                 <node id="FeatDescription">
-                    <attribute id="Description" type="TranslatedString" handle="h30912803c1604b278dd3884395381546g154" version="3"/>
+                    <!-- Your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; increases by 1.&lt;br&gt;&lt;br&gt;In combat, if you start your turn with 60% or less &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt;, you regain hit points equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; plus your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;You regain full hit points each time you take a &lt;LSTag Tooltip="ShortRest"&gt;Short Rest&lt;/LSTag&gt;. -->
+                    <!-- Your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; increases by 1.&lt;br&gt;&lt;br&gt;In combat, if you start your turn with 60% or less &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt;, you regain &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt; equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; plus your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;You regain full &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt; each time you take a &lt;LSTag Tooltip="ShortRest"&gt;Short Rest&lt;/LSTag&gt;. -->
+                    <attribute id="Description" type="TranslatedString" handle="h30912803c1604b278dd3884395381546g154" version="1"/>
+                    <!-- Durable -->
                     <attribute id="DisplayName" type="TranslatedString" handle="hb9251cb9g830aged08g3753g8bfcb3e3af3d" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="Durable"/>
                     <attribute id="FeatId" type="guid" value="56c3c247-35cf-4ffd-86dd-7d249cc1808f"/>
                     <attribute id="UUID" type="guid" value="43c5159d-1ba2-400b-8657-805aa84bec04"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- Your spells and attacks ignore &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to a damage type of your choice. When you deal damage of that type, deal 1 extra damage.&lt;br&gt;&lt;br&gt;Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; increases by 1. -->
                     <attribute id="Description" type="TranslatedString" handle="h9c883e43g252ega702g9db1g4fec966bea16" version="6"/>
+                    <!-- Elemental Adept -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h9190c3e5gd915gd3b9ga848gb753c0bab67f" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="ElementalAdept"/>
                     <attribute id="FeatId" type="guid" value="cec2d95b-451c-40f8-8e17-9e547d363e8e"/>
                     <attribute id="UUID" type="guid" value="3f4f93f3-4cd5-44e8-8011-ad8017aac378"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- When you land a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; or kill a target with a &lt;LSTag Tooltip="MeleeWeaponAttack"&gt;melee weapon attack&lt;/LSTag&gt;, you can make another melee weapon attack as a &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt; that turn.&lt;br&gt;&lt;br&gt;Attacks with melee weapons you are &lt;LSTag Tooltip="Proficiency"&gt;Proficient&lt;/LSTag&gt; with, and are wielding in both hands, can deal additional damage equal to double your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; minus 1, at the cost of an &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt; penalty equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;. (You can toggle this on and off.) -->
                     <attribute id="Description" type="TranslatedString" handle="h8c0663dcga9abg656fgcae5g1590067940d3" version="3"/>
+                    <!-- Great Weapon Master -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h29452b0bg735cg620egad8fge2dfbf533a55" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="GreatWeaponMaster"/>
                     <attribute id="FeatId" type="guid" value="c09815f7-282b-4ccf-bd89-a51caa1b550f"/>
                     <attribute id="UUID" type="guid" value="da220d1c-c365-4695-9c3a-60927f364201"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You gain &lt;LSTag Tooltip="ArmourProficiency"&gt;Armour Proficiency&lt;/LSTag&gt; with Heavy Armour. Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; increases by 1 and you gain a +1 bonus to &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; with the chosen &lt;LSTag Tooltip="Abilities"&gt;ability&lt;/LSTag&gt;. -->
                     <attribute id="Description" type="TranslatedString" handle="h922835f1gb0e4ge06cg9a56g899f0b9da190" version="1"/>
+                    <!-- Heavily Armoured -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h7d5c8890g81c6g4700g3148g18fc1543ba2d" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="HeavilyArmored"/>
                     <attribute id="FeatId" type="guid" value="7bc235ac-7eeb-49d3-8249-c3313d87af75"/>
                     <attribute id="UUID" type="guid" value="8ee6c346-ccdf-4335-a342-a15261051035"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; by 1.&lt;br&gt;&lt;br&gt;While wearing Heavy Armour, all incoming damage is reduced by 2. This damage reduction increases to 3 at level 8. -->
                     <attribute id="Description" type="TranslatedString" handle="h81116cd1g4f6ag2d77g899aga2914706f5f9" version="3"/>
+                    <!-- Heavy Armour Master -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h003a623ag6cc9ga492g0607g69dca86e0305" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="HeavyArmorMaster"/>
                     <attribute id="FeatId" type="guid" value="0de08fff-ab18-442f-a0b1-f53e7be04c03"/>
                     <attribute id="UUID" type="guid" value="91ab8967-1a89-490b-882c-36b9db4d7ed4"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You gain &lt;LSTag Tooltip="ArmourProficiency"&gt;Armour Proficiency&lt;/LSTag&gt; with Light Armour. Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; score increases by 1 and you gain a +1 bonus to &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; with the chosen &lt;LSTag Tooltip="Abilities"&gt;ability&lt;/LSTag&gt;. -->
                     <attribute id="Description" type="TranslatedString" handle="h8d479761201349fa83e83f1a8cd2d394934a" version="1" />
+                    <!-- Lightly Armoured -->
                     <attribute id="DisplayName" type="TranslatedString" handle="hfa67befd8c0d46d4b8ed1ca45e66ee841af1" version="1" />
                     <attribute id="ExactMatch" type="FixedString" value="LightlyArmored" />
                     <attribute id="FeatId" type="guid" value="b441c722-e4d4-4702-861a-039bfd77c124" />
                     <attribute id="UUID" type="guid" value="b12ac1e4-aad8-4cdf-aa22-d92b5757bd50" />
                 </node>
                 <node id="FeatDescription">
+                    <!-- When a creature casts a spell within melee range of you, you can use a &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;reaction&lt;/LSTag&gt; to immediately make an attack against the caster.&lt;br&gt;&lt;br&gt;You reduce all incoming damage from spells by an amount equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; and have &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; against spells.&lt;br&gt;&lt;br&gt;Enemies near you have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="Concentration"&gt;Concentration&lt;/LSTag&gt; &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;. -->
                     <attribute id="Description" type="TranslatedString" handle="h6c611d04gf399g7d2dgb0cdgb395ff7edfc3" version="2"/>
+                    <!-- Mage Slayer -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h18f439begddc6g7326g140fgfbc698e4cb95" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="MageSlayer"/>
                     <attribute id="FeatId" type="guid" value="a533fde7-ee0a-46ce-92e2-9763201a54d2"/>
                     <attribute id="UUID" type="guid" value="d2e48d4d-4b19-458f-a880-34aa51c04519"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You learn 2 &lt;LSTag Tooltip="Cantrip"&gt;cantrips&lt;/LSTag&gt;, a Level 1 spell from the bard spell list, and gain a Level 1 &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;. All spells use your normal &lt;LSTag Tooltip="SpellcastingAbility"&gt;spellcasting ability&lt;/LSTag&gt; and you cannot upcast the 1st-level spell learned.&lt;br&gt;&lt;br&gt;Your &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; increases by 1. -->
                     <attribute id="Description" type="TranslatedString" handle="h72a9bfeagdf69gb76fg77beg992634b2a794" version="4"/>
+                    <!-- Magic Initiate: Bard -->
                     <attribute id="DisplayName" type="TranslatedString" handle="hd59046f7g2f8ag0b53ga328gff0f51680167" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="MagicInitiateBard"/>
                     <attribute id="FeatId" type="guid" value="4f744a6e-8589-4a46-89ab-a95415a73245"/>
                     <attribute id="UUID" type="guid" value="c3abcd7c-67da-491b-ad6f-d96623fc675f"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You learn 2 &lt;LSTag Tooltip="Cantrip"&gt;cantrips&lt;/LSTag&gt;, a Level 1 spell from the cleric spell list, and gain a Level 1 &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;. All spells use your normal &lt;LSTag Tooltip="SpellcastingAbility"&gt;spellcasting ability&lt;/LSTag&gt; and you cannot upcast the 1st-level spell learned.&lt;br&gt;&lt;br&gt;Your &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; increases by 1. -->
                     <attribute id="Description" type="TranslatedString" handle="h30c869a7gf1d8gbc30gb233gcc31181a1fc9" version="3"/>
+                    <!-- Magic Initiate: Cleric -->
                     <attribute id="DisplayName" type="TranslatedString" handle="hf09d5150g70e0g988dg6930g441ff88374e4" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="MagicInitiateCleric"/>
                     <attribute id="FeatId" type="guid" value="28e5fed3-bd41-4b74-ab48-b8e824ad3443"/>
                     <attribute id="UUID" type="guid" value="8df4c2d0-cd9e-4473-abd9-45e8073d3e64"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You learn 2 &lt;LSTag Tooltip="Cantrip"&gt;cantrips&lt;/LSTag&gt;, a Level 1 spell from the druid spell list, and gain a Level 1 &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;. All spells use your normal &lt;LSTag Tooltip="SpellcastingAbility"&gt;spellcasting ability&lt;/LSTag&gt; and you cannot upcast the 1st-level spell learned.&lt;br&gt;&lt;br&gt;Your &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; increases by 1. -->
                     <attribute id="Description" type="TranslatedString" handle="h5b7d041dg6b0cg4f04gc049g40d189e9b18d" version="3"/>
+                    <!-- Magic Initiate: Druid -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h013a2dffg8457g31a1gaec3g8d4f4eb06087" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="MagicInitiateDruid"/>
                     <attribute id="FeatId" type="guid" value="1e1a9a4d-38f4-4a05-b080-d32c2b872250"/>
                     <attribute id="UUID" type="guid" value="aaa0c12c-b643-44eb-b419-42ee72c0f2f2"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You learn 2 &lt;LSTag Tooltip="Cantrip"&gt;cantrips&lt;/LSTag&gt;, a Level 1 spell from the sorcerer spell list, and gain a Level 1 &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;. All spells use your normal &lt;LSTag Tooltip="SpellcastingAbility"&gt;spellcasting ability&lt;/LSTag&gt; and you cannot upcast the 1st-level spell learned.&lt;br&gt;&lt;br&gt;Your &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; increases by 1. -->
                     <attribute id="Description" type="TranslatedString" handle="hc7de9ac2g844fg23bag1382g34b34cc1a4a0" version="3"/>
+                    <!-- Magic Initiate: Sorcerer -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h64143aacg1bdfgcc42g8c15g5ba8c7290b49" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="MagicInitiateSorcerer"/>
                     <attribute id="FeatId" type="guid" value="93d41226-d7af-495c-b023-08a6af077962"/>
                     <attribute id="UUID" type="guid" value="4099d9bc-92dc-41fb-8b58-19c2bf8d32c8"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You learn 2 &lt;LSTag Tooltip="Cantrip"&gt;cantrips&lt;/LSTag&gt;, a Level 1 spell from the warlock spell list, and gain a Level 1 &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;. All spells use your normal &lt;LSTag Tooltip="SpellcastingAbility"&gt;spellcasting ability&lt;/LSTag&gt; and you cannot upcast the 1st-level spell learned.&lt;br&gt;&lt;br&gt;Your &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; increases by 1. -->
                     <attribute id="Description" type="TranslatedString" handle="h8bc0b039g4cf7g5aa0g4c26g4d8ece8728dc" version="3"/>
+                    <!-- Magic Initiate: Warlock -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h832554efg9340g49bege791gf55ed56fce58" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="MagicInitiateWarlock"/>
                     <attribute id="FeatId" type="guid" value="1e0ac3c4-5bb5-42d7-941c-9de58d919732"/>
                     <attribute id="UUID" type="guid" value="19681957-adaa-4feb-b813-4413aed56de0"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You learn 2 &lt;LSTag Tooltip="Cantrip"&gt;cantrips&lt;/LSTag&gt;, a Level 1 spell from the wizard spell list, and gain a Level 1 &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;. All spells use your normal &lt;LSTag Tooltip="SpellcastingAbility"&gt;spellcasting ability&lt;/LSTag&gt; and you cannot upcast the 1st-level spell learned.&lt;br&gt;&lt;br&gt;Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt; increases by 1. -->
                     <attribute id="Description" type="TranslatedString" handle="h362db4c7ga7c5gd388gfb44g87815fa1770d" version="3"/>
+                    <!-- Magic Initiate: Wizard -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h35032d25ge3bbgaaf1g0b40g6da42f639706" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="MagicInitiateWizard"/>
                     <attribute id="FeatId" type="guid" value="26c6990b-d9f0-41a2-8108-209789fafc18"/>
                     <attribute id="UUID" type="guid" value="5670e7db-cbe0-4135-8802-5f33f304346d"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; increases by 1.&lt;br&gt;&lt;br&gt;You learn two manoeuvres from the Battle Master subclass and gain 2 &lt;LSTag Type="ActionResource" Tooltip="SuperiorityDie"&gt;Superiority Dice&lt;/LSTag&gt; to fuel them. You regain expended &lt;LSTag Type="ActionResource" Tooltip="SuperiorityDie"&gt;Superiority Dice&lt;/LSTag&gt; after a &lt;LSTag Tooltip="ShortRest"&gt;Short&lt;/LSTag&gt; or &lt;LSTag Tooltip="LongRest"&gt;Long Rest&lt;/LSTag&gt;. -->
                     <attribute id="Description" type="TranslatedString" handle="hac27535ege9f9g0e14g7506gcb9b3cef7a00" version="1"/>
+                    <!-- Martial Adept -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h086dacdag1230g2ba9g64e0g974e7a68e539" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="MartialAdept"/>
                     <attribute id="FeatId" type="guid" value="455fc2d5-1c77-40e7-a010-0b51044ae74b"/>
                     <attribute id="UUID" type="guid" value="282f1e7e-33a5-400a-adf4-dff59dc2629c"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- While wearing Medium Armour, you gain a +1 bonus to &lt;LSTag Tooltip="ArmourClass"&gt;Armour Class&lt;/LSTag&gt;, and at the start of combat you gain &lt;LSTag Tooltip="TemporaryHitPoints"&gt;temporary hit points&lt;/LSTag&gt; equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;. Medium Armour doesn't impose &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="Stealth"&gt;Stealth&lt;/LSTag&gt; &lt;LSTag Tooltip="SkillCheck"&gt;Checks&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; increases by 1. -->
                     <attribute id="Description" type="TranslatedString" handle="he01e87f3g8e0fged90gc2beg6d57e891bb56" version="1"/>
+                    <!-- Medium Armour Master -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h1eed4584gd1c8gcf48g7856gfba72b623271" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="MediumArmorMaster"/>
                     <attribute id="FeatId" type="guid" value="17ac3605-9a8a-41f3-9504-ffc17fffa03e"/>
                     <attribute id="UUID" type="guid" value="6271a664-406b-45f2-bf51-62f4eb09a20d"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- Your &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt; increases and cannot be reduced by &lt;LSTag Type="Status" Tooltip="DIFFICULT_TERRAIN"&gt;Difficult Terrain&lt;/LSTag&gt; or any other effects.&lt;br&gt;&lt;br&gt;Enemies have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attacks&lt;/LSTag&gt; against you. -->
                     <attribute id="Description" type="TranslatedString" handle="h81564fffg7544ge82cg0c44gf596518e8997" version="2"/>
+                    <!-- Mobile -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h96881d59gc7c6g9b95g5820g35a862d2dd23" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="Mobile"/>
                     <attribute id="FeatId" type="guid" value="0a3b07bf-a806-4c77-9c8f-6e7c0965f9dd"/>
                     <attribute id="UUID" type="guid" value="00a17a40-2f3a-429f-a8fc-e3dc264f6670"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You gain &lt;LSTag Tooltip="ArmourProficiency"&gt;Armour Proficiency&lt;/LSTag&gt; with Medium Armour and shields. Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; score increases by 1 and you gain a +1 bonus to &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; with the chosen &lt;LSTag Tooltip="Abilities"&gt;ability&lt;/LSTag&gt;. -->
                     <attribute id="Description" type="TranslatedString" handle="hb2b6ed6453b54a3784259ddb1182b2aed1d4" version="1" />
+                    <!-- Moderately Armoured -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h8637293fcc5a4211843b8d636683ef764f7e" version="1" />
                     <attribute id="ExactMatch" type="FixedString" value="ModeratelyArmored" />
                     <attribute id="FeatId" type="guid" value="681d5307-f0ed-4c94-8cf0-db0c51116f56" />
                     <attribute id="UUID" type="guid" value="3ff13547-e5dd-4c26-955f-ec02535defa2" />
                 </node>
                 <node id="FeatDescription">
+                    <!-- You gain &lt;LSTag Tooltip="MusicalInstrumentProficiency"&gt;Musical Instrument Proficiency&lt;/LSTag&gt; and &lt;LSTag Tooltip="Expertise"&gt;Expertise&lt;/LSTag&gt; in &lt;LSTag Tooltip="Performance"&gt;Performance&lt;/LSTag&gt; and &lt;LSTag Tooltip="Acrobatics"&gt;Acrobatics&lt;/LSTag&gt; &lt;LSTag Tooltip="SkillCheck"&gt;Checks&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;You earn significantly more gold when you make a successful musical performance with an instrument, with the amount of gold you earn increasing with your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;Your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; increases by 1. -->
                     <attribute id="Description" type="TranslatedString" handle="h61cea8d4g1747g4f68g83bag06eac28c7740" version="1"/>
+                    <!-- Performer -->
                     <attribute id="DisplayName" type="TranslatedString" handle="hfc4cea1dg1193g7ea3gdd0ag203aa1e9bc59" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="Performer"/>
                     <attribute id="FeatId" type="guid" value="60dfd716-3ba8-4611-90ee-018b59775b1d"/>
                     <attribute id="UUID" type="guid" value="4dcb182b-3d98-406c-845a-fed95f3f8711"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- When attacking with a glaive, halberd, pike, quarterstaff, spear, javelin, or trident, you can use a &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt; to attack with the butt of your weapon.&lt;br&gt;&lt;br&gt;You can also make an &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attack&lt;/LSTag&gt; when a target comes within range.&lt;br&gt;&lt;br&gt;When wielding a quarterstaff, spear, or trident with both hands, and the weapon has the &lt;LSTag Tooltip="Versatile"&gt;Versatile&lt;/LSTag&gt; property but not the &lt;LSTag Tooltip="Reach"&gt;Reach&lt;/LSTag&gt; property, it gains the &lt;LSTag Tooltip="Reach"&gt;Reach&lt;/LSTag&gt; property. -->
                     <attribute id="Description" type="TranslatedString" handle="h2fcb90c9gbb68gec1ag5c27ge6480634e955" version="1"/>
+                    <!-- Polearm Master -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h53f028e5gde00g4c9fg66f6g4d8fcdeb6d66" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="PolearmMaster"/>
                     <attribute id="FeatId" type="guid" value="fdf0be80-cc1e-4501-bd2e-7a1ea737362c"/>
                     <attribute id="UUID" type="guid" value="9f9e19ea-117e-4717-acd8-9370e9956d07"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You increase an &lt;LSTag Tooltip="Abilities"&gt;Ability&lt;/LSTag&gt; by 1 and gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in that &lt;LSTag Tooltip="Abilities"&gt;Ability&lt;/LSTag&gt;'s &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;. -->
                     <attribute id="Description" type="TranslatedString" handle="h6564e8f5g2b64g4cddgbc79g706a0ef93a4e" version="1" />
+                    <!-- Resilient -->
                     <attribute id="DisplayName" type="TranslatedString" handle="hb4654d0fgcf09g421bgbc7fg5f985b212190" version="1" />
                     <attribute id="ExactMatch" type="FixedString" value="Resilient" />
                     <attribute id="FeatId" type="guid" value="b13c4744-1d45-42da-b92c-e09f598ab1c3" />
                     <attribute id="UUID" type="guid" value="b9cec7fd-1aba-4c65-9303-cc3cc4ff81f7" />
                 </node>
                 <node id="FeatDescription">
+                    <!-- Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt;, &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; or &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; increases by 1.&lt;br&gt;&lt;br&gt;You learn 3 &lt;LSTag Tooltip="RitualSpell"&gt;ritual spells&lt;/LSTag&gt; and 2 utility &lt;LSTag Tooltip="Cantrip"&gt;cantrips&lt;/LSTag&gt; of your choice.&lt;br&gt;&lt;br&gt;Once per &lt;LSTag Tooltip="ShortRest"&gt;Short Rest&lt;/LSTag&gt;, you can cast a &lt;LSTag Tooltip="RitualSpell"&gt;ritual spell&lt;/LSTag&gt; in combat without expending a &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;When you take a &lt;LSTag Tooltip="ShortRest"&gt;Short Rest&lt;/LSTag&gt;, you have a 20% chance to regain a level 1 &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt;. At levels 5 and 12, you gain separate 20% chances to regain a level 2 and level 3 &lt;LSTag Tooltip="SpellSlot"&gt;spell slot&lt;/LSTag&gt; respectively.&lt;br&gt;&lt;br&gt;You only pay half the cost to learn spells from scrolls, becoming 25 gold pieces per spell level. -->
                     <attribute id="Description" type="TranslatedString" handle="he276f52dgd32bg7124g1cbag3ff82be27e73" version="4"/>
+                    <!-- Ritual Caster -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h555f5010g939dgffc5gb3c3g4910aba0db23" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="RitualCaster"/>
                     <attribute id="FeatId" type="guid" value="f3370916-6b35-4c5b-af36-19ca888cb43e"/>
                     <attribute id="UUID" type="guid" value="884cc573-0588-426a-bb16-d71e62a14286"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- Your &lt;LSTag Tooltip="RangedWeaponAttack"&gt;ranged weapon attacks&lt;/LSTag&gt; do not receive penalties from &lt;LSTag Tooltip="HighGroundRules"&gt;High Ground Rules&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;Ranged weapon attacks with weapons you are &lt;LSTag Tooltip="Proficiency"&gt;Proficient&lt;/LSTag&gt; with can deal additional damage equal to double your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; minus 1, at the cost of an &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt; penalty equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;. (You can toggle this on and off.) -->
                     <attribute id="Description" type="TranslatedString" handle="h135abcadg6e3cg2f48gbf87ge77fa6625386" version="3"/>
+                    <!-- Sharpshooter -->
                     <attribute id="DisplayName" type="TranslatedString" handle="hb413ddd6g0cacg2547gfd15g3acc033d32db" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="Sharpshooter"/>
                     <attribute id="FeatId" type="guid" value="010f717e-c6e2-45cf-bbf9-298a72db4cad"/>
                     <attribute id="UUID" type="guid" value="19ec3631-4933-4695-a65c-84fbbcebe796"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- While you have a shield equipped, if a spell forces you to make a &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throw&lt;/LSTag&gt;, you shield yourself and diminish the effect's damage. On a failed &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throw&lt;/LSTag&gt;, you only take half damage. On a successful &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throw&lt;/LSTag&gt;, you don't take any damage.&lt;br&gt;&lt;br&gt;Additionally, while you have a shield equipped, you take 1 less damage from all sources and you gain a +2 bonus to &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; while wielding a shield.&lt;br&gt;&lt;br&gt;You can use &lt;LSTag Type="Spell" Tooltip="Target_ShieldBlow_Riposte_Bonus"&gt;Shield Blow&lt;/LSTag&gt; as a &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt;. -->
                     <attribute id="Description" type="TranslatedString" handle="hfa0dd086g9d3bg6dadg4167g1d2a6c529515" version="4"/>
+                    <!-- Shield Master -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h3d6afab3g75d5g8ff1g342agfea59ee37877" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="ShieldMaster"/>
                     <attribute id="FeatId" type="guid" value="3fe71254-d1b2-44c7-886c-927552fe5f2e"/>
                     <attribute id="UUID" type="guid" value="367e04a9-9e10-481c-987f-8b94f9ae0015"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in 3 &lt;LSTag Tooltip="Skill"&gt;Skills&lt;/LSTag&gt; of your choice. You increase one &lt;LSTag Tooltip="Abilities"&gt;Ability&lt;/LSTag&gt; by 1. -->
                     <attribute id="Description" type="TranslatedString" handle="h165f5eecg23a2g2075g9144gc115bf3531a4" version="2"/>
+                    <!-- Skilled -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h4138860dgf629g77f0g7f9bg48532e20685b" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="Skilled"/>
                     <attribute id="FeatId" type="guid" value="019564a0-f136-4139-94ea-040f94bbaf19"/>
                     <attribute id="UUID" type="guid" value="51ebffc1-d909-4c24-8d24-ef06ad2c3e69"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You learn a &lt;LSTag Tooltip="Cantrip"&gt;cantrip&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;Your &lt;LSTag Tooltip="RangedSpellAttack"&gt;Ranged Spell Attacks&lt;/LSTag&gt; do not receive penalties from &lt;LSTag Tooltip="HighGroundRules"&gt;High Ground Rules&lt;/LSTag&gt;, and the number you need to &lt;LSTag Tooltip="AttackRoll"&gt;roll&lt;/LSTag&gt; a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; with them is reduced by 1.&lt;br&gt;&lt;br&gt;When you deal damage with a &lt;LSTag Tooltip="Cantrip"&gt;cantrip&lt;/LSTag&gt; or spell using an &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt;, you roll your damage dice twice and use the highest result. &lt;LSTag Tooltip="Cantrip"&gt;Cantrips&lt;/LSTag&gt; and spells that have multiple attacks do not benefit from this for subsequent attacks after the first. -->
                     <attribute id="Description" type="TranslatedString" handle="hacc78d56gb02dg4749g840fgea29573232cd" version="1"/>
+                    <!-- Spell Sniper -->
                     <attribute id="DisplayName" type="TranslatedString" handle="hc264d382ga546g4acag9b04g05878f190399" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="SpellSniper"/>
                     <attribute id="FeatId" type="guid" value="c02f22c9-9a06-4001-b917-4d5cf09be399"/>
                     <attribute id="UUID" type="guid" value="78660721-cdf0-4218-bb19-e1c8b50b4d4d"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- When you make an unarmed attack, use an improvised weapon, or throw something, you add a bonus equal to your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; to the damage and &lt;LSTag Tooltip="AttackRoll"&gt;Attack Roll&lt;/LSTag&gt;. -->
                     <attribute id="Description" type="TranslatedString" handle="h7e62c496g08a9gbc97g3347g8ac1d7943185" version="3"/>
+                    <!-- Tavern Brawler -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h64e0f652g39f1g908egcd47gaccc4fa24a4a" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="TavernBrawler"/>
                     <attribute id="FeatId" type="guid" value="be0889d2-f9aa-472d-b942-592bff0f1ef3"/>
                     <attribute id="UUID" type="guid" value="31cba9b2-bf42-4f7b-919d-a0bccc2dff5e"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- Your &lt;LSTag Tooltip="HitPoints"&gt;hit point&lt;/LSTag&gt; maximum is increased by 2 for every level you have gained and you gain a +2 bonus to &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.&lt;br&gt;&lt;br&gt;Your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; increases by 1. -->
                     <attribute id="Description" type="TranslatedString" handle="haccd6a8dg7246g211ag3b28g5f10cc8e51db" version="1"/>
+                    <!-- Tough -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h9987d2d9gc7c3g15f8g2a85gc4e0ceec9236" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="Tough"/>
                     <attribute id="FeatId" type="guid" value="e8d1e7f6-d841-48ff-a83c-f1aaa16597ff"/>
                     <attribute id="UUID" type="guid" value="47bd633c-b40e-471c-a77b-d443123e4fcf"/>
                 </node>
                 <node id="FeatDescription">
+                    <!-- You gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; with all weapons, and you can choose a weapon Fighting Style. Your weapon attacks deal extra damage equal to half your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt;, rounded down.&lt;br&gt;&lt;br&gt;Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; or &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; increases by 1. -->
                     <attribute id="Description" type="TranslatedString" handle="h9ec1b73eg8eefg4ad9g45a0g18d91f92a055" version="1"/>
+                    <!-- Weapon Master -->
                     <attribute id="DisplayName" type="TranslatedString" handle="hc97b6fbag6d70g04beg8131g9921bb9cee7f" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="WeaponMaster"/>
                     <attribute id="FeatId" type="guid" value="b153e75c-27a2-4412-95cd-60b477121679"/>
